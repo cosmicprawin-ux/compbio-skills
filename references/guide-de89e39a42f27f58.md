@@ -1,0 +1,3 @@
+# Target-evidence schema and identity decisions
+
+When querying the public Open Targets GraphQL API, inspect the actual schema for tractability fields and source/release semantics instead of assuming an id field or treating a successful response as scientific support. Bind resource-qualified identifiers and UniProt/Ensembl/ChEMBL cross-references to the same target entity; review gene, isoform and complex granularity separately. A first-page provider-ranked association list is a bounded retrieval, not an exhaustive review or independent biological appraisal. Preserve query, pagination, field definitions, errors and source edition in the caller's receipt.

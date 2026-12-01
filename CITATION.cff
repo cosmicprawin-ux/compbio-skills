@@ -1,0 +1,8 @@
+cff-version: "1.2.0"
+message: "If you use this library, cite this release and the original scientific and software sources relevant to your work."
+title: "CompBio Skills"
+type: software
+authors:
+  - name: "CompBio Skills contributors"
+version: "0.2.1"
+license: MIT

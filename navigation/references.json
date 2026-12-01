@@ -1,0 +1,2244 @@
+{
+  "schema": 1,
+  "purpose": "Index the shared support notes by their stable guide IDs and paths, with link targets in the library.",
+  "scope": "Titles, roles and topics are navigation descriptors, not new method qualification. Direct links are explicit SKILL.md Markdown links; indirect links follow only explicit guide-to-guide links, without inferring relevance from text mentions or chaining through other skills.",
+  "qualification": "Read the selected skill, USAGE.md and the note itself for actual applicability and evidence limits. Presence here does not imply a bundled tool or completed native check.",
+  "entries": [
+    {
+      "guide_id": "guide-0895ce7c839e8cdb",
+      "path": "references/guide-0895ce7c839e8cdb.md",
+      "display_name": "MD backend qualification: physical validation and energy equivalence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "6f6326931aded6d84c4b8346f39a26e26f42309711d86ba46b33d5ea9e7b20a2",
+      "skill_ids": [
+        "md-backend-qualification-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-0c06f6c824c52c99",
+      "path": "references/guide-0c06f6c824c52c99.md",
+      "display_name": "Ligand generation: evaluation, 3D conditioning and trade-offs",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "038b87e29cb3cfd2dd472514acf1833263b315c2ad0f39d4ad14dd887a858c2d",
+      "skill_ids": [
+        "ligand-design-proposal-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-100bdc40c700b219",
+      "path": "references/guide-100bdc40c700b219.md",
+      "display_name": "ESM3: model and input profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "65ce821c53eb39e349c9e07db9c59b12aa0d14130d2be87d173b103ac99026ca",
+      "skill_ids": [
+        "esm3-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-102d567330132194",
+      "path": "references/guide-102d567330132194.md",
+      "display_name": "Martini protein mapping and topology handoff",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "700ad12a123193936d4475dd0f05781c3055919ac9771df78b08b7d5f11dcf98",
+      "skill_ids": [
+        "martini-protein-preparation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-10445a09c5c6e77d",
+      "path": "references/guide-10445a09c5c6e77d.md",
+      "display_name": "Temporal QSAR splits and information leakage",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "7b5e5724344c3ec9d437baf5c143b8e0284a8214627e52526f5d378959af3ee0",
+      "skill_ids": [
+        "scaffold-split-qsar-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-11d5c0bac02c8fd3",
+      "path": "references/guide-11d5c0bac02c8fd3.md",
+      "display_name": "Variant-aware drug response: interpretation boundaries",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "e95ca1f9aa9cef329a79d2fcb80d636947a154a7f198be33d2d87aa2c09e8ca9",
+      "skill_ids": [
+        "variant-aware-drug-response"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-187c9e24acefc411",
+      "path": "references/guide-187c9e24acefc411.md",
+      "display_name": "Allostery: ensemble and double-mutant evidence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "619c9e6d953a5a7f1226b77b7340ed3ef0b30036caf4efc624e5749d4e127137",
+      "skill_ids": [
+        "allosteric-mechanism-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1b3d5c3ea9f9321f",
+      "path": "references/guide-1b3d5c3ea9f9321f.md",
+      "display_name": "Assay-aware affinity: equilibrium, depletion and active fraction",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c6550941c0c9d11eab2e1f522dca3ba60ea14203f1f79704ee2b1a0ca36485a1",
+      "skill_ids": [
+        "assay-aware-affinity-modeling"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1b4a499e33b4def7",
+      "path": "references/guide-1b4a499e33b4def7.md",
+      "display_name": "ESM-1v: model and variant-scoring profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "31acfa657d7e1e8109a14d51285df25f97d0c6001f8f3dfa55bd2e1962730a01",
+      "skill_ids": [
+        "esm1v-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1b5b7ec0b3b4d3f4",
+      "path": "references/guide-1b5b7ec0b3b4d3f4.md",
+      "display_name": "Quantum ML potentials: labels, symmetry and domain coverage",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "scientific-computing"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "602a02c3b950eb419a9945bce70ec9d1f03cb5000d1e4b2270c8693cc7960cc6",
+      "skill_ids": [
+        "quantum-ml-potential-domain-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1d4cfed808051d2d",
+      "path": "references/guide-1d4cfed808051d2d.md",
+      "display_name": "Protein generation: refolding, diversity and source scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-design"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "719ba69d5e9865dba47c6bfd4f172d2a5ea2c3eb52000d6d9b26d7fbf2238c61",
+      "skill_ids": [
+        "conditional-protein-generation-audit"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1d607a1bc433b451",
+      "path": "references/guide-1d607a1bc433b451.md",
+      "display_name": "Protein candidate uncertainty: calibration and residual ordering",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "scientific-computing"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "22510f8ce639e73be6e078650b36126b9e34e32aa9b9d70eebcf4ea1c8a4619e",
+      "skill_ids": [
+        "protein-candidate-uncertainty-calibration"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-1d7cf81383433420",
+      "path": "references/guide-1d7cf81383433420.md",
+      "display_name": "Ligand parameter and coordinate readback",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "d20544f641959e27561d980594d8b1e6aceee905f2aee279e8d858bb439a4748",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-20314eb7c5f9bd1f",
+      "path": "references/guide-20314eb7c5f9bd1f.md",
+      "display_name": "Single-cell differential state: genuine replicate aggregation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "transcriptomics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "2f3760604dbdb7ca39fe112fdf589aee74c97fa225cc119a96fd1e4c2def0eb8",
+      "skill_ids": [
+        "single-cell-differential-state"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-2144a1841c68df5f",
+      "path": "references/guide-2144a1841c68df5f.md",
+      "display_name": "Database evidence integration: source decisions and scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "28a2a502a2476b582d5313e4a70c29018a92249a886f5299348f3322351767e1",
+      "skill_ids": [
+        "database-evidence-integration"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-23ba6d03802caddd",
+      "path": "references/guide-23ba6d03802caddd.md",
+      "display_name": "ProtBERT: model and tokenizer profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "1c5de76fbc52549458eb5d8be7ff6e13752ea9e11aedc2a33358bbaea4504b8b",
+      "skill_ids": [
+        "protbert-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-24acfc6374291dec",
+      "path": "references/guide-24acfc6374291dec.md",
+      "display_name": "MD archive discovery: MDverse, MDRepo and MDposit",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "2f6495a23fd3eb3204ae6e5f0c562822e9d5b33667debef33b21b5514c80f579",
+      "skill_ids": [
+        "md-archive-discovery"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-261257653f57db03",
+      "path": "references/guide-261257653f57db03.md",
+      "display_name": "BAR free energies: estimator and convergence diagnostics",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "e437a45ae4f3b92cf45c5e0b607ed00f92f51f849fab2bbf6fd2b82681b75314",
+      "skill_ids": [
+        "free-energy-bar-audit"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-2976ebaab3d00830",
+      "path": "references/guide-2976ebaab3d00830.md",
+      "display_name": "Protein diffusion and flow: paths, targets and manifold conventions",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-design"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "3d4b3263045d28a6266aa55fe78879349dd2e8599f9c32a0efb8c9e19bf44067",
+      "skill_ids": [
+        "protein-diffusion-flow-contracts"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-2b74ddae1c1b9ce8",
+      "path": "references/guide-2b74ddae1c1b9ce8.md",
+      "display_name": "Alchemical free-energy cycles, work and endpoint checks",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "molecular-dynamics",
+        "protein-language-models",
+        "sequence-bioinformatics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "9c6115ddd9e9f0f693df46fe0e28c7f4457c562160c34d4ca19d9810a9595be5",
+      "skill_ids": [
+        "equilibrium-solvation-free-energy-review",
+        "free-energy-bar-audit",
+        "plm-likelihood-interpretation",
+        "sequence-variant-modification-mapping"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-2f215ba49290b1f7",
+      "path": "references/guide-2f215ba49290b1f7.md",
+      "display_name": "ProteinBERT: sequence and annotation profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c38fc9fe9bae9d9bd8e3e0704d271bf27e6a03995a787702483b4ed73ba7ac2f",
+      "skill_ids": [
+        "proteinbert-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3185b69da57e155c",
+      "path": "references/guide-3185b69da57e155c.md",
+      "display_name": "Fingerprint and fragment screening: identity and reconstruction",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "5a44e1623dd14a75ffa22f9cb44c3cc16e9423df5cbb296e24c563d5b80942ea",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-32256525984f0d67",
+      "path": "references/guide-32256525984f0d67.md",
+      "display_name": "Solubility: endpoint, pH and physical-state interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "85fe7c4f033dcb0f61eb50137302a027084fec83eaa6c83a3faa6e237450400f",
+      "skill_ids": [
+        "solubility-and-physical-state-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-341e1045085c9a9c",
+      "path": "references/guide-341e1045085c9a9c.md",
+      "display_name": "PoET: context, likelihood and ordering profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "a08cee46a61ace2120d6d4c741b2ea2b06fcb5dccfa157a683c338c56a00bd48",
+      "skill_ids": [
+        "poet-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-34b5b120240de91a",
+      "path": "references/guide-34b5b120240de91a.md",
+      "display_name": "QM/MM reaction free energy: sequential environment sampling",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "2dbb7ed893808c1332d4eb832e220f576bae134b073096e47028ac540f4bdce8",
+      "skill_ids": [
+        "reaction-qmmm-free-energy-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-357f24107c63b6e8",
+      "path": "references/guide-357f24107c63b6e8.md",
+      "display_name": "Metal-site models: conditional parameterization routes",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "943650707bc41227b58602c194a4da9227fb6918e370d51b3272ba4374f18138",
+      "skill_ids": [
+        "metal-site-parameterization-intake"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-38cf4dd06711163a",
+      "path": "references/guide-38cf4dd06711163a.md",
+      "display_name": "Covalent adducts: polymer boundaries and charge handoff",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "66c499ef840217f56afc4ad4a95121ff68ef15b093f28d37cda3edba8d494325",
+      "skill_ids": [
+        "covalent-adduct-topology-handoff"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3a282ec6e63acb30",
+      "path": "references/guide-3a282ec6e63acb30.md",
+      "display_name": "SAXS: sample quality, matched fits and model ambiguity",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "experimental-biophysics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "6ceeb072b48cc9be5aac66bcc7181952bbc21eae9ebde93dcc11c267d400e018",
+      "skill_ids": [
+        "saxs-fit-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3a88748822f3a2ff",
+      "path": "references/guide-3a88748822f3a2ff.md",
+      "display_name": "ESM-IF1: inverse-folding model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "024c18cd4a2e18659cfa18f07e71517cbb840a5be1f499f652fe52965dd61e73",
+      "skill_ids": [
+        "esm-if1-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3b5cd005b4b82dc0",
+      "path": "references/guide-3b5cd005b4b82dc0.md",
+      "display_name": "ADMET endpoints: assay context and benchmark independence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "3c67b72ea0c96b3da182b46fbf4703d02c1f77a2d18be6533a55fdb5f074f52d",
+      "skill_ids": [
+        "adme-endpoint-context-curation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3dd8bbee5cc3f3d3",
+      "path": "references/guide-3dd8bbee5cc3f3d3.md",
+      "display_name": "Solution ensembles: SASBDB, PED and PDB-IHM resources",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "d43127a80e8af51344f0b54b636d51bcd356f57430d87cab15c961c061039951",
+      "skill_ids": [
+        "solution-ensemble-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-3ea51c81946fd2d0",
+      "path": "references/guide-3ea51c81946fd2d0.md",
+      "display_name": "Predicted structures: resource identities and confidence scope",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c6c630d3ca47157223faf9845baf90c8f1d7180430b69e8bbcf0bd91e6d90e80",
+      "skill_ids": [
+        "predicted-structure-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-430458f0e408869f",
+      "path": "references/guide-430458f0e408869f.md",
+      "display_name": "ProteinMPNN: backbone-conditioned model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f7baf99d42ca2a07098275bff076ff5bc2476d5206c3f7c814df383af1f797b4",
+      "skill_ids": [
+        "proteinmpnn-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-4314c8c81cbec904",
+      "path": "references/guide-4314c8c81cbec904.md",
+      "display_name": "BME refinement: priors, averaging and nuisance parameters",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "7e70319d2045688ab395f15f54ee02c5aefd9cb8ac42ab5a0f4a720ce5a8dcb0",
+      "skill_ids": [
+        "bayesian-ensemble-refinement"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-46a7748693002482",
+      "path": "references/guide-46a7748693002482.md",
+      "display_name": "Alchemical setup: overlap, sampling and interpretation notes",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "231c801907a52f0b81363a7cb25dc7283ddce0cf1af9a86888e92def4bea1099",
+      "skill_ids": [
+        "alchemical-free-energy-setup"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-4981834a32a289ba",
+      "path": "references/guide-4981834a32a289ba.md",
+      "display_name": "Nonstandard residues: supported PTMs, glycans and new chemistry",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "ff5fb48e78228dc0772fbcf3219b72756f118fcc38e110020027785577357d60",
+      "skill_ids": [
+        "nonstandard-residue-parameterization"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-4e5b154ce0e651a5",
+      "path": "references/guide-4e5b154ce0e651a5.md",
+      "display_name": "Relative-potential comparisons: matched systems and units",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "194697848c7e053778a607e7ee70231007bbfc76ac86152240658b50063cf246",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-4e8bb9a38a5e0547",
+      "path": "references/guide-4e8bb9a38a5e0547.md",
+      "display_name": "PLM evaluation: claim-specific split and independence gates",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "01ca1a4a2b863f63fc41bb9c2f272cc99dfdba1445fafc565d67cbb1060be369",
+      "skill_ids": [
+        "plm-downstream-evaluation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [
+        "guide-c0e2188bc25f3957"
+      ],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-4ea4af16631f92e1",
+      "path": "references/guide-4ea4af16631f92e1.md",
+      "display_name": "SPR/BLI residence time: kinetic and PK/PD interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "experimental-biophysics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c3fe2a683779e4707c6b2ba452dd39486c54e72bb5bdc44166dbf4f2813eb6b6",
+      "skill_ids": [
+        "spr-bli-binding-kinetics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-4fea981853aa56d3",
+      "path": "references/guide-4fea981853aa56d3.md",
+      "display_name": "Receptor-frame pose comparison: atom maps and rigid transforms",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "docking-and-screening"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "e977e0affcadda3b96eaf0567ec65b4a6b41cafc20408afbaa05730557aa6fd7",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-57e12f75ff7309b6",
+      "path": "references/guide-57e12f75ff7309b6.md",
+      "display_name": "Protein language models: family and output selection guide",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "protein-language-models",
+        "shared"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "81a4cde388c48cd3c657701b02b4d5bdabd13febb048d240f226d46ee5670031",
+      "skill_ids": [
+        "ankh-model-basics",
+        "carp-model-basics",
+        "esm-if1-model-basics",
+        "esm1v-model-basics",
+        "esm2-model-basics",
+        "esm3-model-basics",
+        "esmc-model-basics",
+        "msa-transformer-model-basics",
+        "plm-architecture-and-objectives",
+        "plm-evaluation-and-ensembles",
+        "plm-feature-fusion",
+        "plm-likelihood-interpretation",
+        "plm-masked-variant-scoring",
+        "plm-multimodal-prompt-intake",
+        "plm-parameter-efficient-tuning",
+        "plm-supervised-task-heads",
+        "plm-tokenizer-input-contracts",
+        "poet-model-basics",
+        "poet2-model-basics",
+        "progen2-model-basics",
+        "protbert-model-basics",
+        "proteinbert-model-basics",
+        "proteinmpnn-model-basics",
+        "prott5-model-basics",
+        "saprot-model-basics",
+        "tranception-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5b5815b74c0a0eb2",
+      "path": "references/guide-5b5815b74c0a0eb2.md",
+      "display_name": "Metabolism, transport and exposure extrapolation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "de46667011576742f869b8a94790aed8137b19dab60d3c89dc33c334eaadf88d",
+      "skill_ids": [
+        "metabolism-and-safety-triage"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5b712be7b72df3e3",
+      "path": "references/guide-5b712be7b72df3e3.md",
+      "display_name": "Protein model selection: frozen features versus adaptation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "6451749abf90ac404b687bfae4d089dafd377751718f3e1487023e95b837f3ee",
+      "skill_ids": [
+        "protein-model-selection"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5d94be3deec09503",
+      "path": "references/guide-5d94be3deec09503.md",
+      "display_name": "QM/MM region preparation: embedding, boundaries and charge",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "20a3b12b3cc654ca05708dff6a963394ec3348ece249543482df32c64175e599",
+      "skill_ids": [
+        "amber-qmmm-region-preparation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5e6c7b767b9c7bec",
+      "path": "references/guide-5e6c7b767b9c7bec.md",
+      "display_name": "Scientific fits: identifiability and prediction limits",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "scientific-computing"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "dc6f50d49b5377be60b422d8571c5062e9b2ff14e481fc987df2311c0f001e9e",
+      "skill_ids": [
+        "scientific-fit-identifiability"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5e805259c40eae27",
+      "path": "references/guide-5e805259c40eae27.md",
+      "display_name": "Structure-generation intake: task and geometry scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "structure-prediction"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "33b9004b57cfd3817b07359b660bc0ac39816d76c2126f61c146ea178bc3d3a2",
+      "skill_ids": [
+        "structure-generation-task-intake"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-5ef790cbf4c676be",
+      "path": "references/guide-5ef790cbf4c676be.md",
+      "display_name": "Peptide solvent ensembles: interfaces, events and kinetics",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "04437dd86c76e74e0f04b238ab71031ee900d69261ade48b85cd65f9abd52635",
+      "skill_ids": [
+        "solvent-dependent-peptide-ensemble-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-60997f10c283db02",
+      "path": "references/guide-60997f10c283db02.md",
+      "display_name": "PLM representations: tensors, pooling, windows and cache identity",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "61cf687f39057ea599804e11fbe107d9ccd011723f16ce6a08d85f912311aeb9",
+      "skill_ids": [
+        "plm-representation-contracts"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-62d369503b7ba749",
+      "path": "references/guide-62d369503b7ba749.md",
+      "display_name": "Sparse selectivity panels: comparable endpoints and censored ratios",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "72aeb69a66dd76aa07503d0c7e3f045467d8be5f168783b76f35538ac197a4a3",
+      "skill_ids": [
+        "selectivity-panel-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-635a0120a1e98715",
+      "path": "references/guide-635a0120a1e98715.md",
+      "display_name": "Quantum datasets: record, theory and benchmark scope",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "4eb4da789a4b39fe0505088ea8c9839eb7a03f858a4964a5cc7e3a8f8916e51c",
+      "skill_ids": [
+        "quantum-label-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-639ca5a6b0a5e3c5",
+      "path": "references/guide-639ca5a6b0a5e3c5.md",
+      "display_name": "PoET-2: retrieval and multimodal model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "8ad78cd0d5df034b0acbbca53144ac780cdcb9b357903763d87fc8ea22cfd1bd",
+      "skill_ids": [
+        "poet2-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-65549d26e754b7b5",
+      "path": "references/guide-65549d26e754b7b5.md",
+      "display_name": "ML potentials: simulation usability and omitted physics",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "scientific-computing"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "21a8d6f2587c5bc7cebb5d2cca502fd932cc44697773bbe14ce9673cb6a924d2",
+      "skill_ids": [
+        "quantum-ml-potential-domain-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-6913623c95ed9955",
+      "path": "references/guide-6913623c95ed9955.md",
+      "display_name": "ProGen2: causal sequence-model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "9b6b35c9c8150e28ad6639967eebca6e339a829ad41d42f267ccf125b6f3ed91",
+      "skill_ids": [
+        "progen2-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-6a4db3ac372e994e",
+      "path": "references/guide-6a4db3ac372e994e.md",
+      "display_name": "Induced proximity: binding, modeling and glue evidence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "7e432ad1ad1d7d4b81976e9690c741674b8eee7442a38fec78a0cab2545e5e73",
+      "skill_ids": [
+        "induced-proximity-evidence-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-70ba834dbc7b05ed",
+      "path": "references/guide-70ba834dbc7b05ed.md",
+      "display_name": "PLM probability calibration: optional fitting and protected evaluation",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "3dd3c310ac8ac9c352f8a10dfa745e33c7a3e2ef4cbd142fe53cfb278546020f",
+      "skill_ids": [
+        "plm-downstream-evaluation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-786ae0005d4e3f7f",
+      "path": "references/guide-786ae0005d4e3f7f.md",
+      "display_name": "Integrative structures: representation, restraints and convergence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "structural-biology"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "268562f00e6a0eb664168cc6f68ec9f4f74cbed1fe317b24dbc3c4f59569b951",
+      "skill_ids": [
+        "integrative-structure-model-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-78744be5a2e07b38",
+      "path": "references/guide-78744be5a2e07b38.md",
+      "display_name": "Joint sequence–structure states: maps, masks and endpoint compatibility",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-design"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "289251e26868bec7166af720a3b15ffa3b72defac7528bf2458e09523121e6af",
+      "skill_ids": [
+        "joint-sequence-structure-contracts"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-7cd2ee9dac6986bd",
+      "path": "references/guide-7cd2ee9dac6986bd.md",
+      "display_name": "Structure confidence: candidate pairing and comparison scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "structure-prediction"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "54c8cd8595373ca3f6958a692068c82f5e2d2c919883d66de28a382116cd320d",
+      "skill_ids": [
+        "structure-confidence-pairing"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-7dc8f5cb99867ed5",
+      "path": "references/guide-7dc8f5cb99867ed5.md",
+      "display_name": "Signed work and thermodynamic-cycle audit",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "4350be7ba564bcd83a8f2aab66abe435cce5048b7ed9c4fea2da1ffe18470033",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-7fc4f42f5a539dd4",
+      "path": "references/guide-7fc4f42f5a539dd4.md",
+      "display_name": "Thermophysical references: FreeSolv, SAMPL, ThermoML and NIST",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c677915c45ab544bb55afde45a50a195ff7a446d8a5ceb2cf747dcdab1488057",
+      "skill_ids": [
+        "thermophysical-reference-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-8046da1029ac006c",
+      "path": "references/guide-8046da1029ac006c.md",
+      "display_name": "PeptideCLM: chemical representation and release evidence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "56f5a66e17043c6b94b1ca72e0bd3b75f7b7fd537c5179bf43a119881453945e",
+      "skill_ids": [
+        "cyclic-peptide-chemical-model-contract"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-808afac2ed220b4b",
+      "path": "references/guide-808afac2ed220b4b.md",
+      "display_name": "Ankh: encoder–decoder model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f1f25736a9020fe8b8c8e22c99fa53bacdf14f436989069e448b3c8a014bf459",
+      "skill_ids": [
+        "ankh-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-86c8a42d163cf3b4",
+      "path": "references/guide-86c8a42d163cf3b4.md",
+      "display_name": "Well-tempered metadynamics: bias units, restart and audit",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "0051f86b2c879d12d2554075b084917ddc08d0b5ea1a91b1340f602dd74e9c2b",
+      "skill_ids": [
+        "well-tempered-metadynamics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-86e11ebbd5a47dee",
+      "path": "references/guide-86e11ebbd5a47dee.md",
+      "display_name": "Experimental structures: PDB, BMRB, EMDB and EMPIAR resources",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "fb3a02c85b40309d8342761420164e57c184672f83aec9b55f6ca9a52b2d2013",
+      "skill_ids": [
+        "experimental-structure-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-8a46288c4a3d9781",
+      "path": "references/guide-8a46288c4a3d9781.md",
+      "display_name": "Covalent-inhibitor assays: time-dependent kinetic interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "94e06449172f971699ca076f5c6996cc59833173c08e7b51db0596a3fc13ebf7",
+      "skill_ids": [
+        "covalent-inhibitor-kinetics-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-8e25272d4f43e3d7",
+      "path": "references/guide-8e25272d4f43e3d7.md",
+      "display_name": "SaProt: structure-aware input and encoder-loading profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f24c8c59d3846f36d48f9bfc44f6566d607d2c3fcbc5d17e2dbe4edb8eec343c",
+      "skill_ids": [
+        "saprot-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-99eb15d36a619bef",
+      "path": "references/guide-99eb15d36a619bef.md",
+      "display_name": "Synthesis and sourcing: route status and availability decisions",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "870f6c5f45aa0bb67c05d476a925225d0f0e873909444758420cc9a48cb61d74",
+      "skill_ids": [
+        "synthesis-and-sourcing-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-a0a165496fe404ec",
+      "path": "references/guide-a0a165496fe404ec.md",
+      "display_name": "MD sampling: trajectory identity, time and observable checks",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "40c86133c468d9cfd9864d6c436e798f330fb3bd328241001a12129760a7d8ef",
+      "skill_ids": [
+        "md-sampling-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-a609c48f9da3102c",
+      "path": "references/guide-a609c48f9da3102c.md",
+      "display_name": "Docking evidence: pose, cofolding and affinity distinctions",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "docking-and-screening"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "539f8713a5db7f8f1ef6664bc5c71f11a1ef5f773d156743f7f9fa4d91187c9a",
+      "skill_ids": [
+        "docking-evidence-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-a6a565e0ccfdefc9",
+      "path": "references/guide-a6a565e0ccfdefc9.md",
+      "display_name": "ProteinMPNN: scoring masks and design interpretation notes",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "7de0c0c2849433211b85d867f6fb28e4b43cbc8bb997a572ba9daf418c847db5",
+      "skill_ids": [
+        "proteinmpnn-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-a923daf821b3146c",
+      "path": "references/guide-a923daf821b3146c.md",
+      "display_name": "Keyed predictions: joins, ensembles and grouped metrics",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "49d03135d137aac92717d6e41e507847531d9bc95d7f64fc1240c37ab1e70292",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-abf42839809e3f92",
+      "path": "references/guide-abf42839809e3f92.md",
+      "display_name": "PLM features and labels: residue alignment and pooling handoff",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "993522a1735d464301930c0428ee22c970537183aaef612a6ffbae827a92de1c",
+      "skill_ids": [
+        "plm-downstream-evaluation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-ad2b23ba2e6d4dbc",
+      "path": "references/guide-ad2b23ba2e6d4dbc.md",
+      "display_name": "Matched molecular pairs: restricted fragmentation and reconstruction",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "0bb5920c94123cba99803f8dc4c77b815443f5d26c8bf72c8058f319fdfc0704",
+      "skill_ids": [
+        "sar-matched-molecular-pairs"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-aef5fbd89a265eac",
+      "path": "references/guide-aef5fbd89a265eac.md",
+      "display_name": "Prediction metrics: aggregate and ensemble definitions",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "0d876e89333fd97f693a38ce2013ed39c422cf379758589ca5b0506fc5ec7e35",
+      "skill_ids": [
+        "plm-evaluation-and-ensembles"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-b0f8f4aa4c96e193",
+      "path": "references/guide-b0f8f4aa4c96e193.md",
+      "display_name": "Degradation responses: DC50, Dmax, controls and endpoint context",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "1c909eb442814815679b52b6a24371b85142982a2bb82415d16bd7e228c11155",
+      "skill_ids": [
+        "induced-proximity-evidence-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-b607b5eece7f472d",
+      "path": "references/guide-b607b5eece7f472d.md",
+      "display_name": "MSA Transformer: aligned sequence-model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "08ab1b4714fb0aa45fd56594476adeee01a178c4e8874fced14f90bcf9ac6e88",
+      "skill_ids": [
+        "msa-transformer-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-b6ee3126ef13f2ef",
+      "path": "references/guide-b6ee3126ef13f2ef.md",
+      "display_name": "ProtT5: encoder representations and checkpoint-specific objectives",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "e1e387fa2c01767470319401ec5c6ffa871cca90ecf437ff3be15d071af6c650",
+      "skill_ids": [
+        "prott5-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-b96446ac0dbfc17e",
+      "path": "references/guide-b96446ac0dbfc17e.md",
+      "display_name": "Homology/function transfer: time-correct labels and coverage",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "sequence-bioinformatics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "13e46dafda823a1d7a73f3c0beb591fc429f3e8ced6fbffd8da51f0d6526ef82",
+      "skill_ids": [
+        "protein-homology-search"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-b98788a89c35f5f3",
+      "path": "references/guide-b98788a89c35f5f3.md",
+      "display_name": "Conditional protein design: constraints and independent evaluation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-design"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c1faba783322f35b458f2684c119d3e84e26c6f079963e73bf8ccb2124e50a76",
+      "skill_ids": [
+        "conditional-protein-generation-audit"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-bb02c69626416d0d",
+      "path": "references/guide-bb02c69626416d0d.md",
+      "display_name": "PK exposure: units, terminal diagnostics and microsomal example",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "17f14859ea9cb8a3ed74b7fc9e13b14051db0645092b869064c703588242b23e",
+      "skill_ids": [
+        "adme-pk-exposure-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-be884359ece904b0",
+      "path": "references/guide-be884359ece904b0.md",
+      "display_name": "MD protocols: ATLAS, GPCRmd, MemProtMD and FAIRMD resources",
+      "summary": "Resource-selection notes that distinguish record types, source roles and evidence limits.",
+      "role": "resource-guide",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "8c6e60106ded3e4ba8e810125af6855cad22ee090a37b65c2481f59c3b23c2c1",
+      "skill_ids": [
+        "md-protocol-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-bf84d2aaa1c3b0bc",
+      "path": "references/guide-bf84d2aaa1c3b0bc.md",
+      "display_name": "Assay structural alerts: interpretation and counterassay limits",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "683af3836bee2aa37a234abc4a5e6c11bc5f3cb3a3a28cee4d0394c884eae051",
+      "skill_ids": [
+        "assay-interference-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-c0e2188bc25f3957",
+      "path": "references/guide-c0e2188bc25f3957.md",
+      "display_name": "PLM generalization: source-supported evaluation decisions",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "00a47d3fe267a207d3e9178c1ef4793eb38b86102be621a05bc3d71dde714533",
+      "skill_ids": [
+        "plm-downstream-evaluation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [
+        "guide-4e8bb9a38a5e0547"
+      ],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-c0f1c5f7ab815ce2",
+      "path": "references/guide-c0f1c5f7ab815ce2.md",
+      "display_name": "Covalent kinetics: model, rate units and identifiability",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "d2343a4466212a9873773c7505684ce8fc9a57aac2c7a87a5d58c32c40399411",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-c2fd6294b60de894",
+      "path": "references/guide-c2fd6294b60de894.md",
+      "display_name": "Pathway and TF activity: enrichment and annotation context",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "systems-biology"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "527f3bb2711cc4784eee3dfbd926a2b0255e24d54c1419288f039f50aa0df86c",
+      "skill_ids": [
+        "pathway-transcription-factor-activity"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-c30f1afea5ff4ac2",
+      "path": "references/guide-c30f1afea5ff4ac2.md",
+      "display_name": "Restricted reactions: atom maps and reversible bookkeeping",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "d8e898b14b536cc6726190eec6bc94105d6738250207d34f2d8a01ed001ed8e1",
+      "skill_ids": [
+        "reaction-retrosynthesis-checks"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-c4f038016761823d",
+      "path": "references/guide-c4f038016761823d.md",
+      "display_name": "Tranception: autoregressive and retrieval model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "757130fe67ab1838a3573f7ba347d6f122992f101b84987cc518e637ab427db3",
+      "skill_ids": [
+        "tranception-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-cb0bed9c34f079a3",
+      "path": "references/guide-cb0bed9c34f079a3.md",
+      "display_name": "CARP: convolutional sequence-model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "ca522320750324dd6097073970d9f08b7e4457794466658cc887086bfd5db792",
+      "skill_ids": [
+        "carp-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-cb999d17d6d22cdd",
+      "path": "references/guide-cb999d17d6d22cdd.md",
+      "display_name": "Docking validation: candidate selection, physical checks and task metrics",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "docking-and-screening"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c3434e832b32a7322eeb2be4a413caf736cbb8ae913b26b769a8784daf9db82f",
+      "skill_ids": [
+        "docking-evidence-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-cf3811ba68931d90",
+      "path": "references/guide-cf3811ba68931d90.md",
+      "display_name": "Orthology-aware function transfer: relationships and evidence",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "sequence-bioinformatics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f534d2105d1b6f1918a259aa29402fdf57118d0e2e89b8e9253ae2647ae8a6a4",
+      "skill_ids": [
+        "orthology-aware-function-transfer"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-cf6dfc4d84905614",
+      "path": "references/guide-cf6dfc4d84905614.md",
+      "display_name": "Molecular symmetry: groups, parity and identity conventions",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "scientific-computing"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "21186cf155cc6e7eaf8b311b70df29229bbc5d13b28447b3796e019aee4d4edb",
+      "skill_ids": [
+        "molecular-symmetry-parity-audit"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d01e22692c9665c2",
+      "path": "references/guide-d01e22692c9665c2.md",
+      "display_name": "QSAR applicability: group-aware calibration and domain checks",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "3dcdf2e8f6aa87818e24d72e4d8ab693f821e069d9a9a27bfca4e29dcc04a89f",
+      "skill_ids": [
+        "qsar-applicability-calibration-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d0beaa15936be7d9",
+      "path": "references/guide-d0beaa15936be7d9.md",
+      "display_name": "Membrane proteins: bilayer construction and parameter compatibility",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "4137758fd1d5f2af80dc293f23b0cb88dc1fb40671c1b8b8feeb4464334242d3",
+      "skill_ids": [
+        "membrane-protein-bilayer-construction"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d38f5d0a06400095",
+      "path": "references/guide-d38f5d0a06400095.md",
+      "display_name": "Ligand QM torsions: conformers, electronic methods and standard states",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "ede4fd97001419048c77a7dcdb0e8d6f728d6d80bb1636c74f746314953c74e2",
+      "skill_ids": [
+        "ligand-qm-torsion-scan"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d4a1ba37d720999c",
+      "path": "references/guide-d4a1ba37d720999c.md",
+      "display_name": "Antibody structures: loop, docking and design source locators",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-design"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f46ba8cf2bedcb53b533df84e533950a5b66faa81e612a74be2d8e5a5e243c71",
+      "skill_ids": [
+        "antibody-structure-uncertainty-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d734f627320621fb",
+      "path": "references/guide-d734f627320621fb.md",
+      "display_name": "Plans and receipts: execution evidence and release reconciliation",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "410427f59ff02c703b2f861b336d6bef86952b839871f3ae2ea427f728f61374",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-d7fcf8b9ea48b522",
+      "path": "references/guide-d7fcf8b9ea48b522.md",
+      "display_name": "Target genetics: perturbation proxies and drug-evidence limits",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "f2ffd3100838989a25a333480883d1705d0f84362a3d0802dce575a5f0f93e8a",
+      "skill_ids": [
+        "genetic-target-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d8475309e9e4fcbd",
+      "path": "references/guide-d8475309e9e4fcbd.md",
+      "display_name": "PLM adapters: configuration, identity and release boundaries",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "97e1e6fe18edd40f518e0b833ae1213ec3a6e01f1b23dff64f904c548e9e350e",
+      "skill_ids": [
+        "plm-adapter-identity-cache"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-d99ac911244a7b81",
+      "path": "references/guide-d99ac911244a7b81.md",
+      "display_name": "Safety liabilities: assay, exposure and model interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "61be64a783fcb0c894b4a0934133f33b0d412d24ec16ab899c37776713904db6",
+      "skill_ids": [
+        "metabolism-and-safety-triage"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-dacce0ab5eb30852",
+      "path": "references/guide-dacce0ab5eb30852.md",
+      "display_name": "Cryo-EM maps: half-map lineage and validation scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "structural-biology"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c3c2fd1a53691ece1b1ceaa60a8dc830e3b9e9babdf917b9a59171192defeebd",
+      "skill_ids": [
+        "cryoem-map-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-dae415b01683c5f7",
+      "path": "references/guide-dae415b01683c5f7.md",
+      "display_name": "Markov states: kinetic support and observable-specific interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "36718afd44e0f7e94431eb4fdd8921b01ded982956672f40d3c59b4646de7e58",
+      "skill_ids": [
+        "markov-state-kinetic-validation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-daf8074659b5006f",
+      "path": "references/guide-daf8074659b5006f.md",
+      "display_name": "RNA-seq transcript import: isoform composition and length offsets",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "transcriptomics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "6807222ceb932bc5044dba3adbe28cc681f6779910e2a2d40a742d6bd69b5cbb",
+      "skill_ids": [
+        "bulk-rnaseq-transcript-aware-import"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-db0daa809cbb8d30",
+      "path": "references/guide-db0daa809cbb8d30.md",
+      "display_name": "ESMC: masked sequence-representation model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "0009eed62aa3bb43b5755384adc2a16df6a289ab3d67274e2d0e62b42bb37762",
+      "skill_ids": [
+        "esmc-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-dc617c7b06b3bb51",
+      "path": "references/guide-dc617c7b06b3bb51.md",
+      "display_name": "Small-molecule analysis: MS/MS and NMR evidence interpretation",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "small-molecules"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "47951fd456b28800b0f151c9541873dce618d0d7989168de0ef8a871158efc74",
+      "skill_ids": [
+        "small-molecule-analytical-evidence"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-dd6e5873da82b1f9",
+      "path": "references/guide-dd6e5873da82b1f9.md",
+      "display_name": "Membrane trajectories: area definitions and finite-size effects",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "8250b04f22fc5a0eb7cc04faf855e410b001a38b3e3daf6a67d6a66f5a8fabe8",
+      "skill_ids": [
+        "membrane-lipid-trajectory-analysis"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-de89e39a42f27f58",
+      "path": "references/guide-de89e39a42f27f58.md",
+      "display_name": "Drug-target evidence: API schema and identifier granularity",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "870a90758531011dc2e224cbd89ac5b06029e10564172e42348bdd1eafc8bf98",
+      "skill_ids": [
+        "drug-target-evidence-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e1494f5337af00c7",
+      "path": "references/guide-e1494f5337af00c7.md",
+      "display_name": "MD accelerators: matched workload and actual-work comparison",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "09d0b9ce97e10d3d952e28d56788de584f9805d936369634a3b96977a445625b",
+      "skill_ids": [
+        "md-accelerator-profiling"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e43b84cd84131210",
+      "path": "references/guide-e43b84cd84131210.md",
+      "display_name": "Membrane permeation: restrained diffusion and coordinate scope",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "03ba877bd651a7ea5d04643f7aa9d62f176402ca68ebe2cf74bd75547a4b7fb0",
+      "skill_ids": [
+        "membrane-permeation-pmf-interpretation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e552667dd15177e7",
+      "path": "references/guide-e552667dd15177e7.md",
+      "display_name": "ESM-2: masked sequence-model profile",
+      "summary": "Model-family overview of objectives, inputs, checkpoint context and stated limits.",
+      "role": "model-profile",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "d68329913adad57cc3eb3eb25331ab38dbcdab5f4566cfae402dc1e55f28da2f",
+      "skill_ids": [
+        "esm2-model-basics"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e5a83502d7fe3793",
+      "path": "references/guide-e5a83502d7fe3793.md",
+      "display_name": "OpenMM restart: restored state and reporting comparison",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "c481fd1026f9b7dea3a4348e507608de4f16774cef0cbeaf87fa4e582702692f",
+      "skill_ids": [
+        "openmm-restart"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e802292f39fb0825",
+      "path": "references/guide-e802292f39fb0825.md",
+      "display_name": "MMPBSA/MMGBSA: conditional protocol and decomposition decisions",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "molecular-dynamics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "89245b4f495cfb0759c0657dba078fede71d21bf44a95b098cb1396f9a0f7eda",
+      "skill_ids": [
+        "endpoint-mmpbsa-mmgbsa-review"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-e8d1820a3749aa56",
+      "path": "references/guide-e8d1820a3749aa56.md",
+      "display_name": "Source lookup: bounded retrieval and passage integrity",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "scientific-evidence"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "7dc33d4f9970889eb67b24f9e0b1c082cdcd5335fcd591f3fa0bfb63972acbeb",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-f0ab13e13c4f3ded",
+      "path": "references/guide-f0ab13e13c4f3ded.md",
+      "display_name": "Structure selection: identity, ranking and oracle provenance",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "structure-prediction"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "00aa9cdf19eb898f92aea1b51cdbe5071863f3d5a4f5b4808090c5badcd360cb",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-f0c99e90dbbb813c",
+      "path": "references/guide-f0c99e90dbbb813c.md",
+      "display_name": "Combination response: aggregation and Bliss/HSA arithmetic",
+      "summary": "Task-specific identity, field, numerical or evaluation checks with explicit scope boundaries.",
+      "role": "artifact-and-evaluation-contract",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "00ca941dde155965c50b81842e44df304d2f1f3726ac41eeb3ce0a530018f61c",
+      "skill_ids": [],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "retained-unlinked-note"
+    },
+    {
+      "guide_id": "guide-f0e69f57011835ab",
+      "path": "references/guide-f0e69f57011835ab.md",
+      "display_name": "PLM adaptation: source-supported fine-tuning decisions",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "protein-language-models"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "828118111a357653ff0707b85f52f420b9b0eacf8f38bae5d8ea958debd0df84",
+      "skill_ids": [
+        "plm-adaptation-design"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-f2a056483df58fb4",
+      "path": "references/guide-f2a056483df58fb4.md",
+      "display_name": "Protein domains: thresholds, architecture and function-transfer checks",
+      "summary": "Bounded interpretation decisions and source context for the named scientific task.",
+      "role": "scientific-decision-notes",
+      "topics": [
+        "sequence-bioinformatics"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "bea7cc48692f5ce5c759f7cade785b3fd62c4721976a57f89200feb1857559b5",
+      "skill_ids": [
+        "protein-domain-profile-annotation"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    },
+    {
+      "guide_id": "guide-f57b88877f4adc67",
+      "path": "references/guide-f57b88877f4adc67.md",
+      "display_name": "Lead prioritization: canonical specialist handoffs",
+      "summary": "Supporting workflow choices and handoff checks for the linked task.",
+      "role": "workflow-support",
+      "topics": [
+        "drug-discovery"
+      ],
+      "descriptor_basis": "Authored navigation metadata derived from guide content and actual linking-skill catalog context; not a new scientific claim or validation label.",
+      "sha256": "b06e356e4d7749951496dae178e54f9debccaeba5998e0f22688d2a0f4736c76",
+      "skill_ids": [
+        "lead-series-prioritization"
+      ],
+      "indirect_skill_ids": [],
+      "links_to_guide_ids": [],
+      "referenced_by_guide_ids": [],
+      "link_status": "direct-skill-links"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Runtime/private artifacts do not belong in this instructional library.
+private/
+/deployments/
+/results/
+/source-fulltext/
+/papers/
+/manuals/
+/datasets/
+/weights/
+/checkpoints/
+/models/
+/.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.local.json
+*.pem
+*.key
+*.safetensors
+*.ckpt
+*.pt
+*.pth

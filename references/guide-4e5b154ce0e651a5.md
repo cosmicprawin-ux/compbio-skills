@@ -1,0 +1,3 @@
+# Relative-potential comparison contract
+
+Bind each declared system and repeat to exact reference/candidate topology/input hashes, matching coordinates/state, engine/build and native potential-energy outputs. Require every declared system/repeat and compare energies under explicit units and a predeclared tolerance policy. If reported differences/pass flags are supplied, cross-check them against the actual values; a caller assertion is not trusted proof. A tolerance chosen for one controlled comparison is not a universal force-field accuracy threshold. No implementation or native potential result is bundled.

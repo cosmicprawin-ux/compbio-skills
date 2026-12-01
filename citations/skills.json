@@ -1,0 +1,4571 @@
+{
+  "schema_version": 1,
+  "association_types": {
+    "curated-topic-reference": "Newly selected topical background/implementation reference; no historical provenance or claim verification asserted."
+  },
+  "skills": [
+    {
+      "skill_id": "absolute-binding-restraint-validation",
+      "source_ids": [
+        "ref-3ecaccbad92e7b109d93"
+      ],
+      "citation_file": "citations/by-skill/absolute-binding-restraint-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "adme-endpoint-context-curation",
+      "source_ids": [
+        "ref-3081237230394a1bcc9d",
+        "ref-50cac17b19cb92b13743",
+        "ref-eb4b7f650fa927c106bc",
+        "ref-f80972bd8cf0e8a16e79"
+      ],
+      "citation_file": "citations/by-skill/adme-endpoint-context-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "adme-pk-exposure-validation",
+      "source_ids": [
+        "ref-0f343e73225b5e9c58bb"
+      ],
+      "citation_file": "citations/by-skill/adme-pk-exposure-validation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0f343e73225b5e9c58bb",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "admet-label-curation",
+      "source_ids": [
+        "ref-26212fa1d6cc455b2971",
+        "ref-415c0f3f15e0549a135a",
+        "ref-69830373ba820692c61c"
+      ],
+      "citation_file": "citations/by-skill/admet-label-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "admet-lead-optimization-review",
+      "source_ids": [
+        "ref-39106c0419d7926f8535",
+        "ref-b7298a3d13d50704dfbe"
+      ],
+      "citation_file": "citations/by-skill/admet-lead-optimization-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-39106c0419d7926f8535",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-b7298a3d13d50704dfbe",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "afdb-confidence-review",
+      "source_ids": [
+        "ref-910c1c33493e3a0a02a3"
+      ],
+      "citation_file": "citations/by-skill/afdb-confidence-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-910c1c33493e3a0a02a3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "alchemical-free-energy-setup",
+      "source_ids": [
+        "ref-052fc89cf6ca9d8bee5c",
+        "ref-05f34654d603d5b79e4e",
+        "ref-1f5dc4edbe355b16f7ca",
+        "ref-21e375de00d430c92bfc",
+        "ref-5f806e459484ddf34960",
+        "ref-79e8a36d854be5b5f402",
+        "ref-81630c34419d7f1e73b0",
+        "ref-87e3813544aec9184958",
+        "ref-bb3dfec1153507282e26",
+        "ref-c42946894d4b4f9f76ba",
+        "ref-d56180005fabaee6896d",
+        "ref-dcd76a54ba917b2f3b87",
+        "ref-f4684952dece7399278d"
+      ],
+      "citation_file": "citations/by-skill/alchemical-free-energy-setup.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "allosteric-mechanism-evidence",
+      "source_ids": [
+        "ref-102fd7a4c76161c3dc00",
+        "ref-6c9fef5475d6f1ead055",
+        "ref-74fafbb61d2304114390",
+        "ref-853882d6cb3e5d7281a0",
+        "ref-8596e08aedf8712fa2ed",
+        "ref-9a0d25eff2fbae5db6fd",
+        "ref-b0b077c39862b6b5db62",
+        "ref-c579626b569bd616fa76",
+        "ref-d2059460c7cf0c13bb54"
+      ],
+      "citation_file": "citations/by-skill/allosteric-mechanism-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "allosteric-network-comparison",
+      "source_ids": [
+        "ref-6c9fef5475d6f1ead055",
+        "ref-853882d6cb3e5d7281a0",
+        "ref-8596e08aedf8712fa2ed",
+        "ref-9a0d25eff2fbae5db6fd",
+        "ref-bdd359223d8e1fa7beb5",
+        "ref-e4e5614f6e026576c1de"
+      ],
+      "citation_file": "citations/by-skill/allosteric-network-comparison.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "alphafold2-prediction-workflow",
+      "source_ids": [
+        "ref-e8b9167a5caa060d9449"
+      ],
+      "citation_file": "citations/by-skill/alphafold2-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-e8b9167a5caa060d9449",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "alphafold3-input-review",
+      "source_ids": [
+        "ref-14cc6dec9bdcee72e7ab",
+        "ref-839e5546e04889f17da2"
+      ],
+      "citation_file": "citations/by-skill/alphafold3-input-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "alphafold3-prediction-workflow",
+      "source_ids": [
+        "ref-14cc6dec9bdcee72e7ab",
+        "ref-70edd748cfaa2a19a23f"
+      ],
+      "citation_file": "citations/by-skill/alphafold3-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-14cc6dec9bdcee72e7ab",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-70edd748cfaa2a19a23f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "amber-constant-ph-validation",
+      "source_ids": [
+        "ref-0737a9b712dcb4ab8c63",
+        "ref-5f508e5178ed1993f78e"
+      ],
+      "citation_file": "citations/by-skill/amber-constant-ph-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-equilibration",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-a694820dbf531a3a93d5"
+      ],
+      "citation_file": "citations/by-skill/amber-equilibration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-minimization",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-d311bb3090faeb4b83b5"
+      ],
+      "citation_file": "citations/by-skill/amber-minimization.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-production",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-ec356b39038d5cb64eba"
+      ],
+      "citation_file": "citations/by-skill/amber-production.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-qmmm-region-preparation",
+      "source_ids": [
+        "ref-077b020a66fdac21fe07"
+      ],
+      "citation_file": "citations/by-skill/amber-qmmm-region-preparation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-restart",
+      "source_ids": [
+        "ref-006986126c97218b8538",
+        "ref-a694820dbf531a3a93d5",
+        "ref-ec356b39038d5cb64eba"
+      ],
+      "citation_file": "citations/by-skill/amber-restart.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-system-preparation",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-562ff6dae45fc9c2d54b",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-d311bb3090faeb4b83b5"
+      ],
+      "citation_file": "citations/by-skill/amber-system-preparation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "amber-ti-output-review",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-bc49fec21fa61ae054d1"
+      ],
+      "citation_file": "citations/by-skill/amber-ti-output-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ankh-model-basics",
+      "source_ids": [
+        "ref-3d24e83893f6863323de"
+      ],
+      "citation_file": "citations/by-skill/ankh-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "antibody-antigen-interface-audit",
+      "source_ids": [
+        "ref-3fc0921afd1d2fe2196b",
+        "ref-a3cdc5541d639c90a3f7",
+        "ref-ee42ebfad38a7b1a43e7"
+      ],
+      "citation_file": "citations/by-skill/antibody-antigen-interface-audit.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "antibody-developability-liability-review",
+      "source_ids": [
+        "ref-02590da2dbcf0da65ba8",
+        "ref-12b3cfaee36215a6da3d",
+        "ref-37a6f2fefd783512200d",
+        "ref-48c50c75b6333c51d9f1",
+        "ref-bf5f472eb4572deed1c9",
+        "ref-dafc59c0cef387e28b87"
+      ],
+      "citation_file": "citations/by-skill/antibody-developability-liability-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "antibody-numbering-domain-mapping",
+      "source_ids": [
+        "ref-333f4c61ab6f6f249dbc",
+        "ref-3fc0921afd1d2fe2196b",
+        "ref-4ece8cb0aadf334f62ee",
+        "ref-55c676931b67438a55c8",
+        "ref-7b8c356396b97d81045e",
+        "ref-b81f20020946d82d913e",
+        "ref-f1611ca90888ec5cb217"
+      ],
+      "citation_file": "citations/by-skill/antibody-numbering-domain-mapping.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "antibody-repertoire-structure-evidence",
+      "source_ids": [
+        "ref-0a3fd6c71c903b0428a0",
+        "ref-0e28ed1bcac932b4933c",
+        "ref-165a6ce341bc1aa4b9c8",
+        "ref-1c52124559a4d120a025",
+        "ref-24c604c6ecaa3158d710",
+        "ref-280365bad0a673682732",
+        "ref-280cf86286d779e4b489",
+        "ref-34934cf72b9beb18d1cb",
+        "ref-3a0ad9804ae821796c6e",
+        "ref-3fc0921afd1d2fe2196b",
+        "ref-4272c16ee394f9a48abc",
+        "ref-52caf1412c0513cc42c5",
+        "ref-6535e8b8fca295aa27c8",
+        "ref-7d43c71f385f3fc9af96",
+        "ref-8ba2c535704ecbc1212e",
+        "ref-8e239300414a129366f7",
+        "ref-984f09644dd91f367e03",
+        "ref-9c112eee5d0acaec1b88",
+        "ref-9f7588915da392552515",
+        "ref-af5f25d6d808356ea539",
+        "ref-b17a8215337e02c8f50f",
+        "ref-b67533f4d0c271d387bc",
+        "ref-c03eb3d4c34eb01e6454",
+        "ref-d037694feab06d956a82",
+        "ref-e258eec38a8df82f7490"
+      ],
+      "citation_file": "citations/by-skill/antibody-repertoire-structure-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "antibody-structure-uncertainty-review",
+      "source_ids": [
+        "ref-17cb42e8e4c5144f2f4d",
+        "ref-372cc99819c0eb56d888",
+        "ref-7b8c356396b97d81045e",
+        "ref-91e49e8d5e2404d2f4dd",
+        "ref-a3cdc5541d639c90a3f7",
+        "ref-ca4fe53ee4a9d8841aee",
+        "ref-ee42ebfad38a7b1a43e7"
+      ],
+      "citation_file": "citations/by-skill/antibody-structure-uncertainty-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "apo-holo-structure-review",
+      "source_ids": [
+        "ref-0194dacea967a6ec0531",
+        "ref-70edd748cfaa2a19a23f",
+        "ref-910c1c33493e3a0a02a3",
+        "ref-93eb180b032e6408c3a5",
+        "ref-e6d75a9e15f434bf42df"
+      ],
+      "citation_file": "citations/by-skill/apo-holo-structure-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "assay-aware-affinity-modeling",
+      "source_ids": [
+        "ref-2de7e0619e279943cae1",
+        "ref-4069695a302d9984aff9",
+        "ref-64954b31ac3c0e71ce49",
+        "ref-edded2c3c5f796cfaa85",
+        "ref-f3b528d400a9d5aeeb0c"
+      ],
+      "citation_file": "citations/by-skill/assay-aware-affinity-modeling.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "assay-interference-review",
+      "source_ids": [
+        "ref-1b115980bc43b7be65e6",
+        "ref-290baae8a80b0772b4e6",
+        "ref-d76fbf332dbff154ccbf"
+      ],
+      "citation_file": "citations/by-skill/assay-interference-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "backbone-sequence-constraint-validation",
+      "source_ids": [
+        "ref-9039aae134c6b486a5e4"
+      ],
+      "citation_file": "citations/by-skill/backbone-sequence-constraint-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "backbone-sequence-design-handoff",
+      "source_ids": [
+        "ref-b4f602d92b8a264333d1",
+        "ref-e7ca696e3450134b4f72"
+      ],
+      "citation_file": "citations/by-skill/backbone-sequence-design-handoff.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-b4f602d92b8a264333d1",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e7ca696e3450134b4f72",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "backbone-torsion-validation",
+      "source_ids": [
+        "ref-19b11ec929aee1f9dcdc",
+        "ref-1ed0fc58ece83e826063"
+      ],
+      "citation_file": "citations/by-skill/backbone-torsion-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bayesian-ensemble-refinement",
+      "source_ids": [
+        "ref-9af1a78475b4f7e6fd6a",
+        "ref-9d1492fcf05101bdbf2a",
+        "ref-b0365602bbf5e8b7a266",
+        "ref-c5a6a8fe038b6bdb8c0c",
+        "ref-df3fc3eb5501d96b58b8",
+        "ref-ff233e33ec46de70271b"
+      ],
+      "citation_file": "citations/by-skill/bayesian-ensemble-refinement.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "binding-engagement-response-reconciliation",
+      "source_ids": [
+        "ref-0ae5fef651281608dee7",
+        "ref-22400494d7600cf53968",
+        "ref-d059fcb2912466f5743a",
+        "ref-df23735e7eeb4afd0099"
+      ],
+      "citation_file": "citations/by-skill/binding-engagement-response-reconciliation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bioactivity-affinity-evidence",
+      "source_ids": [
+        "ref-280365bad0a673682732",
+        "ref-2db812e19f07d9d2b2b5",
+        "ref-3c945e1991a221cd0354",
+        "ref-498bf0eff1105bd61ad9",
+        "ref-616fb566830276e95d61",
+        "ref-666d59b6587b99ab31e1",
+        "ref-6cfd249a6fe9cddae0b2",
+        "ref-7ef571ccfc9bce847d76",
+        "ref-84194f1ccf9d1f313dc5",
+        "ref-96b67ea0636f227f0238",
+        "ref-a802932deddecc46dab7",
+        "ref-acbc4c5442c0af979cdb",
+        "ref-b1e2da4f013d36ed93cb",
+        "ref-b7298a3d13d50704dfbe",
+        "ref-bd35192d2ab1e1ffcfa9",
+        "ref-bd53803e0fa11801438c",
+        "ref-d1aecf1a1ca1a924d56c",
+        "ref-d4fb97280326bf05d252",
+        "ref-e20e16fc081b66275d9a",
+        "ref-e3cb14c3c0d8d65573f2",
+        "ref-fd15a036400612ae83ce"
+      ],
+      "citation_file": "citations/by-skill/bioactivity-affinity-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bioactivity-record-curation",
+      "source_ids": [
+        "ref-27b0af9c477944ede553",
+        "ref-30c0bf58a26084a9c887",
+        "ref-39106c0419d7926f8535",
+        "ref-a2dce7a562c25e48bf90",
+        "ref-d7b176f0fa11d081a1b0",
+        "ref-f2212075da22834b9538"
+      ],
+      "citation_file": "citations/by-skill/bioactivity-record-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bioemu-ensemble-generation",
+      "source_ids": [
+        "ref-c1f87ffd7cae042ce0f9"
+      ],
+      "citation_file": "citations/by-skill/bioemu-ensemble-generation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-c1f87ffd7cae042ce0f9",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "bioemu2-structure-ensemble-intake",
+      "source_ids": [
+        "ref-d86811452c76409e7077"
+      ],
+      "citation_file": "citations/by-skill/bioemu2-structure-ensemble-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "biopython-fasta-mapping",
+      "source_ids": [
+        "ref-0ad22c400661906045f0",
+        "ref-1e5d36d039c5f8afb9ee",
+        "ref-1efaf4de8f61f4d865a6",
+        "ref-3562d060b2c5da9df3f7",
+        "ref-37c6c1368c3f266410b7",
+        "ref-673fd2713b3541c44943",
+        "ref-8de4f204cbda85824667",
+        "ref-fe11453357bcc6cbba1f"
+      ],
+      "citation_file": "citations/by-skill/biopython-fasta-mapping.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "boltz2-input-review",
+      "source_ids": [
+        "ref-3d7badaa30c7b11ed1f3",
+        "ref-8f505b452625b0172611"
+      ],
+      "citation_file": "citations/by-skill/boltz2-input-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "boltz2-prediction-workflow",
+      "source_ids": [
+        "ref-8f505b452625b0172611"
+      ],
+      "citation_file": "citations/by-skill/boltz2-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-8f505b452625b0172611",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "bulk-rnaseq-count-intake",
+      "source_ids": [
+        "ref-05e2db796328f1b3a76f",
+        "ref-3d47e00e5edd1109c408",
+        "ref-407db2da5cb042e853a4",
+        "ref-7561568dfa3e6c5d42e7"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-count-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-design-replication",
+      "source_ids": [
+        "ref-4046648c52d0aa85cc86",
+        "ref-abad2b2e536eda3c9f39",
+        "ref-c9344ad395f5ad0d9fff",
+        "ref-f64abcdc4dbf5bc29304"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-design-replication.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-differential-expression",
+      "source_ids": [
+        "ref-05e2db796328f1b3a76f",
+        "ref-407db2da5cb042e853a4",
+        "ref-5647e3f56318c2417942",
+        "ref-ab1be174123ab9e58632"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-differential-expression.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "bulk-rnaseq-expression-evidence",
+      "source_ids": [
+        "ref-05e2db796328f1b3a76f",
+        "ref-114f332821b3a5f67236",
+        "ref-32d3295ab9a291861f9a",
+        "ref-36520224375fcd29307e",
+        "ref-71871fc7268651b700a2",
+        "ref-fc67245166f4df672a72"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-expression-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-fastq-qc",
+      "source_ids": [
+        "ref-78be75f63ae9637e587d"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-fastq-qc.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-78be75f63ae9637e587d",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "bulk-rnaseq-identity-model-intake",
+      "source_ids": [
+        "ref-3ff5d5b77f43b1ff2524",
+        "ref-4046648c52d0aa85cc86",
+        "ref-7561568dfa3e6c5d42e7",
+        "ref-f64abcdc4dbf5bc29304"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-identity-model-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-quantification-handoff",
+      "source_ids": [
+        "ref-671a8be20cbbd83fa0b0"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-quantification-handoff.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-reference-compatibility",
+      "source_ids": [
+        "ref-682ab121c8bc4b935d39"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-reference-compatibility.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-682ab121c8bc4b935d39",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "bulk-rnaseq-study-archive-lineage",
+      "source_ids": [
+        "ref-1964ff6210a3d270e673",
+        "ref-2298a95600fb6e0f8c20",
+        "ref-430c1127396d833af85b",
+        "ref-452e8f893eb1a2f79e02",
+        "ref-4edfdbab6d0daac14889",
+        "ref-7561568dfa3e6c5d42e7",
+        "ref-8ee07597b3aa2699f4d8",
+        "ref-9d511d4497451df2b18f",
+        "ref-aefcd9a88181c4f72898"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-study-archive-lineage.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "bulk-rnaseq-transcript-aware-import",
+      "source_ids": [
+        "ref-8a7c9383c7db845ef97e",
+        "ref-a37e2cfccf308fca73ad",
+        "ref-ac50bbf32d5f1fe3b6f6",
+        "ref-b7496d34ee56b87c0f44"
+      ],
+      "citation_file": "citations/by-skill/bulk-rnaseq-transcript-aware-import.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "buried-solvent-accessible-area",
+      "source_ids": [
+        "ref-c04aa06c4a78174c9a5a"
+      ],
+      "citation_file": "citations/by-skill/buried-solvent-accessible-area.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "carp-model-basics",
+      "source_ids": [
+        "ref-91bcaa55d6162ec23897"
+      ],
+      "citation_file": "citations/by-skill/carp-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "cdk2-apo-holo-review",
+      "source_ids": [
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/cdk2-apo-holo-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "cellular-drug-response-evidence",
+      "source_ids": [
+        "ref-3c52094f03fde84bd22a",
+        "ref-a4e1765b79c73a891f66",
+        "ref-c234df6eb87671ba34b7"
+      ],
+      "citation_file": "citations/by-skill/cellular-drug-response-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "chai1-input-review",
+      "source_ids": [
+        "ref-652a842bdb4314c6c9ca"
+      ],
+      "citation_file": "citations/by-skill/chai1-input-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-652a842bdb4314c6c9ca",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "chai1-prediction-workflow",
+      "source_ids": [
+        "ref-652a842bdb4314c6c9ca"
+      ],
+      "citation_file": "citations/by-skill/chai1-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-652a842bdb4314c6c9ca",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "check-strenda-reporting-completeness",
+      "source_ids": [
+        "ref-1afeec9a68f8b9c8e4a0"
+      ],
+      "citation_file": "citations/by-skill/check-strenda-reporting-completeness.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "chimerax-headless-render",
+      "source_ids": [
+        "ref-0a19a794b903653ef9fd"
+      ],
+      "citation_file": "citations/by-skill/chimerax-headless-render.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "circular-dichroism-spectrum-qc",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/circular-dichroism-spectrum-qc.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "citation-relevance",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/citation-relevance.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "citation-retrieval-evaluation",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/citation-retrieval-evaluation.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "clinical-trial-record-evidence",
+      "source_ids": [
+        "ref-5317877cc52e88cf3927"
+      ],
+      "citation_file": "citations/by-skill/clinical-trial-record-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "colabfold-prediction-workflow",
+      "source_ids": [
+        "ref-b9eef5546c32d1547470"
+      ],
+      "citation_file": "citations/by-skill/colabfold-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-b9eef5546c32d1547470",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "competitive-chemoproteomics-analysis",
+      "source_ids": [
+        "ref-0ae5fef651281608dee7",
+        "ref-25e0290ab01cb7b161fd",
+        "ref-6e1da782d441149e8933",
+        "ref-7529547821711e2761f5",
+        "ref-79b6fdf0ca09a4c44d10",
+        "ref-b63848d84baf89941c64",
+        "ref-beb00deed5d58800b217",
+        "ref-df23735e7eeb4afd0099"
+      ],
+      "citation_file": "citations/by-skill/competitive-chemoproteomics-analysis.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "complete-complex-parameter-compatibility",
+      "source_ids": [
+        "ref-0723692c3e6af2c20188",
+        "ref-098b4ece2fe75461f3fb",
+        "ref-0f15bc88499d6d0b50e2",
+        "ref-423beeb7b3c2b1e11273",
+        "ref-4a17459b9df427506215",
+        "ref-848b449661b158708bf2",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-aa0a67c71e13c9fd1af2",
+        "ref-b0cb1db4fb05de5b4bee",
+        "ref-c5a741f6f6e909b27b32"
+      ],
+      "citation_file": "citations/by-skill/complete-complex-parameter-compatibility.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "complex-preparation-native-handoff",
+      "source_ids": [
+        "ref-0f15bc88499d6d0b50e2",
+        "ref-309e6baebf6505c24fd4",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-94f0c5e5c38770dce574",
+        "ref-aa0a67c71e13c9fd1af2",
+        "ref-c5a741f6f6e909b27b32"
+      ],
+      "citation_file": "citations/by-skill/complex-preparation-native-handoff.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "complexportal-composition-audit",
+      "source_ids": [
+        "ref-5026c51319870dbbb973",
+        "ref-7cc6a34383245c094e2d",
+        "ref-9a92d6470cc0932bb497"
+      ],
+      "citation_file": "citations/by-skill/complexportal-composition-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "compound-identity-crosswalk",
+      "source_ids": [
+        "ref-3342500f6bbfc52ffabc",
+        "ref-415c0f3f15e0549a135a",
+        "ref-4aba3ab3731ddba91c95",
+        "ref-69830373ba820692c61c",
+        "ref-738e78bec2057779dec7",
+        "ref-7560da644dcd2a825d09",
+        "ref-7fdc21c6e2e802a6e91d",
+        "ref-a831ebfc658a70d4b860",
+        "ref-bf344412e8549bd35a75",
+        "ref-ca8b2568c282881b5709",
+        "ref-ce3a9c834e40c573b807"
+      ],
+      "citation_file": "citations/by-skill/compound-identity-crosswalk.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "concentration-response-fit",
+      "source_ids": [
+        "ref-3cc0996b94f1cf8806ee",
+        "ref-a6a8a4464df169cdef08"
+      ],
+      "citation_file": "citations/by-skill/concentration-response-fit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "conditional-protein-generation-audit",
+      "source_ids": [
+        "ref-1fcd296b6e9a4154b0de",
+        "ref-274217397b049f833065",
+        "ref-2e403c2c885835024a05",
+        "ref-3c092357f9b199bf8ccb",
+        "ref-4ba8cd4a47ece4fa251f",
+        "ref-565021ea657d9ac67c15",
+        "ref-5666106384cce1626f0f",
+        "ref-5871bcedb4dc4c8112c6",
+        "ref-58e4dc67a94d1ffeb5c6",
+        "ref-6469d76e37dbf1221288",
+        "ref-6d90e2f6e0897435b6fd",
+        "ref-8e5064baa296a1f03cfa",
+        "ref-b950c469444a3a5c7f08",
+        "ref-da2257bb8b4b3cc6a98f",
+        "ref-fa66ffff83133c799b6c"
+      ],
+      "citation_file": "citations/by-skill/conditional-protein-generation-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "constant-force-smd",
+      "source_ids": [
+        "ref-508456d453f08035fd4e"
+      ],
+      "citation_file": "citations/by-skill/constant-force-smd.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-508456d453f08035fd4e",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "constant-velocity-smd",
+      "source_ids": [
+        "ref-508456d453f08035fd4e"
+      ],
+      "citation_file": "citations/by-skill/constant-velocity-smd.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-508456d453f08035fd4e",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "constrained-protein-candidate-selection",
+      "source_ids": [
+        "ref-468501caf7f825aea989",
+        "ref-7720e48f086206d1cc3e",
+        "ref-c1f7a3dca39721df2cb1",
+        "ref-c97f4e0cb622d3a9627a"
+      ],
+      "citation_file": "citations/by-skill/constrained-protein-candidate-selection.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "continuum-electrostatics-energy-review",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-8cac68bc2da8b5cba80d"
+      ],
+      "citation_file": "citations/by-skill/continuum-electrostatics-energy-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "covalent-adduct-topology-handoff",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-82432b9a6a792a5eff21",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-aa0a67c71e13c9fd1af2",
+        "ref-b0cb1db4fb05de5b4bee"
+      ],
+      "citation_file": "citations/by-skill/covalent-adduct-topology-handoff.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "covalent-inhibitor-kinetics-review",
+      "source_ids": [
+        "ref-4c7f78602ca417c55238",
+        "ref-6d0ca7724d4d262dc27c"
+      ],
+      "citation_file": "citations/by-skill/covalent-inhibitor-kinetics-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "cross-engine-static-energy-comparison",
+      "source_ids": [
+        "ref-508456d453f08035fd4e",
+        "ref-d311bb3090faeb4b83b5"
+      ],
+      "citation_file": "citations/by-skill/cross-engine-static-energy-comparison.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-508456d453f08035fd4e",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-d311bb3090faeb4b83b5",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "cross-linking-ms-review",
+      "source_ids": [
+        "ref-1b761231c4a6a46d6905",
+        "ref-3d808d0e014019145808",
+        "ref-584aace111fb938db0ae",
+        "ref-5b0ee46bf0e99962dca5",
+        "ref-8b3c8afaf341f828bb19",
+        "ref-a4f81d6c95b8edc3b6ac",
+        "ref-c749f69b40daa29e2566"
+      ],
+      "citation_file": "citations/by-skill/cross-linking-ms-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "cryoem-map-validation",
+      "source_ids": [
+        "ref-0d46d65debd4acdebe58",
+        "ref-11b33926883cb247d5a2",
+        "ref-4e71391b8cbd0be4b5cb",
+        "ref-5030e8a804cbf470129a",
+        "ref-9c448c40b315e0e86357",
+        "ref-c086f5bd7022882423cd",
+        "ref-d11058b5bacea524fcba",
+        "ref-f7306c8cd6cb7c7059bc"
+      ],
+      "citation_file": "citations/by-skill/cryoem-map-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "crystal-packing-contact-review",
+      "source_ids": [
+        "ref-31ae442723a665f577c9",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/crystal-packing-contact-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-31ae442723a665f577c9",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "crystallographic-rfree-audit",
+      "source_ids": [
+        "ref-02d1f5693db3bd4c9032",
+        "ref-3e48c9a6b0461cfd5d76"
+      ],
+      "citation_file": "citations/by-skill/crystallographic-rfree-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "curate-enzyme-kinetic-parameters",
+      "source_ids": [
+        "ref-1afeec9a68f8b9c8e4a0",
+        "ref-dcff66c403f30f5afcdf"
+      ],
+      "citation_file": "citations/by-skill/curate-enzyme-kinetic-parameters.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-1afeec9a68f8b9c8e4a0",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-dcff66c403f30f5afcdf",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "cyclic-peptide-chemical-model-contract",
+      "source_ids": [
+        "ref-0cf3814a3497f99f3bd6",
+        "ref-16dad85439af1627faeb",
+        "ref-5a65ad1ffc32ebf13378",
+        "ref-8d0d5545e9cbdab13101",
+        "ref-9533b93b9a9a0b9bea2c",
+        "ref-b4538cd360d147b458a1"
+      ],
+      "citation_file": "citations/by-skill/cyclic-peptide-chemical-model-contract.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "cyclic-peptide-permeability-evidence",
+      "source_ids": [
+        "ref-0b64ad7ecb1923dd2154",
+        "ref-52e836fe171ffc26642f",
+        "ref-668a8ff9d1f55bb46d38",
+        "ref-73a830dbc7efd33f5fbd",
+        "ref-8c3aed1e1cffe9fe71cb",
+        "ref-91985e2a9aba8c7da55c",
+        "ref-d49708c876161ccacfa8"
+      ],
+      "citation_file": "citations/by-skill/cyclic-peptide-permeability-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "database-evidence-integration",
+      "source_ids": [
+        "ref-2b1c0e94539a10b2502b",
+        "ref-2db812e19f07d9d2b2b5",
+        "ref-30c0bf58a26084a9c887",
+        "ref-5aef383a996657b95e92",
+        "ref-a1aa148e67af1aacd357",
+        "ref-d7b176f0fa11d081a1b0"
+      ],
+      "citation_file": "citations/by-skill/database-evidence-integration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "diffdock-ligand-docking",
+      "source_ids": [
+        "ref-8497de3669b4301c7f13"
+      ],
+      "citation_file": "citations/by-skill/diffdock-ligand-docking.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-8497de3669b4301c7f13",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "disease-variant-assertion-curation",
+      "source_ids": [
+        "ref-0e9d60a9f8ea11e3bd18",
+        "ref-2bae27522a7abbeae4bc",
+        "ref-52cc654a132f1534cc57",
+        "ref-5e4eae897338ba7ac3f5",
+        "ref-88542320378d1dc15913",
+        "ref-8d0d5545e9cbdab13101",
+        "ref-a55e665e6a07792f98a9",
+        "ref-a5a5628ce3797d5575bb",
+        "ref-a6068cdab89450bced57",
+        "ref-ab97895ae2ad90e2402b",
+        "ref-e34b2360587d939588e6",
+        "ref-edc14644e3985321af75",
+        "ref-ff8a24918d361545137c"
+      ],
+      "citation_file": "citations/by-skill/disease-variant-assertion-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "disulfide-bond-audit",
+      "source_ids": [
+        "ref-9835fad5003915d2b36a"
+      ],
+      "citation_file": "citations/by-skill/disulfide-bond-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "docking-evidence-review",
+      "source_ids": [
+        "ref-34474cf965e14f052e84",
+        "ref-5418e797cc924070dc08",
+        "ref-7e3dee787f765d0efcfa",
+        "ref-7fb341151dbf1f85d8f4",
+        "ref-84929e5a8fcf83c0f2ac",
+        "ref-922e9f73eb7679092262",
+        "ref-cdf6a43866efa4be9085",
+        "ref-e588d5f5b1f4bea0f2bc",
+        "ref-f09ab396e1e1e6e154f2",
+        "ref-f132917d13cc345e39ef",
+        "ref-f3f7af33ffeb493cf91c"
+      ],
+      "citation_file": "citations/by-skill/docking-evidence-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "docking-pose-frame-readback",
+      "source_ids": [
+        "ref-ab2177a2341fbe223414",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/docking-pose-frame-readback.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-ab2177a2341fbe223414",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "drug-combination-response-review",
+      "source_ids": [
+        "ref-e8843566440aeba2c2c1"
+      ],
+      "citation_file": "citations/by-skill/drug-combination-response-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-e8843566440aeba2c2c1",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "drug-safety-evidence-annotation",
+      "source_ids": [
+        "ref-6a74ec5d13f36a562a92",
+        "ref-8bf175555e387924917f",
+        "ref-8d0d5545e9cbdab13101",
+        "ref-df9fd10d8e8e16e6efe1",
+        "ref-e72dd4cc48167bf13a37"
+      ],
+      "citation_file": "citations/by-skill/drug-safety-evidence-annotation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "drug-target-evidence-curation",
+      "source_ids": [
+        "ref-1ff60e8bfff69560f3b0",
+        "ref-2904ce0c3e69aed15d95",
+        "ref-326fe0924124a0f15997",
+        "ref-34b66a4b88b362f6219b",
+        "ref-57d90492a97237516535",
+        "ref-6907ee6266f598ba2359",
+        "ref-87bd79b3d6302ab2c3b3",
+        "ref-8d0d5545e9cbdab13101",
+        "ref-9a32296f7937e3ba1dcc",
+        "ref-b9e0786678fe8911e5a9",
+        "ref-ebb63dbf459ab8bb2982"
+      ],
+      "citation_file": "citations/by-skill/drug-target-evidence-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "drug-target-evidence-review",
+      "source_ids": [
+        "ref-090a842823db50b37b12",
+        "ref-109e2a8d06e5cd8a450f",
+        "ref-2e6daea4036b98e29326",
+        "ref-55655d269729ab70c972",
+        "ref-72943371235531738774",
+        "ref-99291076f922bdff2ea0",
+        "ref-a2c8480134eae9a6f714",
+        "ref-acc890b1ba4d25623bd3",
+        "ref-c7b46fa47d1416fa97ba"
+      ],
+      "citation_file": "citations/by-skill/drug-target-evidence-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "electrostatic-potential-grid-validation",
+      "source_ids": [
+        "ref-c0be1074a61b3bb58258"
+      ],
+      "citation_file": "citations/by-skill/electrostatic-potential-grid-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "endpoint-mmpbsa-mmgbsa-review",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-625daa115ace3dd3f051",
+        "ref-73ce6987bbb0d7ca5dbd",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-b31dd0aa27075fc340d4",
+        "ref-e7ee53c373d57158b37b",
+        "ref-fdcb42292213fd04bb99"
+      ],
+      "citation_file": "citations/by-skill/endpoint-mmpbsa-mmgbsa-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "enzyme-kinetics-review",
+      "source_ids": [
+        "ref-582de4a0b5165c6e2ff8"
+      ],
+      "citation_file": "citations/by-skill/enzyme-kinetics-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "enzyme-substrate-prediction-benchmark",
+      "source_ids": [
+        "ref-2de7e0619e279943cae1",
+        "ref-395cb6359501546bef65",
+        "ref-baf3f6d0197ec49d48dd",
+        "ref-d78b358fa258ae3d3844",
+        "ref-dfcb2da130cd5e3bb88a",
+        "ref-f3b076ed5954b56d5f0b",
+        "ref-f655eea310c7fd4d38a7"
+      ],
+      "citation_file": "citations/by-skill/enzyme-substrate-prediction-benchmark.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "enzymeml-model-interoperability",
+      "source_ids": [
+        "ref-030925efdedad912b974",
+        "ref-0e4dfd04405fdf84bfe1",
+        "ref-4a5ff49db4d4a48c34dc",
+        "ref-5f9eb2d539685163ca92",
+        "ref-ef9a5ff13a1450421f1e",
+        "ref-f7c02fe3e80702e6769b"
+      ],
+      "citation_file": "citations/by-skill/enzymeml-model-interoperability.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "equilibrium-solvation-free-energy-review",
+      "source_ids": [
+        "ref-0ebac74051f396bf738a",
+        "ref-508456d453f08035fd4e"
+      ],
+      "citation_file": "citations/by-skill/equilibrium-solvation-free-energy-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0ebac74051f396bf738a",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-508456d453f08035fd4e",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "esm-if1-model-basics",
+      "source_ids": [
+        "ref-e168e6a666423a023c25"
+      ],
+      "citation_file": "citations/by-skill/esm-if1-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esm-token-pooling",
+      "source_ids": [
+        "ref-2d75726a31e8a68afacd",
+        "ref-56df411fd9c9fd73b7cb",
+        "ref-6bab2cd2c84a1dcbb40f",
+        "ref-c07aa1b5bfd5ae2d628e",
+        "ref-d3721d775e58ad1da556"
+      ],
+      "citation_file": "citations/by-skill/esm-token-pooling.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esm1v-model-basics",
+      "source_ids": [
+        "ref-e168e6a666423a023c25"
+      ],
+      "citation_file": "citations/by-skill/esm1v-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esm2-model-basics",
+      "source_ids": [
+        "ref-e168e6a666423a023c25"
+      ],
+      "citation_file": "citations/by-skill/esm2-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esm2-residue-embeddings",
+      "source_ids": [
+        "ref-2d75726a31e8a68afacd",
+        "ref-5726c318e5b8d55d9902",
+        "ref-6bab2cd2c84a1dcbb40f",
+        "ref-c07aa1b5bfd5ae2d628e",
+        "ref-d3721d775e58ad1da556"
+      ],
+      "citation_file": "citations/by-skill/esm2-residue-embeddings.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esm3-model-basics",
+      "source_ids": [
+        "ref-e353222f896ca26e5739",
+        "ref-f995d2c22881ab77a78f"
+      ],
+      "citation_file": "citations/by-skill/esm3-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esmc-model-basics",
+      "source_ids": [
+        "ref-e353222f896ca26e5739",
+        "ref-f995d2c22881ab77a78f"
+      ],
+      "citation_file": "citations/by-skill/esmc-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esmc-offline-embeddings",
+      "source_ids": [
+        "ref-f995d2c22881ab77a78f"
+      ],
+      "citation_file": "citations/by-skill/esmc-offline-embeddings.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "esmfold-prediction-workflow",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902"
+      ],
+      "citation_file": "citations/by-skill/esmfold-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "esmfold2-prediction-workflow",
+      "source_ids": [
+        "ref-2ef521ffd1ebb4d34901",
+        "ref-f54eab42d1d5c8b1991a"
+      ],
+      "citation_file": "citations/by-skill/esmfold2-prediction-workflow.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "experiment-matched-free-energy-benchmarking",
+      "source_ids": [
+        "ref-dcd76a54ba917b2f3b87",
+        "ref-eaad95f8df54d2e36f8f",
+        "ref-fdbd9ae600c292818cf6"
+      ],
+      "citation_file": "citations/by-skill/experiment-matched-free-energy-benchmarking.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "experimental-ensemble-backcalculation",
+      "source_ids": [
+        "ref-9d1492fcf05101bdbf2a",
+        "ref-b0365602bbf5e8b7a266",
+        "ref-ff233e33ec46de70271b"
+      ],
+      "citation_file": "citations/by-skill/experimental-ensemble-backcalculation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "experimental-structure-evidence",
+      "source_ids": [
+        "ref-07157212d76fd6cc5505",
+        "ref-31dc73be9a1e0dfb9d8d",
+        "ref-5648ef8125424a9f6abc",
+        "ref-5d8861d40ca288d699c7",
+        "ref-8390715d99ef0d052c30",
+        "ref-896fe43b3d8a179ac4e6",
+        "ref-9ea7cef3485abe98cb90",
+        "ref-b2aff91374a0de8f802c",
+        "ref-b56730a885d69c2f7b7f",
+        "ref-ce40ab18e1f2bcaad77c",
+        "ref-d49ce244752564ec93b0",
+        "ref-e87552a3385d58c42712",
+        "ref-eadf3f555b560cf5cd03",
+        "ref-fc0b3fb450be016e16ff"
+      ],
+      "citation_file": "citations/by-skill/experimental-structure-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "experimental-structure-validation",
+      "source_ids": [
+        "ref-1d61e9b83766f2a04253",
+        "ref-f5ddfc260377a4e6919f"
+      ],
+      "citation_file": "citations/by-skill/experimental-structure-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "extract-sabio-reaction-models",
+      "source_ids": [
+        "ref-1afeec9a68f8b9c8e4a0",
+        "ref-bac8f7c1d76a8c052dad"
+      ],
+      "citation_file": "citations/by-skill/extract-sabio-reaction-models.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-1afeec9a68f8b9c8e4a0",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-bac8f7c1d76a8c052dad",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "fluorescence-anisotropy-binding",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/fluorescence-anisotropy-binding.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "force-energy-gradient-validation",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/force-energy-gradient-validation.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "free-energy-bar-audit",
+      "source_ids": [
+        "ref-bc49fec21fa61ae054d1",
+        "ref-c19cedbcf6c7d5f86969",
+        "ref-d3ba30663ca00fc84c4d"
+      ],
+      "citation_file": "citations/by-skill/free-energy-bar-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "fret-distance-analysis",
+      "source_ids": [
+        "ref-063aa9bf9a828d88b9d7"
+      ],
+      "citation_file": "citations/by-skill/fret-distance-analysis.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "frozen-artifact-evaluation",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/frozen-artifact-evaluation.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "gaff2-ligand-parameterization",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c"
+      ],
+      "citation_file": "citations/by-skill/gaff2-ligand-parameterization.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamd-staging-and-restart",
+      "source_ids": [
+        "ref-fdd8e44db97bdc974d3a"
+      ],
+      "citation_file": "citations/by-skill/gamd-staging-and-restart.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-fdd8e44db97bdc974d3a",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "generative-ensemble-validation",
+      "source_ids": [
+        "ref-34b3043691f816864e0c",
+        "ref-aff50bfcfcd07c98f74f",
+        "ref-c1f87ffd7cae042ce0f9",
+        "ref-ea05569b3891ed652d87"
+      ],
+      "citation_file": "citations/by-skill/generative-ensemble-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "genetic-target-evidence",
+      "source_ids": [
+        "ref-b58df66def4bfc51e6c9",
+        "ref-ba152f3b3489171f1f20"
+      ],
+      "citation_file": "citations/by-skill/genetic-target-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "glycan-connectivity-curation",
+      "source_ids": [
+        "ref-9289789a1cf3631d796c"
+      ],
+      "citation_file": "citations/by-skill/glycan-connectivity-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gromacs-continuation",
+      "source_ids": [
+        "ref-08a8aba6a3579e96fd07",
+        "ref-09348eacce8fa78c483f",
+        "ref-4dec8743b13772d0050f",
+        "ref-7ebfe951bc81075abd7e",
+        "ref-dba81d3227e821ba19de",
+        "ref-f401a47d6eb9b277dc0d"
+      ],
+      "citation_file": "citations/by-skill/gromacs-continuation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gromacs-equilibration",
+      "source_ids": [
+        "ref-36488b4465e9006a7efd",
+        "ref-508456d453f08035fd4e",
+        "ref-7959ba7fc65f96b6970f",
+        "ref-b21a3c922f2fdcb3ff35",
+        "ref-c4d42523dc374aba454e"
+      ],
+      "citation_file": "citations/by-skill/gromacs-equilibration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gromacs-minimization",
+      "source_ids": [
+        "ref-10a870466c3e2b08ca2f",
+        "ref-508456d453f08035fd4e",
+        "ref-7959ba7fc65f96b6970f"
+      ],
+      "citation_file": "citations/by-skill/gromacs-minimization.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gromacs-production",
+      "source_ids": [
+        "ref-08a8aba6a3579e96fd07",
+        "ref-36488b4465e9006a7efd",
+        "ref-54e51f5e0a1f26da3bd8",
+        "ref-a9f46ed542fdc310244c",
+        "ref-dba81d3227e821ba19de"
+      ],
+      "citation_file": "citations/by-skill/gromacs-production.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gromacs-system-preparation",
+      "source_ids": [
+        "ref-47a712301bde4039d951",
+        "ref-54e51f5e0a1f26da3bd8",
+        "ref-9459d174e12ebe743f80",
+        "ref-b21a3c922f2fdcb3ff35",
+        "ref-c4d42523dc374aba454e"
+      ],
+      "citation_file": "citations/by-skill/gromacs-system-preparation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "growth-rate-cellular-drug-response",
+      "source_ids": [
+        "ref-590ab0b9fd4d9e70d7ef"
+      ],
+      "citation_file": "citations/by-skill/growth-rate-cellular-drug-response.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-590ab0b9fd4d9e70d7ef",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "hdx-ms-peptide-uptake-review",
+      "source_ids": [
+        "ref-36a42effa047eb7bd5c4",
+        "ref-8aa9ceb98c95d97d63d8"
+      ],
+      "citation_file": "citations/by-skill/hdx-ms-peptide-uptake-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "hydration-grid-analysis",
+      "source_ids": [
+        "ref-879402bed8d53a61d6f1"
+      ],
+      "citation_file": "citations/by-skill/hydration-grid-analysis.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-879402bed8d53a61d6f1",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "hydration-shell-observable-review",
+      "source_ids": [
+        "ref-362832da10d14ff5ce92"
+      ],
+      "citation_file": "citations/by-skill/hydration-shell-observable-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "induced-proximity-evidence-review",
+      "source_ids": [
+        "ref-1d4e2ebf15b141ade2a6",
+        "ref-23e02e2e35b3106045ac",
+        "ref-27b0af9c477944ede553",
+        "ref-3215d3fd396fa43a3950",
+        "ref-4ac916f1ef9c825dc1e1",
+        "ref-7dcc1dda683cda3c5500",
+        "ref-8765fced9de66b07ae83",
+        "ref-885119c60763bb6e688f",
+        "ref-9081c1ad81275fdbbf42",
+        "ref-a2dce7a562c25e48bf90",
+        "ref-a64a9acbf6a0b724be00",
+        "ref-e3bc251ccf1b9a2c8704",
+        "ref-ecaf9787eaffd54e6ee0"
+      ],
+      "citation_file": "citations/by-skill/induced-proximity-evidence-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "intact-participant-construct-audit",
+      "source_ids": [
+        "ref-3b8c5326ad351d0636fb",
+        "ref-8d5157e9b6ad60c236a1",
+        "ref-af3c9f25e7e9c620b41d",
+        "ref-ce98026a8a59aca70e7d",
+        "ref-dbec9d1039985933984f"
+      ],
+      "citation_file": "citations/by-skill/intact-participant-construct-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "integrative-structure-model-review",
+      "source_ids": [
+        "ref-185eab4354d774b3c484",
+        "ref-555799c10a06fdb9b215",
+        "ref-61065252d4b9e6004a76",
+        "ref-7773226f867439e0a6ff",
+        "ref-a24dec33fdf8355c2e9a"
+      ],
+      "citation_file": "citations/by-skill/integrative-structure-model-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "interaction-evidence-lineage",
+      "source_ids": [
+        "ref-09c7ff6b7534a2778861",
+        "ref-3b8c5326ad351d0636fb",
+        "ref-5271be4fae41a2f2778a",
+        "ref-68eaee84902f05f7ad28",
+        "ref-8d5157e9b6ad60c236a1",
+        "ref-a6013a6b6040981c6ba1",
+        "ref-af3c9f25e7e9c620b41d",
+        "ref-ce98026a8a59aca70e7d",
+        "ref-dbec9d1039985933984f"
+      ],
+      "citation_file": "citations/by-skill/interaction-evidence-lineage.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "itc-binding-isotherm-review",
+      "source_ids": [
+        "ref-234738ba7b6eee0396c3"
+      ],
+      "citation_file": "citations/by-skill/itc-binding-isotherm-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "joint-sequence-structure-contracts",
+      "source_ids": [
+        "ref-4ba8cd4a47ece4fa251f",
+        "ref-55ff1bb0954329e2a1a3",
+        "ref-76a3d05351a48641d214",
+        "ref-b950c469444a3a5c7f08",
+        "ref-c00f2e33cb988e4eea7f"
+      ],
+      "citation_file": "citations/by-skill/joint-sequence-structure-contracts.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "kinetic-parameter-inference-identifiability",
+      "source_ids": [
+        "ref-030925efdedad912b974",
+        "ref-4a5ff49db4d4a48c34dc",
+        "ref-86f405df16de3552e94c",
+        "ref-d2770761edf3fa77d248",
+        "ref-dfa2773e81566df55655",
+        "ref-f809524db4e2dfe042ef"
+      ],
+      "citation_file": "citations/by-skill/kinetic-parameter-inference-identifiability.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "lead-series-prioritization",
+      "source_ids": [
+        "ref-2db812e19f07d9d2b2b5",
+        "ref-4066a1da20ef42fbfebd",
+        "ref-51ec3a6b6ce60d3cd946",
+        "ref-541684dd5b3a638f4c4f",
+        "ref-7d3902673122a84cd762"
+      ],
+      "citation_file": "citations/by-skill/lead-series-prioritization.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligand-chemical-identity",
+      "source_ids": [
+        "ref-7774263ca9d75f11158c",
+        "ref-84929e5a8fcf83c0f2ac",
+        "ref-cf2b6be34e19371d1633"
+      ],
+      "citation_file": "citations/by-skill/ligand-chemical-identity.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligand-design-proposal-review",
+      "source_ids": [
+        "ref-2b04affb5affc5e12917",
+        "ref-3fd94f8d188635c379e9",
+        "ref-84929e5a8fcf83c0f2ac",
+        "ref-939633926d5596ba8fe4",
+        "ref-94c224df2f45e303ba40",
+        "ref-c41078137b6da1294590",
+        "ref-d10a8ed797f2ba20173a",
+        "ref-e6c86482d804a5956d0f"
+      ],
+      "citation_file": "citations/by-skill/ligand-design-proposal-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligand-forcefield-coverage",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-505b9e37e7d8364ec938"
+      ],
+      "citation_file": "citations/by-skill/ligand-forcefield-coverage.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-505b9e37e7d8364ec938",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "ligand-md-parameter-handoff",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-cf2b6be34e19371d1633"
+      ],
+      "citation_file": "citations/by-skill/ligand-md-parameter-handoff.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-cf2b6be34e19371d1633",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "ligand-physicochemical-descriptors",
+      "source_ids": [
+        "ref-93c0c74d5b1aa18c4f1f",
+        "ref-cf2b6be34e19371d1633"
+      ],
+      "citation_file": "citations/by-skill/ligand-physicochemical-descriptors.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-93c0c74d5b1aa18c4f1f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-cf2b6be34e19371d1633",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "ligand-protonation-and-tautomers",
+      "source_ids": [
+        "ref-7bbb07af2870404b7de2",
+        "ref-bd72720939d40efe964f"
+      ],
+      "citation_file": "citations/by-skill/ligand-protonation-and-tautomers.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligand-qm-torsion-scan",
+      "source_ids": [
+        "ref-757136be3b8bdfdd4b38"
+      ],
+      "citation_file": "citations/by-skill/ligand-qm-torsion-scan.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligand-similarity-and-scaffolds",
+      "source_ids": [
+        "ref-cb1d124f3407dc6eece6",
+        "ref-fb2fb2b718fac44e91c1"
+      ],
+      "citation_file": "citations/by-skill/ligand-similarity-and-scaffolds.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ligandmpnn-sequence-design",
+      "source_ids": [
+        "ref-ff9934a3c3d3778348ba"
+      ],
+      "citation_file": "citations/by-skill/ligandmpnn-sequence-design.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-ff9934a3c3d3778348ba",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "markov-state-kinetic-validation",
+      "source_ids": [
+        "ref-5413650070b7118613df",
+        "ref-614f7d9c1111660fb1bd",
+        "ref-668d404dcf89d236079a",
+        "ref-cff97560098db973c591"
+      ],
+      "citation_file": "citations/by-skill/markov-state-kinetic-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "martini-protein-preparation",
+      "source_ids": [
+        "ref-10c03e5620ee745efc84",
+        "ref-c0ebc202a37ff612e96f",
+        "ref-c761b95709ec976b3db9"
+      ],
+      "citation_file": "citations/by-skill/martini-protein-preparation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "md-accelerator-profiling",
+      "source_ids": [
+        "ref-09348eacce8fa78c483f"
+      ],
+      "citation_file": "citations/by-skill/md-accelerator-profiling.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-09348eacce8fa78c483f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "md-archive-discovery",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/md-archive-discovery.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "md-backend-qualification-review",
+      "source_ids": [
+        "ref-212fd9a62e4dd49306b9",
+        "ref-2fb7973205e85e532a53",
+        "ref-7a287048a2a90bfeb2bd",
+        "ref-ce1505a1024cb1f76433"
+      ],
+      "citation_file": "citations/by-skill/md-backend-qualification-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "md-protocol-evidence",
+      "source_ids": [
+        "ref-36488b4465e9006a7efd",
+        "ref-d311bb3090faeb4b83b5"
+      ],
+      "citation_file": "citations/by-skill/md-protocol-evidence.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-36488b4465e9006a7efd",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-d311bb3090faeb4b83b5",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "md-replica-uncertainty",
+      "source_ids": [
+        "ref-3615a458be160297e7ba",
+        "ref-649465620f1d548c663a"
+      ],
+      "citation_file": "citations/by-skill/md-replica-uncertainty.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "md-sampling-review",
+      "source_ids": [
+        "ref-01237e0e8e6fd0593eb0",
+        "ref-052fc89cf6ca9d8bee5c",
+        "ref-0956cd6d7713204bde5c",
+        "ref-24cedba82806e947de6b",
+        "ref-3615a458be160297e7ba",
+        "ref-40fad289cc47db3baecc",
+        "ref-57cd849b7b1631c12fbb",
+        "ref-649465620f1d548c663a",
+        "ref-81630c34419d7f1e73b0",
+        "ref-9aa14407025bea32ca66",
+        "ref-a4e52607c4d8c7fb5530",
+        "ref-ed4e3c60a147877dfe63",
+        "ref-f48c149c11504db527c2",
+        "ref-f4ad0aa14a9aee5ca0dc"
+      ],
+      "citation_file": "citations/by-skill/md-sampling-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "md-stage-intake",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-36488b4465e9006a7efd"
+      ],
+      "citation_file": "citations/by-skill/md-stage-intake.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-36488b4465e9006a7efd",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "membrane-lipid-trajectory-analysis",
+      "source_ids": [
+        "ref-4643c13eddb03db02229",
+        "ref-97b303d727f87b33a215",
+        "ref-c93527fe279cccd0f874",
+        "ref-ca325b493f851aecf581"
+      ],
+      "citation_file": "citations/by-skill/membrane-lipid-trajectory-analysis.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "membrane-permeation-pmf-interpretation",
+      "source_ids": [
+        "ref-999a43c66911c871f49d"
+      ],
+      "citation_file": "citations/by-skill/membrane-permeation-pmf-interpretation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "membrane-protein-bilayer-construction",
+      "source_ids": [
+        "ref-26cc796359dcef3d9d91",
+        "ref-4b99f437f090e7b0cd15",
+        "ref-54bbb8ef2ea155b9ee0c",
+        "ref-59e0f20318258f89e995",
+        "ref-98b6deea95d34ad1ab1e",
+        "ref-c421af2729d9c425bec9",
+        "ref-cd4da30f65670c207293",
+        "ref-fad7d0b6b7ab717c98b7"
+      ],
+      "citation_file": "citations/by-skill/membrane-protein-bilayer-construction.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "membrane-protein-orientation-intake",
+      "source_ids": [
+        "ref-3afe9c3e6b903f6c7cd5",
+        "ref-54bbb8ef2ea155b9ee0c",
+        "ref-c421af2729d9c425bec9",
+        "ref-fabec53d9372160af05d"
+      ],
+      "citation_file": "citations/by-skill/membrane-protein-orientation-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "membrane-relaxation-equilibration-review",
+      "source_ids": [
+        "ref-5522277f792bc4fa28a4",
+        "ref-c421af2729d9c425bec9",
+        "ref-fabec53d9372160af05d"
+      ],
+      "citation_file": "citations/by-skill/membrane-relaxation-equilibration-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "metabolism-and-safety-triage",
+      "source_ids": [
+        "ref-00ad490e6383a1ee68b4",
+        "ref-1b115980bc43b7be65e6",
+        "ref-290baae8a80b0772b4e6",
+        "ref-7f560f10320fe9fca55f",
+        "ref-eb4b7f650fa927c106bc"
+      ],
+      "citation_file": "citations/by-skill/metabolism-and-safety-triage.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "metal-coordination-audit",
+      "source_ids": [
+        "ref-11b10656af0f17909fcd",
+        "ref-82432b9a6a792a5eff21",
+        "ref-9c7d4bdaef52f77e9823"
+      ],
+      "citation_file": "citations/by-skill/metal-coordination-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "metal-site-parameterization-intake",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-11b10656af0f17909fcd",
+        "ref-82432b9a6a792a5eff21",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-aa0a67c71e13c9fd1af2",
+        "ref-b0cb1db4fb05de5b4bee"
+      ],
+      "citation_file": "citations/by-skill/metal-site-parameterization-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "milestoning-kinetic-inference",
+      "source_ids": [
+        "ref-6b566693094b8f8596a7",
+        "ref-a4719470f789d8306795",
+        "ref-c5b75bb5d69793b920a6"
+      ],
+      "citation_file": "citations/by-skill/milestoning-kinetic-inference.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "mmcif-biological-assembly",
+      "source_ids": [
+        "ref-4e71391b8cbd0be4b5cb",
+        "ref-d50e47eee0f810c9c417"
+      ],
+      "citation_file": "citations/by-skill/mmcif-biological-assembly.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "molecular-file-review",
+      "source_ids": [
+        "ref-1f8d6713dddee3dbd710",
+        "ref-68c215457a40a1e5830b",
+        "ref-6a1bedf4f648286df1d5",
+        "ref-7717175e9ea81140551f",
+        "ref-9e18e56a1f57dc89a1d4",
+        "ref-b1e9066eec77fbf93701",
+        "ref-b919ad722fc102a1d240",
+        "ref-baba022bf86a899c71b4",
+        "ref-f03819e9099e360ba6da"
+      ],
+      "citation_file": "citations/by-skill/molecular-file-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "molecular-symmetry-parity-audit",
+      "source_ids": [
+        "ref-30a1a4873e136470b39c",
+        "ref-61af64b45616675a96bc",
+        "ref-7249ef2f68de8354b212",
+        "ref-b5cb53b71c73148e460b",
+        "ref-c813e5ca2222118749bf",
+        "ref-df78a2afae3f5aea8109"
+      ],
+      "citation_file": "citations/by-skill/molecular-symmetry-parity-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "msa-query-provenance",
+      "source_ids": [
+        "ref-14cc6dec9bdcee72e7ab",
+        "ref-839e5546e04889f17da2",
+        "ref-b3be31fd64d1f749c673",
+        "ref-b9eef5546c32d1547470"
+      ],
+      "citation_file": "citations/by-skill/msa-query-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "msa-transformer-model-basics",
+      "source_ids": [
+        "ref-e168e6a666423a023c25"
+      ],
+      "citation_file": "citations/by-skill/msa-transformer-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "mutation-prediction-cohort-replay",
+      "source_ids": [
+        "ref-0ed39dbfcf176541264f"
+      ],
+      "citation_file": "citations/by-skill/mutation-prediction-cohort-replay.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0ed39dbfcf176541264f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "namd-equilibration",
+      "source_ids": [
+        "ref-25aeccad718a8ccb7b16",
+        "ref-831ae80476828eba6b7e",
+        "ref-b51bd9c24ab1a098eead",
+        "ref-cfac6facb2e119103cc8",
+        "ref-debee140c38bb7b093a2",
+        "ref-e613d5374604a69c31dd"
+      ],
+      "citation_file": "citations/by-skill/namd-equilibration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "namd-minimization",
+      "source_ids": [
+        "ref-20b6134f0a8121d5430c",
+        "ref-25aeccad718a8ccb7b16",
+        "ref-b51bd9c24ab1a098eead",
+        "ref-debee140c38bb7b093a2",
+        "ref-e613d5374604a69c31dd"
+      ],
+      "citation_file": "citations/by-skill/namd-minimization.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "namd-production",
+      "source_ids": [
+        "ref-08ca6ca3ac4e2f3db75f",
+        "ref-815788e5f0d0a6a88354",
+        "ref-a478a092f371eaba949e",
+        "ref-cda7a8166b4b6f7fe536"
+      ],
+      "citation_file": "citations/by-skill/namd-production.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "namd-restart",
+      "source_ids": [
+        "ref-20b6134f0a8121d5430c",
+        "ref-25aeccad718a8ccb7b16",
+        "ref-477dd92434d565bccf10",
+        "ref-6cee55dfd59248016c0e",
+        "ref-74f76456ac4b9cd1fe1c",
+        "ref-831ae80476828eba6b7e",
+        "ref-b51bd9c24ab1a098eead",
+        "ref-bb8f51e9cbe1b33df1ec",
+        "ref-c8001df15a4d81e88a54",
+        "ref-cda7a8166b4b6f7fe536",
+        "ref-debee140c38bb7b093a2",
+        "ref-e613d5374604a69c31dd",
+        "ref-eb6ccd557fef18447e06"
+      ],
+      "citation_file": "citations/by-skill/namd-restart.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-74f76456ac4b9cd1fe1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "namd-system-preparation",
+      "source_ids": [
+        "ref-6742ad4e690b738eb464",
+        "ref-74f76456ac4b9cd1fe1c",
+        "ref-7a4f955b2a6f11b03710",
+        "ref-b644926170bbc0433b1b",
+        "ref-cfcde1708f406a914d27",
+        "ref-d7125ff85283b2824e6f"
+      ],
+      "citation_file": "citations/by-skill/namd-system-preparation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "native-ms-charge-envelope-review",
+      "source_ids": [
+        "ref-167bb0863026839d6901"
+      ],
+      "citation_file": "citations/by-skill/native-ms-charge-envelope-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "native-plm-training-resume",
+      "source_ids": [
+        "ref-2cacfb0f6d9e9b83260e",
+        "ref-6819c33b7b9cd245df0a",
+        "ref-b6d387979b0652157835",
+        "ref-cae140a2c5e76d680684",
+        "ref-edaec0e9b0601e4e7130",
+        "ref-f7d1babf2d3d8deb6fb2"
+      ],
+      "citation_file": "citations/by-skill/native-plm-training-resume.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "nmr-chemical-shift-mapping",
+      "source_ids": [
+        "ref-e1abbf3375aefc7c471c"
+      ],
+      "citation_file": "citations/by-skill/nmr-chemical-shift-mapping.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "nmr-ensemble-restraint-review",
+      "source_ids": [
+        "ref-14b0855400f3d3e68cb8",
+        "ref-5fbebcb069b3b5b520fc"
+      ],
+      "citation_file": "citations/by-skill/nmr-ensemble-restraint-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "nonequilibrium-work-batch-audit",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/nonequilibrium-work-batch-audit.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "nonribosomal-peptide-representation-evidence",
+      "source_ids": [
+        "ref-0b64ad7ecb1923dd2154",
+        "ref-52e836fe171ffc26642f",
+        "ref-668a8ff9d1f55bb46d38",
+        "ref-73a830dbc7efd33f5fbd",
+        "ref-8c3aed1e1cffe9fe71cb",
+        "ref-91985e2a9aba8c7da55c",
+        "ref-d49708c876161ccacfa8"
+      ],
+      "citation_file": "citations/by-skill/nonribosomal-peptide-representation-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "nonstandard-residue-parameterization",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c",
+        "ref-82432b9a6a792a5eff21",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-aa0a67c71e13c9fd1af2",
+        "ref-b0cb1db4fb05de5b4bee"
+      ],
+      "citation_file": "citations/by-skill/nonstandard-residue-parameterization.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "openfold-prediction-workflow",
+      "source_ids": [
+        "ref-523f87e4bea200e5bcf0"
+      ],
+      "citation_file": "citations/by-skill/openfold-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-523f87e4bea200e5bcf0",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "openfold3-prediction-workflow",
+      "source_ids": [
+        "ref-0c85fae3eec965adf0c4"
+      ],
+      "citation_file": "citations/by-skill/openfold3-prediction-workflow.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "openmm-restart",
+      "source_ids": [
+        "ref-d311bb3090faeb4b83b5"
+      ],
+      "citation_file": "citations/by-skill/openmm-restart.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-d311bb3090faeb4b83b5",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "orthology-aware-function-transfer",
+      "source_ids": [
+        "ref-008655b6fe201e0e57a8",
+        "ref-1125a0d6049d2361919d",
+        "ref-2d66eb204df553455a34",
+        "ref-ec63ae885633cd021f48"
+      ],
+      "citation_file": "citations/by-skill/orthology-aware-function-transfer.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "pathway-transcription-factor-activity",
+      "source_ids": [
+        "ref-10b81e0f162b56e96512",
+        "ref-8e4f976e8b55783bb0f5"
+      ],
+      "citation_file": "citations/by-skill/pathway-transcription-factor-activity.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "pbpk-qsp-exposure-interpretation",
+      "source_ids": [
+        "ref-1c5de35eb486145e5249",
+        "ref-a9461498e8ffc47d39c0"
+      ],
+      "citation_file": "citations/by-skill/pbpk-qsp-exposure-interpretation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "pdb-mmcif-curation",
+      "source_ids": [
+        "ref-101723933b1fe43464a2",
+        "ref-1f8d6713dddee3dbd710",
+        "ref-a4c9c03c896616297fbe",
+        "ref-ad6e9e290a1501e648c1",
+        "ref-b1e9066eec77fbf93701",
+        "ref-b919ad722fc102a1d240",
+        "ref-e6c73d702251ed391fe1",
+        "ref-ed8f3769c59d2d7c6365",
+        "ref-f03819e9099e360ba6da"
+      ],
+      "citation_file": "citations/by-skill/pdb-mmcif-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "peptide-assay-structure-evidence",
+      "source_ids": [
+        "ref-04acc794cf693648a89f",
+        "ref-079a0e341f52b6113cd3",
+        "ref-0ae6dc8c8871fa629d4c",
+        "ref-1350ec1016dd6df4196c",
+        "ref-1be44d1be0ecc0ee2cf1",
+        "ref-28c8117e93d7ae99130f",
+        "ref-2afd7fa9bd9ca7bebbd7",
+        "ref-3a6f543c257bb29aff85",
+        "ref-6eafb30d811106e060cc",
+        "ref-6f8dd712650cce5c85a6",
+        "ref-715fbc84e31a1b904c1f",
+        "ref-838b7f3f9d3151897b7f",
+        "ref-9a49746d39a1f07e0877",
+        "ref-a862fb812c1b49d3e94c",
+        "ref-aef27f069673628677f3",
+        "ref-c05dfdd34b16f5486236",
+        "ref-c2eabba396183b241a76",
+        "ref-c89c6d2b79eab118e373",
+        "ref-ca2923fef53b7d28a0b9",
+        "ref-cc153f87fa5e00c392a9",
+        "ref-cecedda39bbaf1ea22fd",
+        "ref-d5d88bd4974e9367afd5",
+        "ref-dcee52f36e8dcc4bce54"
+      ],
+      "citation_file": "citations/by-skill/peptide-assay-structure-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "pharmacophore-fragment-screening",
+      "source_ids": [
+        "ref-676e84bf6348ac640d73",
+        "ref-d8d107efe63b43221156"
+      ],
+      "citation_file": "citations/by-skill/pharmacophore-fragment-screening.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-676e84bf6348ac640d73",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-d8d107efe63b43221156",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-adaptation-design",
+      "source_ids": [
+        "ref-012f9cef41f9ad85541c",
+        "ref-04c9ef10888868d20990",
+        "ref-2e95ee3ff8d63dc909fb",
+        "ref-32401db0fc434012ca93",
+        "ref-4c9d072877832505360b",
+        "ref-55b563e8ba53fb7f92e0",
+        "ref-57c32395a94cecda2e05",
+        "ref-5a3bbfac7963778a9b79",
+        "ref-634fdd9d8fe4aa7ed6bf",
+        "ref-83e92ad3e911b1c67ca6",
+        "ref-8e4fd5457f50e3ffa18d",
+        "ref-95378bab0c0c387cc903",
+        "ref-9f83470aa73c047413b7",
+        "ref-bf735e2f956e66842e72",
+        "ref-cae140a2c5e76d680684",
+        "ref-cea0c0dc40493e67a5d7",
+        "ref-d49f9a5de8ad56f6d7dc",
+        "ref-d5db2e1abd2a9bb79635",
+        "ref-de1bf8b61539741fab1e",
+        "ref-e4f2a920093da48a4ab9",
+        "ref-e83ea349945c1166d995",
+        "ref-edaec0e9b0601e4e7130",
+        "ref-f0608ffeac1f9b15f3d5"
+      ],
+      "citation_file": "citations/by-skill/plm-adaptation-design.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-adapter-identity-cache",
+      "source_ids": [
+        "ref-012f9cef41f9ad85541c",
+        "ref-04c9ef10888868d20990",
+        "ref-2e95ee3ff8d63dc909fb",
+        "ref-42b5455ec2c9f8ac5bf4",
+        "ref-4c9d072877832505360b",
+        "ref-55b563e8ba53fb7f92e0",
+        "ref-57c32395a94cecda2e05",
+        "ref-5a3bbfac7963778a9b79",
+        "ref-634fdd9d8fe4aa7ed6bf",
+        "ref-83e92ad3e911b1c67ca6",
+        "ref-8e4fd5457f50e3ffa18d",
+        "ref-95378bab0c0c387cc903",
+        "ref-9f83470aa73c047413b7",
+        "ref-c707419c8a087546ef65",
+        "ref-cae140a2c5e76d680684",
+        "ref-cea0c0dc40493e67a5d7",
+        "ref-d5db2e1abd2a9bb79635",
+        "ref-de1bf8b61539741fab1e",
+        "ref-e4f2a920093da48a4ab9",
+        "ref-e83ea349945c1166d995",
+        "ref-edaec0e9b0601e4e7130",
+        "ref-f0608ffeac1f9b15f3d5"
+      ],
+      "citation_file": "citations/by-skill/plm-adapter-identity-cache.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-architecture-and-objectives",
+      "source_ids": [
+        "ref-55b563e8ba53fb7f92e0",
+        "ref-5726c318e5b8d55d9902",
+        "ref-d5db2e1abd2a9bb79635"
+      ],
+      "citation_file": "citations/by-skill/plm-architecture-and-objectives.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-55b563e8ba53fb7f92e0",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-d5db2e1abd2a9bb79635",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-downstream-evaluation",
+      "source_ids": [
+        "ref-0ed39dbfcf176541264f",
+        "ref-cf54c8a4054a645e2f1b"
+      ],
+      "citation_file": "citations/by-skill/plm-downstream-evaluation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-embedding-analysis",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902",
+        "ref-57c32395a94cecda2e05"
+      ],
+      "citation_file": "citations/by-skill/plm-embedding-analysis.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-evaluation-and-ensembles",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/plm-evaluation-and-ensembles.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "plm-feature-fusion",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902",
+        "ref-57c32395a94cecda2e05"
+      ],
+      "citation_file": "citations/by-skill/plm-feature-fusion.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-likelihood-interpretation",
+      "source_ids": [
+        "ref-3806c332a9f55cec5b86",
+        "ref-57c32395a94cecda2e05",
+        "ref-89cdbd3cb55066175b26"
+      ],
+      "citation_file": "citations/by-skill/plm-likelihood-interpretation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-3806c332a9f55cec5b86",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-89cdbd3cb55066175b26",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-masked-variant-scoring",
+      "source_ids": [
+        "ref-3806c332a9f55cec5b86"
+      ],
+      "citation_file": "citations/by-skill/plm-masked-variant-scoring.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-multimodal-fusion",
+      "source_ids": [
+        "ref-57c32395a94cecda2e05",
+        "ref-d5db2e1abd2a9bb79635"
+      ],
+      "citation_file": "citations/by-skill/plm-multimodal-fusion.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-d5db2e1abd2a9bb79635",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-multimodal-prompt-intake",
+      "source_ids": [
+        "ref-d5db2e1abd2a9bb79635"
+      ],
+      "citation_file": "citations/by-skill/plm-multimodal-prompt-intake.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-d5db2e1abd2a9bb79635",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-parameter-efficient-tuning",
+      "source_ids": [
+        "ref-ccd02b5657c65b39c9c4"
+      ],
+      "citation_file": "citations/by-skill/plm-parameter-efficient-tuning.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-representation-contracts",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902",
+        "ref-57c32395a94cecda2e05"
+      ],
+      "citation_file": "citations/by-skill/plm-representation-contracts.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-supervised-task-heads",
+      "source_ids": [
+        "ref-0ed39dbfcf176541264f",
+        "ref-32401db0fc434012ca93"
+      ],
+      "citation_file": "citations/by-skill/plm-supervised-task-heads.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0ed39dbfcf176541264f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-32401db0fc434012ca93",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-task-head-checkpoint-resume",
+      "source_ids": [
+        "ref-384035ceb25b20a53baf",
+        "ref-e353222f896ca26e5739"
+      ],
+      "citation_file": "citations/by-skill/plm-task-head-checkpoint-resume.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-tokenizer-input-contracts",
+      "source_ids": [
+        "ref-4eed4b35f05f7dc1cd8c"
+      ],
+      "citation_file": "citations/by-skill/plm-tokenizer-input-contracts.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-training-data-and-checkpoint-audit",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902",
+        "ref-57c32395a94cecda2e05"
+      ],
+      "citation_file": "citations/by-skill/plm-training-data-and-checkpoint-audit.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "plm-training-input-runtime",
+      "source_ids": [
+        "ref-012f9cef41f9ad85541c",
+        "ref-04c9ef10888868d20990",
+        "ref-2e95ee3ff8d63dc909fb",
+        "ref-4c9d072877832505360b",
+        "ref-55b563e8ba53fb7f92e0",
+        "ref-57c32395a94cecda2e05",
+        "ref-5a3bbfac7963778a9b79",
+        "ref-634fdd9d8fe4aa7ed6bf",
+        "ref-83e92ad3e911b1c67ca6",
+        "ref-8e4fd5457f50e3ffa18d",
+        "ref-95378bab0c0c387cc903",
+        "ref-9f83470aa73c047413b7",
+        "ref-cae140a2c5e76d680684",
+        "ref-cea0c0dc40493e67a5d7",
+        "ref-d5db2e1abd2a9bb79635",
+        "ref-de1bf8b61539741fab1e",
+        "ref-e4f2a920093da48a4ab9",
+        "ref-e83ea349945c1166d995",
+        "ref-e9a0ff24f1cc261b50a8",
+        "ref-edaec0e9b0601e4e7130",
+        "ref-f0608ffeac1f9b15f3d5",
+        "ref-fde99e61387e9bebc1b8"
+      ],
+      "citation_file": "citations/by-skill/plm-training-input-runtime.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "plm-window-cache-audit",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902"
+      ],
+      "citation_file": "citations/by-skill/plm-window-cache-audit.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "pocket-cavity-geometry",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/pocket-cavity-geometry.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "poet-model-basics",
+      "source_ids": [
+        "ref-fc15b906c82198ba1000"
+      ],
+      "citation_file": "citations/by-skill/poet-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "poet2-model-basics",
+      "source_ids": [
+        "ref-0983f997af69028a8e32"
+      ],
+      "citation_file": "citations/by-skill/poet2-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "population-and-prediction-evidence",
+      "source_ids": [
+        "ref-114f332821b3a5f67236",
+        "ref-49ce9285b83545d7b3c2",
+        "ref-52cc654a132f1534cc57",
+        "ref-58c5416427a97e9a6919",
+        "ref-5f567fadab582539680c",
+        "ref-80f8bfb80e62e1ac7662",
+        "ref-8d0d5545e9cbdab13101",
+        "ref-d1c47c32392725638635",
+        "ref-d69f407667e622c9ee59",
+        "ref-e76568f52832cc4abfd8"
+      ],
+      "citation_file": "citations/by-skill/population-and-prediction-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "ppi-mutation-affinity-evidence",
+      "source_ids": [
+        "ref-0249b924955762f3c9f2",
+        "ref-29a741473b6bedb5c169",
+        "ref-3584dea59f913984c191",
+        "ref-448e1a73994f2fb51f07",
+        "ref-6662865b2d2686b10d27",
+        "ref-6c51c085b2192c531d29",
+        "ref-74cbb172413854d6ebbd",
+        "ref-80c1cd027683c6477efa",
+        "ref-9f67fec937de76b6d23f",
+        "ref-eb99cd64707bcd179a0a"
+      ],
+      "citation_file": "citations/by-skill/ppi-mutation-affinity-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "predicted-structure-evidence",
+      "source_ids": [
+        "ref-1516c7c79d64d8605db1",
+        "ref-43af92c59e8b52a929fe",
+        "ref-6c07927d24421f6d2e1e",
+        "ref-84cb352b330ce8117a19",
+        "ref-910c1c33493e3a0a02a3",
+        "ref-b3dfcd25532a872ed754",
+        "ref-dd5bdaaa9ce08245bbf5",
+        "ref-f00d2622aad8c701d439",
+        "ref-ff338ec83a395b001f6e"
+      ],
+      "citation_file": "citations/by-skill/predicted-structure-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "prediction-output-review",
+      "source_ids": [
+        "ref-001b68bcc0789d35a375",
+        "ref-3d7badaa30c7b11ed1f3",
+        "ref-8f505b452625b0172611",
+        "ref-c4b2c6eff494e80c564d"
+      ],
+      "citation_file": "citations/by-skill/prediction-output-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "prediction-template-cutoff-audit",
+      "source_ids": [
+        "ref-17e61803a4698782a4fa",
+        "ref-5648ef8125424a9f6abc"
+      ],
+      "citation_file": "citations/by-skill/prediction-template-cutoff-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "prediction-template-provenance",
+      "source_ids": [
+        "ref-14cc6dec9bdcee72e7ab",
+        "ref-e8b9167a5caa060d9449"
+      ],
+      "citation_file": "citations/by-skill/prediction-template-provenance.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-14cc6dec9bdcee72e7ab",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e8b9167a5caa060d9449",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "progen2-model-basics",
+      "source_ids": [
+        "ref-010dd3122851f0ac383b"
+      ],
+      "citation_file": "citations/by-skill/progen2-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protbert-model-basics",
+      "source_ids": [
+        "ref-66298802e2d48eac515d"
+      ],
+      "citation_file": "citations/by-skill/protbert-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protease-digest-peptide-mapping",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/protease-digest-peptide-mapping.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "protein-batch-active-learning",
+      "source_ids": [
+        "ref-0680c469401f1cac796e",
+        "ref-61c3b2086f730f9f8c98",
+        "ref-7720e48f086206d1cc3e",
+        "ref-c1f7a3dca39721df2cb1",
+        "ref-c347248d3dc8001d12ee",
+        "ref-e7a50a615e1ebbb30021"
+      ],
+      "citation_file": "citations/by-skill/protein-batch-active-learning.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-benchmark-split-audit",
+      "source_ids": [
+        "ref-626566f625fc91cc186a",
+        "ref-89b2737f3347acfe96c8",
+        "ref-bf776b6b54779d990e60"
+      ],
+      "citation_file": "citations/by-skill/protein-benchmark-split-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-candidate-uncertainty-calibration",
+      "source_ids": [
+        "ref-c1f7a3dca39721df2cb1",
+        "ref-c97f4e0cb622d3a9627a",
+        "ref-e7a50a615e1ebbb30021",
+        "ref-fef0b0a91bfb6a42a044"
+      ],
+      "citation_file": "citations/by-skill/protein-candidate-uncertainty-calibration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-charge-extinction-review",
+      "source_ids": [
+        "ref-9e18e56a1f57dc89a1d4"
+      ],
+      "citation_file": "citations/by-skill/protein-charge-extinction-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-9e18e56a1f57dc89a1d4",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "protein-diffusion-flow-contracts",
+      "source_ids": [
+        "ref-08de8cb32a97bb771ea8",
+        "ref-138e4ecb690a27cb435f",
+        "ref-432271623a03e09a8d06",
+        "ref-55d40c85fc6e8b42a733",
+        "ref-6537f5bfa463a731c096",
+        "ref-925abb9ed1304f07ba29",
+        "ref-be1aee74f6dc140950f3",
+        "ref-c265ce1c6b790f4b2fd3",
+        "ref-cfa59b7aa3ed82512fbb",
+        "ref-d660aa0ca10ae14b84ff"
+      ],
+      "citation_file": "citations/by-skill/protein-diffusion-flow-contracts.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-disorder-annotation",
+      "source_ids": [
+        "ref-5f18c889ef874582c527"
+      ],
+      "citation_file": "citations/by-skill/protein-disorder-annotation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-domain-profile-annotation",
+      "source_ids": [
+        "ref-008655b6fe201e0e57a8",
+        "ref-03a2a00c7dcc404681e4",
+        "ref-1125a0d6049d2361919d",
+        "ref-13c7df9120c05335f009",
+        "ref-2d66eb204df553455a34",
+        "ref-2db8778b07bc3b1d6c94",
+        "ref-31473b2953ecfda128bc",
+        "ref-48771f23faae0393cc4b",
+        "ref-487d5c9d1f5f45945bbc",
+        "ref-5051c335610fb719fd9c",
+        "ref-512842bda643fba35649",
+        "ref-87aacb26a1d29e0e3bb8",
+        "ref-968c970f05902ad1b7bf",
+        "ref-9a200c40ecdde39f2d9b",
+        "ref-bdbf18a129fc1a595ea7",
+        "ref-beab8a4d713f7d6de668",
+        "ref-d28f0757dc35ad846d9f",
+        "ref-da71c6d49d722d153bcf",
+        "ref-ec63ae885633cd021f48"
+      ],
+      "citation_file": "citations/by-skill/protein-domain-profile-annotation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-elastic-network-modes",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/protein-elastic-network-modes.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "protein-fasta-batch-curation",
+      "source_ids": [
+        "ref-1efaf4de8f61f4d865a6"
+      ],
+      "citation_file": "citations/by-skill/protein-fasta-batch-curation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-1efaf4de8f61f4d865a6",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "protein-folding-stability-evidence",
+      "source_ids": [
+        "ref-0abcf7bda83adb99ffcc",
+        "ref-0d0131bbec4eb51b0819",
+        "ref-16e088b7276ab540e036",
+        "ref-4831c667ce3a33d9fa1e",
+        "ref-557a29214124b373e263",
+        "ref-583907c713b2bd514bb5",
+        "ref-7d59831c7d6bef88fb0e",
+        "ref-83152548e5a472858c2c",
+        "ref-85c59bf6195b3de93171",
+        "ref-88c916ac3417c7fc46c3",
+        "ref-8af2aab1005ab795fc98",
+        "ref-8f069836b58b6f5295f8",
+        "ref-9f609332652b23482071",
+        "ref-a75d18785bfcd4c4a3f9",
+        "ref-c0d524582a20e7c3c97d",
+        "ref-cbe5c7a941e834c05228",
+        "ref-cdc824f28860ee7416fc",
+        "ref-d4415ddd2a6d93fe95bc",
+        "ref-e53dd5ea6499ffb2cfef",
+        "ref-ed4bab03c8831edf9ab3",
+        "ref-ed7a959b81963f9f23ad",
+        "ref-f1903d99610ea158e083",
+        "ref-f2142d2227ad8b683afd"
+      ],
+      "citation_file": "citations/by-skill/protein-folding-stability-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-ftir-raman-review",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/protein-ftir-raman-review.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "protein-homology-search",
+      "source_ids": [
+        "ref-008655b6fe201e0e57a8",
+        "ref-32e1e326f28f57c48077",
+        "ref-c7146155876d636993a9"
+      ],
+      "citation_file": "citations/by-skill/protein-homology-search.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-ligand-multimodal-training",
+      "source_ids": [
+        "ref-32401db0fc434012ca93",
+        "ref-395cb6359501546bef65",
+        "ref-dfcb2da130cd5e3bb88a",
+        "ref-f3b076ed5954b56d5f0b"
+      ],
+      "citation_file": "citations/by-skill/protein-ligand-multimodal-training.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-model-selection",
+      "source_ids": [
+        "ref-08441cd36e8a68c26d92",
+        "ref-091eba07886b92620697",
+        "ref-4d83f25d9efed4fa7e84",
+        "ref-55675c720272621470ee",
+        "ref-9126e9e1f613a0e52f15",
+        "ref-c0c1175def1b1377c0ff",
+        "ref-d3c32f0a7cea3eab408f",
+        "ref-d5fe27321ed43133ae0b"
+      ],
+      "citation_file": "citations/by-skill/protein-model-selection.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-peptide-docking-intake",
+      "source_ids": [
+        "ref-a8b88d7816547fbb19ab"
+      ],
+      "citation_file": "citations/by-skill/protein-peptide-docking-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-peptide-evidence",
+      "source_ids": [
+        "ref-ab2177a2341fbe223414",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/protein-peptide-evidence.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-ab2177a2341fbe223414",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "protein-protein-docking-intake",
+      "source_ids": [
+        "ref-12efd8894d40516f42ac",
+        "ref-5b214bcb21f8fa168c4d",
+        "ref-723378f97801686552a5"
+      ],
+      "citation_file": "citations/by-skill/protein-protein-docking-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-protonation-state-assessment",
+      "source_ids": [
+        "ref-098b4ece2fe75461f3fb",
+        "ref-27fda73679cf23266a5a",
+        "ref-4a17459b9df427506215",
+        "ref-72860d0b256525ae25f6",
+        "ref-9a4117bf9ae73ac29b3a",
+        "ref-ddcee48dfb1da15405c2",
+        "ref-ecf5497afb13085c7da8",
+        "ref-fc3dd8bd5873caeebe7f"
+      ],
+      "citation_file": "citations/by-skill/protein-protonation-state-assessment.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-sidechain-repair",
+      "source_ids": [
+        "ref-3faeffc51db7c4c78ed0",
+        "ref-4c80ee9affbf081d1f8e",
+        "ref-505b9e37e7d8364ec938",
+        "ref-7bddd50c39d35ed787f4",
+        "ref-83879f8488a0fa7eec97",
+        "ref-879402bed8d53a61d6f1",
+        "ref-8cac68bc2da8b5cba80d",
+        "ref-a6b1b6e7efb9f11163b8",
+        "ref-bf664b03e733c68b686c",
+        "ref-ccbb3cd35b126cf43a27",
+        "ref-d554738eb910fe7663c2",
+        "ref-d5f9ccb8d4570b7b1cbe",
+        "ref-d75b6ff3c3aff684a0aa",
+        "ref-faa4020f01d242714914"
+      ],
+      "citation_file": "citations/by-skill/protein-sidechain-repair.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "proteinbert-model-basics",
+      "source_ids": [
+        "ref-dec634fd425adc726872"
+      ],
+      "citation_file": "citations/by-skill/proteinbert-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "proteinmpnn-model-basics",
+      "source_ids": [
+        "ref-1c3fcbfdeebf7172329a",
+        "ref-3806c332a9f55cec5b86",
+        "ref-5d652652088f40ef1326",
+        "ref-6fea57cc0205222861cc",
+        "ref-81e42a372ce80867960b",
+        "ref-9039aae134c6b486a5e4",
+        "ref-a1ce19e42afcbc425293",
+        "ref-b55743a2d11bc28e7558"
+      ],
+      "citation_file": "citations/by-skill/proteinmpnn-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protenix-prediction-workflow",
+      "source_ids": [
+        "ref-8862f904c8deffc27644"
+      ],
+      "citation_file": "citations/by-skill/protenix-prediction-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-8862f904c8deffc27644",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "prott5-model-basics",
+      "source_ids": [
+        "ref-4123049c3c4b612d8b84",
+        "ref-55675c720272621470ee"
+      ],
+      "citation_file": "citations/by-skill/prott5-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "prott5-offline-embeddings",
+      "source_ids": [
+        "ref-57c32395a94cecda2e05"
+      ],
+      "citation_file": "citations/by-skill/prott5-offline-embeddings.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-57c32395a94cecda2e05",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "pymol-headless-render",
+      "source_ids": [
+        "ref-9df737fe94102a6cc649"
+      ],
+      "citation_file": "citations/by-skill/pymol-headless-render.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "pyrosetta-structure-scripting",
+      "source_ids": [
+        "ref-8898c5a8348c08fdf274"
+      ],
+      "citation_file": "citations/by-skill/pyrosetta-structure-scripting.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-8898c5a8348c08fdf274",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "qsar-applicability-calibration-review",
+      "source_ids": [
+        "ref-4066a1da20ef42fbfebd",
+        "ref-46674b9ca2cabe80184c",
+        "ref-51ec3a6b6ce60d3cd946",
+        "ref-885cb5c09ea516254996",
+        "ref-a5dbd3c70161ffc9920b",
+        "ref-c75ee957b68fdc00e134",
+        "ref-ebf9746fa34c5b5d2970"
+      ],
+      "citation_file": "citations/by-skill/qsar-applicability-calibration-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "quantum-label-evidence",
+      "source_ids": [
+        "ref-d570e3f983c80dc6d490",
+        "ref-eec45c6e3665526ccefc"
+      ],
+      "citation_file": "citations/by-skill/quantum-label-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "quantum-ml-potential-domain-validation",
+      "source_ids": [
+        "ref-01cd7823e0c92820dba8",
+        "ref-0764adc75df341b64d04",
+        "ref-6a91c59ebacbbf348081",
+        "ref-9e639ce53e3f06d3d840",
+        "ref-d570e3f983c80dc6d490",
+        "ref-ed7c09e59c6b0a900e49",
+        "ref-ee1fccacf0bff4dfacc9"
+      ],
+      "citation_file": "citations/by-skill/quantum-ml-potential-domain-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "query-anchored-conservation",
+      "source_ids": [
+        "ref-d7dd6dba51ac4ed4bced"
+      ],
+      "citation_file": "citations/by-skill/query-anchored-conservation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-d7dd6dba51ac4ed4bced",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "reaction-qmmm-free-energy-validation",
+      "source_ids": [
+        "ref-e494328cf2917a415a07"
+      ],
+      "citation_file": "citations/by-skill/reaction-qmmm-free-energy-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "reaction-retrosynthesis-checks",
+      "source_ids": [
+        "ref-647ba65413d9753fab70",
+        "ref-7cc94f2a735b445f85ba",
+        "ref-878102471b9a1dd97044"
+      ],
+      "citation_file": "citations/by-skill/reaction-retrosynthesis-checks.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "real-label-grouped-audit",
+      "source_ids": [
+        "ref-0ed39dbfcf176541264f"
+      ],
+      "citation_file": "citations/by-skill/real-label-grouped-audit.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0ed39dbfcf176541264f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "reference-variant-protein-mapping",
+      "source_ids": [
+        "ref-153948243e69086cd9c3",
+        "ref-23e99555c3bf5c75c74f",
+        "ref-3342500f6bbfc52ffabc",
+        "ref-52d46f2b6a1ee6942cc5",
+        "ref-7560da644dcd2a825d09",
+        "ref-a5a5628ce3797d5575bb",
+        "ref-a831ebfc658a70d4b860",
+        "ref-d90dac6b26f309bac14f",
+        "ref-e34b2360587d939588e6",
+        "ref-f6a5400f8bbc801ec3a0"
+      ],
+      "citation_file": "citations/by-skill/reference-variant-protein-mapping.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "relative-binding-cycle-validation",
+      "source_ids": [
+        "ref-c0e854f6f58585daf514",
+        "ref-c193ead8e69ae13e1cf6"
+      ],
+      "citation_file": "citations/by-skill/relative-binding-cycle-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "residue-embedding-handoff",
+      "source_ids": [
+        "ref-5726c318e5b8d55d9902"
+      ],
+      "citation_file": "citations/by-skill/residue-embedding-handoff.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-5726c318e5b8d55d9902",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "residue-network-construction",
+      "source_ids": [
+        "ref-0a409915e7215e00510f",
+        "ref-66b18b9ab11e4f0f8b7b",
+        "ref-853882d6cb3e5d7281a0",
+        "ref-8596e08aedf8712fa2ed",
+        "ref-87021b983e191659f411",
+        "ref-d75b6ff3c3aff684a0aa",
+        "ref-e4e5614f6e026576c1de"
+      ],
+      "citation_file": "citations/by-skill/residue-network-construction.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "resp-charge-provenance",
+      "source_ids": [
+        "ref-efb0028a591e9d1db5cf"
+      ],
+      "citation_file": "citations/by-skill/resp-charge-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rfdiffusion-aa-ligand-design",
+      "source_ids": [
+        "ref-67006d5342aaba6fb13b",
+        "ref-ff9934a3c3d3778348ba"
+      ],
+      "citation_file": "citations/by-skill/rfdiffusion-aa-ligand-design.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-67006d5342aaba6fb13b",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-ff9934a3c3d3778348ba",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rfdiffusion-backbone-design",
+      "source_ids": [
+        "ref-e7ca696e3450134b4f72"
+      ],
+      "citation_file": "citations/by-skill/rfdiffusion-backbone-design.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-e7ca696e3450134b4f72",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rfdiffusion2-active-site-design",
+      "source_ids": [
+        "ref-3c78f194403dc42bafb3"
+      ],
+      "citation_file": "citations/by-skill/rfdiffusion2-active-site-design.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rna-omics-file-interoperability",
+      "source_ids": [
+        "ref-8e45bad3587d89e679e9"
+      ],
+      "citation_file": "citations/by-skill/rna-omics-file-interoperability.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rna-pairwise-alignment-coordinate-maps",
+      "source_ids": [
+        "ref-d72f83d4df4673f02053",
+        "ref-d7dd6dba51ac4ed4bced"
+      ],
+      "citation_file": "citations/by-skill/rna-pairwise-alignment-coordinate-maps.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rna-secondary-structure-ensemble-computation",
+      "source_ids": [
+        "ref-0230952d9bdb04e7829c",
+        "ref-2982111f3ea22972dfd9",
+        "ref-6ce815a2b8e4ea521d0d",
+        "ref-916d7d89d8c892f98012",
+        "ref-9296e90ccf7c98beb48d",
+        "ref-c48fa6319658e36cf834",
+        "ref-e479920726ad648ba2aa"
+      ],
+      "citation_file": "citations/by-skill/rna-secondary-structure-ensemble-computation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rna-sequence-annotation-curation",
+      "source_ids": [
+        "ref-1efaf4de8f61f4d865a6",
+        "ref-9e18e56a1f57dc89a1d4"
+      ],
+      "citation_file": "citations/by-skill/rna-sequence-annotation-curation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-1efaf4de8f61f4d865a6",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-9e18e56a1f57dc89a1d4",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rna-structural-format-curation",
+      "source_ids": [
+        "ref-31ae442723a665f577c9",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/rna-structural-format-curation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-31ae442723a665f577c9",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rnafm-sequence-embeddings",
+      "source_ids": [
+        "ref-4492d600cf7bb7e0faef",
+        "ref-461b58672234b96fe6f8",
+        "ref-4df7cedbfaf6444665bc",
+        "ref-4f56b1d859ba6b17c2e2",
+        "ref-99687b579546c88234c6",
+        "ref-e9a0ff24f1cc261b50a8",
+        "ref-fde99e61387e9bebc1b8"
+      ],
+      "citation_file": "citations/by-skill/rnafm-sequence-embeddings.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rnaseq-experimental-read-quantification",
+      "source_ids": [
+        "ref-4519383bc6346d9e3578",
+        "ref-5162347088c21a5022d1",
+        "ref-592946b64ed6a6f0c489",
+        "ref-671a8be20cbbd83fa0b0",
+        "ref-90077473d7be287aedeb"
+      ],
+      "citation_file": "citations/by-skill/rnaseq-experimental-read-quantification.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "rnaseq-native-pathway-tf-activity",
+      "source_ids": [
+        "ref-721f7f3d134a809ca97b"
+      ],
+      "citation_file": "citations/by-skill/rnaseq-native-pathway-tf-activity.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-721f7f3d134a809ca97b",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rosetta-flexpepdock-workflow",
+      "source_ids": [
+        "ref-f132917d13cc345e39ef"
+      ],
+      "citation_file": "citations/by-skill/rosetta-flexpepdock-workflow.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-f132917d13cc345e39ef",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rosetta-pose-preparation",
+      "source_ids": [
+        "ref-8898c5a8348c08fdf274"
+      ],
+      "citation_file": "citations/by-skill/rosetta-pose-preparation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-8898c5a8348c08fdf274",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rosetta-relax-and-scoring",
+      "source_ids": [
+        "ref-0c538dea9f5594791198",
+        "ref-8898c5a8348c08fdf274"
+      ],
+      "citation_file": "citations/by-skill/rosetta-relax-and-scoring.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0c538dea9f5594791198",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-8898c5a8348c08fdf274",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "rosettafold-all-atom-prediction",
+      "source_ids": [
+        "ref-52ed32ecf89bb6a8f819"
+      ],
+      "citation_file": "citations/by-skill/rosettafold-all-atom-prediction.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-52ed32ecf89bb6a8f819",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "saprot-model-basics",
+      "source_ids": [
+        "ref-875cbc443c043c300693"
+      ],
+      "citation_file": "citations/by-skill/saprot-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "sar-matched-molecular-pairs",
+      "source_ids": [
+        "ref-bda35b84e65934a248ff"
+      ],
+      "citation_file": "citations/by-skill/sar-matched-molecular-pairs.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "saxs-fit-review",
+      "source_ids": [
+        "ref-18dcbf11ff8923d53c8c",
+        "ref-5a4cc2d310d3f506b666",
+        "ref-785afc71234948e51428"
+      ],
+      "citation_file": "citations/by-skill/saxs-fit-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "scaffold-split-qsar-validation",
+      "source_ids": [
+        "ref-29df1b69e51e5250a890"
+      ],
+      "citation_file": "citations/by-skill/scaffold-split-qsar-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "scientific-array-artifacts",
+      "source_ids": [
+        "ref-0069c633fb212cc7fb20",
+        "ref-1a740d51994a0fe44855",
+        "ref-cb7a51175ab1f2f0ae1c"
+      ],
+      "citation_file": "citations/by-skill/scientific-array-artifacts.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "scientific-citation-lookup",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/scientific-citation-lookup.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "scientific-fit-identifiability",
+      "source_ids": [
+        "ref-07106bad501a2944dea4",
+        "ref-f89ccf7d3044668de170"
+      ],
+      "citation_file": "citations/by-skill/scientific-fit-identifiability.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "scientific-large-file-intake",
+      "source_ids": [
+        "ref-94e6f49c609620d833e2"
+      ],
+      "citation_file": "citations/by-skill/scientific-large-file-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "scientific-reference-memory",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/scientific-reference-memory.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "scientific-tabular-contracts",
+      "source_ids": [
+        "ref-3bc777bc36e45d80cb86",
+        "ref-3ffb0c943ca0cc007752",
+        "ref-9cfde96bb911783c2185",
+        "ref-a69d6f12b8da37e11c8c"
+      ],
+      "citation_file": "citations/by-skill/scientific-tabular-contracts.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "sec-mals-profile-review",
+      "source_ids": [
+        "ref-964479085cd6db1c3714"
+      ],
+      "citation_file": "citations/by-skill/sec-mals-profile-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "selectivity-panel-review",
+      "source_ids": [
+        "ref-39106c0419d7926f8535",
+        "ref-b7298a3d13d50704dfbe"
+      ],
+      "citation_file": "citations/by-skill/selectivity-panel-review.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-39106c0419d7926f8535",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-b7298a3d13d50704dfbe",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "sequence-variant-modification-mapping",
+      "source_ids": [
+        "ref-731f2167caa9f5e2e7ec",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/sequence-variant-modification-mapping.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-731f2167caa9f5e2e7ec",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "sequential-protein-learning-replay",
+      "source_ids": [
+        "ref-7720e48f086206d1cc3e",
+        "ref-896e1f3c950610e63dac",
+        "ref-9e94e2aaaece255a842b",
+        "ref-c347248d3dc8001d12ee",
+        "ref-c97f4e0cb622d3a9627a"
+      ],
+      "citation_file": "citations/by-skill/sequential-protein-learning-replay.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "sifts-uniprot-feature-projection",
+      "source_ids": [
+        "ref-1c17d76bf11990b486f9",
+        "ref-731f2167caa9f5e2e7ec"
+      ],
+      "citation_file": "citations/by-skill/sifts-uniprot-feature-projection.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-cell-calling-qc",
+      "source_ids": [
+        "ref-1d0eb6bd061e487a5251",
+        "ref-325f83b6584aa2452689",
+        "ref-55c5749cfea91801bf3e"
+      ],
+      "citation_file": "citations/by-skill/single-cell-cell-calling-qc.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-celltypist-external-annotation",
+      "source_ids": [
+        "ref-3af99f0d9944e410370d",
+        "ref-45cd2766ae8a4d00d1b5",
+        "ref-8707b35d862e878e8158",
+        "ref-9884efa295e418b90ff6",
+        "ref-b29ac07b8ca3c4491711",
+        "ref-df53b0d81102e5177695"
+      ],
+      "citation_file": "citations/by-skill/single-cell-celltypist-external-annotation.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "single-cell-differential-abundance",
+      "source_ids": [
+        "ref-28e3a371aabd9d40990f",
+        "ref-62212589f84a67524a9c",
+        "ref-ccacb48759472646a3f3"
+      ],
+      "citation_file": "citations/by-skill/single-cell-differential-abundance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-differential-state",
+      "source_ids": [
+        "ref-28e3a371aabd9d40990f",
+        "ref-7ff0dfeb38d92bb7951c",
+        "ref-989f503fc5a792d69d16"
+      ],
+      "citation_file": "citations/by-skill/single-cell-differential-state.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "single-cell-doublets-ambient-rna",
+      "source_ids": [
+        "ref-1d0eb6bd061e487a5251",
+        "ref-325f83b6584aa2452689",
+        "ref-5612ba40b548fe16f6fb"
+      ],
+      "citation_file": "citations/by-skill/single-cell-doublets-ambient-rna.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-intake-provenance",
+      "source_ids": [
+        "ref-1d0eb6bd061e487a5251",
+        "ref-54a81d1e56dba82935be",
+        "ref-8e45bad3587d89e679e9",
+        "ref-f00a6852618dccf2e2ba"
+      ],
+      "citation_file": "citations/by-skill/single-cell-intake-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-integration-validation",
+      "source_ids": [
+        "ref-2107543219d2f58e452f",
+        "ref-3af99f0d9944e410370d",
+        "ref-44efbffd4bfbb67f637d",
+        "ref-c1b6da3355f26aec8f01"
+      ],
+      "citation_file": "citations/by-skill/single-cell-integration-validation.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "single-cell-milo-neighborhood-abundance",
+      "source_ids": [
+        "ref-13c99c901f9b0c868c1f",
+        "ref-18ce5349879716f9efc8",
+        "ref-401bb00c432dd990c7b8",
+        "ref-55616afea46ff18335f0",
+        "ref-62212589f84a67524a9c",
+        "ref-67ad42213c31f6736621",
+        "ref-ab02e0708e8bd3586b24"
+      ],
+      "citation_file": "citations/by-skill/single-cell-milo-neighborhood-abundance.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "single-cell-normalization-clustering",
+      "source_ids": [
+        "ref-2107543219d2f58e452f",
+        "ref-3af99f0d9944e410370d",
+        "ref-9e1c13731c0c2dcd901a",
+        "ref-f8e6710e20df23e54470"
+      ],
+      "citation_file": "citations/by-skill/single-cell-normalization-clustering.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-perturbation-evaluation",
+      "source_ids": [
+        "ref-e68de504d6e984ba7329"
+      ],
+      "citation_file": "citations/by-skill/single-cell-perturbation-evaluation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-pseudobulk-construction",
+      "source_ids": [
+        "ref-28e3a371aabd9d40990f",
+        "ref-7ff0dfeb38d92bb7951c",
+        "ref-c154512f1933508ba3d5"
+      ],
+      "citation_file": "citations/by-skill/single-cell-pseudobulk-construction.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-raw-read-count-handoff",
+      "source_ids": [
+        "ref-7e89b22274d4d88a75ca",
+        "ref-a2d1d2bf340ba4f574c8",
+        "ref-cd26f047cfdb771413ee"
+      ],
+      "citation_file": "citations/by-skill/single-cell-raw-read-count-handoff.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-real-batch-integration",
+      "source_ids": [
+        "ref-13921fa0d56b47e7c788",
+        "ref-44efbffd4bfbb67f637d",
+        "ref-7319bba349a39a33f82d",
+        "ref-92aee8169ff48f37d4bc",
+        "ref-b9dcb9476894a4306088",
+        "ref-efeefd1e68e2f5dcf0cc"
+      ],
+      "citation_file": "citations/by-skill/single-cell-real-batch-integration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-reference-annotation",
+      "source_ids": [
+        "ref-08efa865ae5a888d4242",
+        "ref-2107543219d2f58e452f",
+        "ref-4ca93934161008e36008",
+        "ref-b29ac07b8ca3c4491711"
+      ],
+      "citation_file": "citations/by-skill/single-cell-reference-annotation.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "single-cell-soupx-ambient-correction",
+      "source_ids": [
+        "ref-1d0eb6bd061e487a5251",
+        "ref-56a684c3c937d1970629",
+        "ref-627e5f5798094e78f1e4",
+        "ref-7700262f58aae1a34e2e",
+        "ref-ab8de1a9ebb5c112c611",
+        "ref-c4ce3ac2f28621ba999d",
+        "ref-cef4e472e52b14a4cbca",
+        "ref-e17711d3a7187b349046",
+        "ref-e69ab15ceed77ff89812",
+        "ref-f96715791bea10e5aec6"
+      ],
+      "citation_file": "citations/by-skill/single-cell-soupx-ambient-correction.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "single-cell-spatial-communication",
+      "source_ids": [
+        "ref-2694c270f0dc0cfd2f9c"
+      ],
+      "citation_file": "citations/by-skill/single-cell-spatial-communication.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "small-molecule-analytical-evidence",
+      "source_ids": [
+        "ref-1b5ac25f89d197b69932",
+        "ref-2b6a578c164e35213cf3",
+        "ref-2d9ebf8844241b645d5b",
+        "ref-4a4f9f71a20fb8fa9b2a",
+        "ref-9cff2b002972c718c055",
+        "ref-f11482f0daa5210e30f0"
+      ],
+      "citation_file": "citations/by-skill/small-molecule-analytical-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "small-molecule-conformer-qc",
+      "source_ids": [
+        "ref-cf2b6be34e19371d1633"
+      ],
+      "citation_file": "citations/by-skill/small-molecule-conformer-qc.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "small-molecule-pose-qa",
+      "source_ids": [
+        "ref-cf2b6be34e19371d1633",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/small-molecule-pose-qa.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-cf2b6be34e19371d1633",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "solubility-and-physical-state-review",
+      "source_ids": [
+        "ref-2071d4175105f29b316d",
+        "ref-2357982450cde172bbc3",
+        "ref-87084816bd4aa48e7b86",
+        "ref-b764e171ce64b7ea0708"
+      ],
+      "citation_file": "citations/by-skill/solubility-and-physical-state-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "solution-ensemble-evidence",
+      "source_ids": [
+        "ref-18dcbf11ff8923d53c8c"
+      ],
+      "citation_file": "citations/by-skill/solution-ensemble-evidence.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-18dcbf11ff8923d53c8c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "solvent-dependent-peptide-ensemble-validation",
+      "source_ids": [
+        "ref-9bea673d7450153b12a6",
+        "ref-bed94904d805397722a7"
+      ],
+      "citation_file": "citations/by-skill/solvent-dependent-peptide-ensemble-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "spr-bli-binding-kinetics",
+      "source_ids": [
+        "ref-4a92d0d8442d8c50cc59",
+        "ref-5b3e9e35cb7674efe4f2",
+        "ref-79b7e0439e0b052e3e12",
+        "ref-df69be8166d7fdda5828",
+        "ref-e26df360761deec6f0b9"
+      ],
+      "citation_file": "citations/by-skill/spr-bli-binding-kinetics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "structure-confidence-pairing",
+      "source_ids": [
+        "ref-34474cf965e14f052e84",
+        "ref-62043c336e35eb4b3b1e",
+        "ref-8a342e48e3b6afb9d684",
+        "ref-910c1c33493e3a0a02a3",
+        "ref-ae023f25d3559386bd70",
+        "ref-cad414526bd1e722a532"
+      ],
+      "citation_file": "citations/by-skill/structure-confidence-pairing.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "structure-figure-provenance",
+      "source_ids": [
+        "ref-0a19a794b903653ef9fd",
+        "ref-45c60b29754cd53a092b",
+        "ref-9df737fe94102a6cc649"
+      ],
+      "citation_file": "citations/by-skill/structure-figure-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "structure-generation-task-intake",
+      "source_ids": [
+        "ref-69f71a68dc02db3c3d60",
+        "ref-ac1bfe50f947d9ae29d4"
+      ],
+      "citation_file": "citations/by-skill/structure-generation-task-intake.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "structure-selection-provenance-audit",
+      "source_ids": [],
+      "citation_file": "citations/by-skill/structure-selection-provenance-audit.md",
+      "citation_status": "bibliography_not_required"
+    },
+    {
+      "skill_id": "structure-superposition",
+      "source_ids": [
+        "ref-1efdbf6e066dff8ae72b",
+        "ref-4bb9f68b84b8f0bea3b8",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/structure-superposition.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "synthesis-and-sourcing-review",
+      "source_ids": [
+        "ref-1d2f3d566b3860bbc9de",
+        "ref-3fc035322e264db0b561",
+        "ref-4410805f6ddbdeb90250",
+        "ref-473a1bc45e1f9098ec97",
+        "ref-a5208f1343c054a2107e",
+        "ref-f32cd48d9f1b31ee3f66"
+      ],
+      "citation_file": "citations/by-skill/synthesis-and-sourcing-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "target-development-evidence",
+      "source_ids": [
+        "ref-5317877cc52e88cf3927",
+        "ref-cc3718d01100e461d1ad"
+      ],
+      "citation_file": "citations/by-skill/target-development-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "temperature-replica-exchange",
+      "source_ids": [
+        "ref-353726f64791ac5bca20",
+        "ref-8d77c630959e5ebb9e39"
+      ],
+      "citation_file": "citations/by-skill/temperature-replica-exchange.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "thermal-proteome-target-engagement",
+      "source_ids": [
+        "ref-09ff54666968a24a0eb6",
+        "ref-22400494d7600cf53968",
+        "ref-3e3baad559000ca9dc02",
+        "ref-4e0371f114d3d53a84a1",
+        "ref-7b3afaa8a0a86aa90c60",
+        "ref-d5b2616d06b0035d73a2",
+        "ref-df23735e7eeb4afd0099",
+        "ref-f2dd1e21cb457c6f38ce"
+      ],
+      "citation_file": "citations/by-skill/thermal-proteome-target-engagement.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "thermal-shift-assay-review",
+      "source_ids": [
+        "ref-60569330e09dd90ff6ce"
+      ],
+      "citation_file": "citations/by-skill/thermal-shift-assay-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "thermophysical-reference-evidence",
+      "source_ids": [
+        "ref-0ebac74051f396bf738a",
+        "ref-bab3140632b8b975f951"
+      ],
+      "citation_file": "citations/by-skill/thermophysical-reference-evidence.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0ebac74051f396bf738a",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-bab3140632b8b975f951",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-analysis",
+      "source_ids": [
+        "ref-3df90ff80dd0b7131f43",
+        "ref-72509f9cc90a42108977",
+        "ref-74f76456ac4b9cd1fe1c",
+        "ref-7bddd50c39d35ed787f4",
+        "ref-9af3ccbaeeb96a15189b",
+        "ref-b51bd9c24ab1a098eead",
+        "ref-d75b6ff3c3aff684a0aa",
+        "ref-e613d5374604a69c31dd"
+      ],
+      "citation_file": "citations/by-skill/trajectory-analysis.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-74f76456ac4b9cd1fe1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-contact-occupancy",
+      "source_ids": [
+        "ref-66b18b9ab11e4f0f8b7b"
+      ],
+      "citation_file": "citations/by-skill/trajectory-contact-occupancy.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-66b18b9ab11e4f0f8b7b",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-figure-provenance",
+      "source_ids": [
+        "ref-45c60b29754cd53a092b"
+      ],
+      "citation_file": "citations/by-skill/trajectory-figure-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "trajectory-hydrogen-bonds-water-bridges",
+      "source_ids": [
+        "ref-f13eb5e9f6f4bd69ff08"
+      ],
+      "citation_file": "citations/by-skill/trajectory-hydrogen-bonds-water-bridges.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "trajectory-kinetics-validation",
+      "source_ids": [
+        "ref-d86fbad0f16a87f62494"
+      ],
+      "citation_file": "citations/by-skill/trajectory-kinetics-validation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "trajectory-msd-diffusion-review",
+      "source_ids": [
+        "ref-1c5823bc22b05f813079",
+        "ref-6296b99cac11eb63fa14"
+      ],
+      "citation_file": "citations/by-skill/trajectory-msd-diffusion-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "trajectory-pca",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c"
+      ],
+      "citation_file": "citations/by-skill/trajectory-pca.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-secondary-structure",
+      "source_ids": [
+        "ref-079567840d512b6d0a1c"
+      ],
+      "citation_file": "citations/by-skill/trajectory-secondary-structure.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-079567840d512b6d0a1c",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-segment-stitching",
+      "source_ids": [
+        "ref-09348eacce8fa78c483f",
+        "ref-72509f9cc90a42108977"
+      ],
+      "citation_file": "citations/by-skill/trajectory-segment-stitching.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-09348eacce8fa78c483f",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-72509f9cc90a42108977",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "trajectory-solvent-rdf",
+      "source_ids": [
+        "ref-6552a22a40922cdb01aa"
+      ],
+      "citation_file": "citations/by-skill/trajectory-solvent-rdf.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "tranception-model-basics",
+      "source_ids": [
+        "ref-ed1107fb1c26b84f598e"
+      ],
+      "citation_file": "citations/by-skill/tranception-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "typed-interaction-complex-networks",
+      "source_ids": [
+        "ref-09c7ff6b7534a2778861",
+        "ref-68eaee84902f05f7ad28"
+      ],
+      "citation_file": "citations/by-skill/typed-interaction-complex-networks.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-09c7ff6b7534a2778861",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-68eaee84902f05f7ad28",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "umbrella-overlap-reweighting",
+      "source_ids": [
+        "ref-d3ba30663ca00fc84c4d"
+      ],
+      "citation_file": "citations/by-skill/umbrella-overlap-reweighting.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "uniref-sequence-provenance",
+      "source_ids": [
+        "ref-18750a87d27f2471b1a6",
+        "ref-8a7f4d82d302f8e0f974"
+      ],
+      "citation_file": "citations/by-skill/uniref-sequence-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "variant-aware-drug-response",
+      "source_ids": [
+        "ref-6c8e05e31e202cb0ee84",
+        "ref-74fec2dab7348e2b7033",
+        "ref-cceff0a29e466732e7ad",
+        "ref-d7da5770c6f1706b1f54",
+        "ref-f801d8df99a84afeb5e5"
+      ],
+      "citation_file": "citations/by-skill/variant-aware-drug-response.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "variant-fitness-assay-evidence",
+      "source_ids": [
+        "ref-0d86526f80a327bdc5e7",
+        "ref-4e8df896b95f9cd99baa",
+        "ref-5bb015e7938b0eab1b5e",
+        "ref-6309a3282b1f793be08d",
+        "ref-ac61e8ff3ade070b7493",
+        "ref-b6dc0ae3b8a7a97869be",
+        "ref-bcfed8ae19ba7a26f8b9",
+        "ref-c10a64436a15656649f2",
+        "ref-c58352c235a17b21ee9c",
+        "ref-f7baeec706c4abd42017"
+      ],
+      "citation_file": "citations/by-skill/variant-fitness-assay-evidence.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "vina-ligand-curation",
+      "source_ids": [
+        "ref-99e03a722dda07ff4a19",
+        "ref-cf2b6be34e19371d1633"
+      ],
+      "citation_file": "citations/by-skill/vina-ligand-curation.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-99e03a722dda07ff4a19",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-cf2b6be34e19371d1633",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "vina-receptor-intake",
+      "source_ids": [
+        "ref-922e9f73eb7679092262",
+        "ref-fe11453357bcc6cbba1f"
+      ],
+      "citation_file": "citations/by-skill/vina-receptor-intake.md",
+      "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "virtual-screening-benchmark",
+      "source_ids": [
+        "ref-16591d15f9a36f6d17c4",
+        "ref-5ca88a52cd58b6ca3ec9",
+        "ref-ab49cedfb6c410679cdb",
+        "ref-b55756ae409b158ff7a1",
+        "ref-cad394d50e533ee3336c",
+        "ref-cae3bf040121aac89105",
+        "ref-fe85e8e8aba43decb0b9"
+      ],
+      "citation_file": "citations/by-skill/virtual-screening-benchmark.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "vmd-headless-render",
+      "source_ids": [
+        "ref-0794560bb1d24d2eecb9",
+        "ref-0aacb89c81f5ca7ef96a",
+        "ref-e3e8002626c2f76d79b3"
+      ],
+      "citation_file": "citations/by-skill/vmd-headless-render.md",
+      "citation_status": "references_assigned",
+      "reference_associations": [
+        {
+          "source_id": "ref-0794560bb1d24d2eecb9",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-0aacb89c81f5ca7ef96a",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        },
+        {
+          "source_id": "ref-e3e8002626c2f76d79b3",
+          "association": "curated-topic-reference",
+          "role": "background/implementation-reference"
+        }
+      ]
+    },
+    {
+      "skill_id": "weighted-ensemble-rate-analysis",
+      "source_ids": [
+        "ref-1f1e163d4203d5d287ce",
+        "ref-8bc6155b0302cae905e3",
+        "ref-c9acf90930c1181bcd12",
+        "ref-e4f141e74af81453c146"
+      ],
+      "citation_file": "citations/by-skill/weighted-ensemble-rate-analysis.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "well-tempered-metadynamics",
+      "source_ids": [
+        "ref-1feff05762956ed30686",
+        "ref-38652e43c4b702a738fb"
+      ],
+      "citation_file": "citations/by-skill/well-tempered-metadynamics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "xray-electron-density-validation",
+      "source_ids": [
+        "ref-e834f7edfcade2ffcd6d",
+        "ref-f8666dc30f7930f7ca6e"
+      ],
+      "citation_file": "citations/by-skill/xray-electron-density-validation.md",
+      "citation_status": "references_assigned"
+    }
+  ]
+}
