@@ -55,7 +55,7 @@
   <!-- Cluster 4: Sequence, ML & Evidence -->
   <rect x="300" y="166" width="246" height="96" rx="8" ry="8" class="card-blue"/>
   <text x="313" y="185" class="tag-b">SEQUENCE, ML &amp; EVIDENCE</text>
-  <text x="313" y="206" class="sans-b">PLMs, Omics &amp; Provenance</text>
+  <text x="313" y="206" class="sans-b">PLMs, Omics &amp; Evidence</text>
   <text x="313" y="226" class="sans-sm">Protein LMs (48) · Evidence (40)</text>
   <text x="313" y="244" class="sans-sm">Transcriptomics (28) · Seq/RNA/Sys (22)</text>
 

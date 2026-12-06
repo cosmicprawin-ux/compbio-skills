@@ -15,4 +15,4 @@ The [bibliography](citations/BIBLIOGRAPHY.md), [source catalog](citations/source
 
 This repository includes bibliographic records and authored procedures. Linked upstream files, publications, figures, tables, datasets, and model checkpoints are distributed by their respective rights holders. The [authoring record](docs/AUTHORING.md) describes the applicable role of external tools and pinned revisions where recorded.
 
-When distributing additional upstream material in a contribution, document the specific file provenance, any changes, and its applicable license and notices. See [CONTRIBUTING.md](CONTRIBUTING.md).
+When distributing additional upstream material in a contribution, document the specific file origin, any changes, and its applicable license and notices. See [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -22,7 +22,7 @@ Software manuals explain flags and syntax, but rarely consolidate scientific jud
 
 - **Actionable playbooks, not textbook prose:** **65 core playbooks** pair minimal runnable CLI/Python/R snippets with explicit sanity-range tables (units, thresholds, sign conventions) and **Stop / Reject** failure checks.
 - **Compact & agent-ready:** Every guide follows the open `SKILL.md` layout with curated domain keywords and clean aliases, fitting comfortably inside local 16K–65K model context windows.
-- **Verifiable provenance:** Schema-1 [catalog.json](catalog.json) pins all **372 skill IDs** to relative paths and SHA-256 digests, linked to [1,008 primary bibliographic records](citations/BIBLIOGRAPHY.md) and checked offline with zero third-party dependencies.
+- **Verifiable sources & integrity:** Schema-1 [catalog.json](catalog.json) pins all **372 skill IDs** to relative paths and SHA-256 digests, linked to [1,008 primary bibliographic records](citations/BIBLIOGRAPHY.md) and checked offline with zero third-party dependencies.
 
 ## CompBio Skills vs. CompBio Agent
 
@@ -50,7 +50,7 @@ python3 -B scripts/validate_library.py
 - [Free-Energy & PLUMED Evidence Audit](WORKFLOWS.md#audit-free-energy-data): ABFE/RBFE cycles, MBAR/TI overlap, WHAM, and CV convergence.
 - [Structure Curation, pKa & MolProbity QC](WORKFLOWS.md#curate-and-validate-structures): PDB/mmCIF prep, PROPKA/DelPhi pKa, and stereochemical checks.
 - [Structure Prediction & Ensemble Comparison](WORKFLOWS.md#compare-structure-predictors-and-ensembles): AlphaFold 2/3, Boltz-2, Chai-1, ColabFold, BioEmu, and AFDB confidence.
-- [Statistical Rigor, Curation & Failure Triage](WORKFLOWS.md#audit-statistical-rigor-curation-and-reproducibility): data leakage, dataset provenance, citation verification, and crash triage.
+- [Statistical Rigor, Curation & Failure Triage](WORKFLOWS.md#audit-statistical-rigor-curation-and-reproducibility): data leakage, dataset curation, citation verification, and crash triage.
 
 ## Scientific Coverage
 
@@ -72,14 +72,14 @@ Select any branch to browse its stable skill IDs in [TREE.md](TREE.md).
 | **[Scientific Computing](TREE.md#scientific-computing-13)** | 13 | Split-conformal UQ, statistical rigor & leakage audits, dataset curation, numerical crash triage, MLIP validation |
 | **[Docking and Screening](TREE.md#docking-and-screening-12)** | 12 | Vina/Meeko receptor prep, GNINA ML vs. physics rescoring, DiffDock, symmetry-corrected `spyrmsd`, VS benchmarks |
 | **[RNA Computation](TREE.md#rna-computation-6)** | 6 | RNA format interoperability, coordinate maps, ViennaRNA MFE/partition ensembles, RNA-FM embeddings |
-| **[Visualization](TREE.md#visualization-6)** | 6 | Reproducible headless PyMOL, ChimeraX, and VMD figure scripts, trajectory provenance, electrostatic grids |
+| **[Visualization](TREE.md#visualization-6)** | 6 | Reproducible headless PyMOL, ChimeraX, and VMD figure scripts, trajectory metadata, electrostatic grids |
 | **[Systems Biology](TREE.md#systems-biology-3)** | 3 | Pathway and transcription-factor activity inference, versioned typed interaction and complex networks |
 
 <details>
 <summary><strong>Featured playbooks, cross-cutting rigor &amp; open-model bridges</strong></summary>
 
 - **Biophysics & Structural Playbooks:** Full **OpenMM** lifecycle (`openmm-system-preparation`, `openmm-minimization-equilibration`, `openmm-production`, `openmm-restart`), mutation **ΔΔG** curation (`protein-mutation-ddg-curation-and-evaluation`), **PROPKA / DelPhi / APBS** pKa review (`continuum-pka-propka-delphi-review`), **MolProbity / USalign / DSSP / FreeSASA** audits (`structure-quality-molprobity-audit`), **PLUMED** CV audits (`plumed-collective-variable-audit`), and **Foldseek** 3Di search (`foldseek-structural-homology-search`).
-- **Cross-Cutting Scientific Rigor:** [experimental-and-statistical-rigor-audit](skills/scientific-computing/fitting/experimental-and-statistical-rigor-audit/SKILL.md), [scientific-dataset-curation-and-provenance](skills/scientific-computing/data/scientific-dataset-curation-and-provenance/SKILL.md), [literature-and-citation-verification](skills/scientific-evidence/citations-and-memory/literature-and-citation-verification/SKILL.md), and [numerical-reproducibility-and-failure-triage](skills/scientific-computing/data/numerical-reproducibility-and-failure-triage/SKILL.md).
+- **Cross-Cutting Scientific Rigor:** [statistical rigor audit](skills/scientific-computing/fitting/experimental-and-statistical-rigor-audit/SKILL.md), [dataset curation & audit](skills/scientific-computing/data/scientific-dataset-curation-and-provenance/SKILL.md), [literature & citation verification](skills/scientific-evidence/citations-and-memory/literature-and-citation-verification/SKILL.md), and [numerical failure triage](skills/scientific-computing/data/numerical-reproducibility-and-failure-triage/SKILL.md).
 - **Predictive Model & Public-Database Bridges:** [alphafold3-prediction-workflow](skills/structure-prediction/predictors/alphafold3-prediction-workflow/SKILL.md), [afdb-alphamissense-api-lookup](skills/structure-prediction/confidence/afdb-alphamissense-api-lookup/SKILL.md), [alphagenome-regulatory-variant-review](skills/scientific-evidence/variants-and-disease/alphagenome-regulatory-variant-review/SKILL.md), [txgemma-therapeutic-property-triage](skills/drug-discovery/predictive-models/txgemma-therapeutic-property-triage/SKILL.md), [cellgemma-single-cell-perturbation](skills/transcriptomics/single-cell/cellgemma-single-cell-perturbation/SKILL.md), [gnina-ml-docking-vs-physics-audit](skills/docking-and-screening/ligand-docking/gnina-ml-docking-vs-physics-audit/SKILL.md), [msa-generation-mmseqs2-colabfold](skills/structure-prediction/inputs/msa-generation-mmseqs2-colabfold/SKILL.md), and [biophysics-database-api-lookup](skills/scientific-evidence/database-integration/biophysics-database-api-lookup/SKILL.md).
 - **Molecular Dynamics by Task:** [Prepare](MD_TASK_INDEX.md#prepare-a-system) · [Run or Resume](MD_TASK_INDEX.md#run-or-resume-a-simulation) · [Analyze](MD_TASK_INDEX.md#analyze-trajectories) · [Thermodynamics & Kinetics](MD_TASK_INDEX.md#estimate-thermodynamics-or-kinetics) · [Interpret](MD_TASK_INDEX.md#interpret-results) · [Validate](MD_TASK_INDEX.md#validate-and-compare)
 

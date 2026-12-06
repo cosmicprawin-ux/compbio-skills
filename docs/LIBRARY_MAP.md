@@ -1,6 +1,6 @@
 # Library map
 
-CompBio Skills contains scientific methods, domain decision rubrics, and source provenance. Choose a method by subject branch or by end-to-end workflow.
+CompBio Skills contains scientific methods, domain decision rubrics, and primary citations. Choose a method by subject branch or by end-to-end workflow.
 
 | Path | Purpose |
 | --- | --- |
