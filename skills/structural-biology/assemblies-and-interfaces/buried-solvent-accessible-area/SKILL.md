@@ -17,7 +17,7 @@ With Biopython ShrakeRupley, compute writes fresh `.sasa` attributes on atoms an
 
 ## Additional decision checks
 
-- For protein-protein docking beyond peptide refinement, read [public source metadata](../../../../citations/by-skill/buried-solvent-accessible-area.md). For protein-protein docking identify biological assemblies and partner stoichiometry, conformer/construct identity, missing interfaces and interface evidence.
+- For protein-protein docking beyond peptide refinement: For protein-protein docking identify biological assemblies and partner stoichiometry, conformer/construct identity, missing interfaces and interface evidence.
 
 These checks preserve the original native/evidence scope.
 

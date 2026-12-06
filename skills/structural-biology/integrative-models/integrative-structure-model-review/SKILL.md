@@ -13,7 +13,9 @@ Specify observable-specific forward/noise models and ambiguity/state handling. A
 
 Review independent-run/cluster sampling precision, ensemble/feature precision, fit to used data and fit to unused data separately (RI-INT-03). A dataset used to guide representation, tune a score, select/filter models or choose hyperparameters cannot simultaneously supply independent validation of that choice. Report regional rather than only global uncertainty.
 
-If no good-scoring model is found, audit the inputs/forward model, representation and sampling before blaming an experiment. If multiple distinct models fit, retain ambiguity and specify what evidence could discriminate them (RI-INT-04). Preserve excluded data with reasons. Return an evidence-role table, assumptions, sampling/precision report, used/unused-fit report and limitations. Source-era examples are not current universal thresholds.
+If no good-scoring model is found, audit the inputs/forward model, representation and sampling before blaming an experiment. If multiple distinct models fit, retain ambiguity and specify what evidence could discriminate them (RI-INT-04). Preserve excluded data with reasons. Return an evidence-role table, assumptions, sampling/precision report, used/unused-fit report and limitations.
+
+Source-era examples are not current universal thresholds.
 
 Read [source-located decisions](../../../../references/guide-786ae0005d4e3f7f.md) for supporting passages, versions and limits.
 

@@ -14,15 +14,11 @@ Protein sequence(s), exact ESMFold release and backbone weights, recycling/chunk
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/esmfold-prediction-workflow.md) for architecture, release differences, examples and the tested boundary.
-
-No separate runtime or forward pass established in this wave.
-
 Do not assume support for arbitrary small-molecule cofolding. This skill is documentation-backed; current runtime availability is an execution capability to verify.
 
 ## Additional decision checks
 
-- For operational depth of documented predictors, read [public source metadata](../../../../citations/by-skill/esmfold-prediction-workflow.md). Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
+- For operational depth of documented predictors: Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
 
 Return the legacy ESMFold release/backbone, sequence/linker map, native output and exporter confidence semantics when available. ESMFold2 and current multitrack esm SDK are different systems. Historical retirement of one local installation is runtime provenance, not a universal scientific limitation of original ESMFold.
 

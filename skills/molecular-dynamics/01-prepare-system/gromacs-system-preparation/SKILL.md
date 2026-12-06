@@ -3,21 +3,49 @@ name: gromacs-system-preparation
 description: "Prepare and audit a protein coordinate and topology pair using GROMACS force-field templates, periodic solvent, ions, and resolved includes."
 ---
 
-# Prepare a GROMACS system
+# Prepare a GROMACS Molecular System
 
-1. Confirm the chain, residue naming, terminal state, protonation, cofactors and missing atoms in the source. Choose an explicit compatible force field, water model and ligand parameter set. Review any proposed removal of a non-polymer component before building.
-2. For supported protein residues, use gmx pdb2gmx to create an ordered coordinate and topology pair. Review the terminal and protonation choices, generated restraints and local includes. Supply separate validated parameters for any retained components outside the selected templates.
-3. Define the box with the chosen geometry and clearance, solvate and update [ molecules ]. If adding ions, build the ion-replacement TPR with the proper include tree and replace only the selected solvent group with gmx genion. Keep the resulting coordinate file and molecule counts together. In GROMACS 2025.1, genion -conc computes added salt from the input TPR volume and ignores existing ions; -neutral adds neutralizing ions on top. Account for retained/pre-existing ions and report the resulting composition rather than equating the option value with the final ionic environment.
-4. Run gmx grompp with the matching coordinates, topology, complete include tree and intended stage MDP. Preserve its log and expanded topology or processed MDP where appropriate. Resolve warnings by checking their cause. Record composition, atom order, charge, box and force-field identities.
+Build and audit a GROMACS coordinate and topology pair (`pdb2gmx -> editconf -> solvate -> genion -> grompp`) with explicit force-field/water pairing, ion-accounting accuracy, and resolved `.itp` include trees.
 
-## Decisions carried into this core
+## Decision Procedure & Commands
 
-Inventory every retained protein, ligand, cofactor, covalent link, solvent and ion component before topology generation. Preserve a source-to-prepared atom map and reconcile removals; a successful grompp cannot recover chemistry discarded upstream. Check complete bonded/nonbonded parameter coverage, charge and order rather than promoting a parser or template success to general complex preparation.
+1. **Inventory every component before calling `pdb2gmx`:** Confirm chains, termini, disulfide bonds, histidine/titratable states, missing atoms, cofactors, and ligands. Never let `pdb2gmx` silently strip `HETATM` ligands/metals—extract and parameterize retained ligands separately (`#include "ligand.itp"`).
+2. **Run GROMACS preparation with pinned force field, water model, box clearance, and verified ion concentration:**
 
-GROMACS2025.1 clean single-chain 1PGA preparation/TPR; arbitrary mixed-component chemistry and parameters remain separate checks.
+```bash
+# 1. Protein topology & coordinates (review termini, protonation, and GROMACS 2026 -rtpres CMAP renaming):
+gmx pdb2gmx -f protein_clean.pdb -o processed.gro -p topol.top -ff amber14sb -water tip3p
+# 2. Periodic box (>= 1.0-1.2 nm solute-to-edge clearance; dodecahedron saves ~29% solvent vs cubic):
+gmx editconf -f processed.gro -o boxed.gro -c -d 1.2 -bt dodecahedron
+# 3. Solvate and generate ions TPR (check include tree cleanly):
+gmx solvate -cp boxed.gro -cs spc216.gro -o solvated.gro -p topol.top
+gmx grompp -f ions.mdp -c solvated.gro -p topol.top -o ions.tpr -maxwarn 1
+# 4. Replace SOL only (NOTE: in GROMACS 2025+, -conc uses TPR volume and ignores pre-existing ions; -neutral adds on top!):
+echo "SOL" | gmx genion -s ions.tpr -o ionized.gro -p topol.top -pname NA -nname CL -conc 0.15 -neutral
+# 5. Build minimization TPR and inspect warnings & total charge:
+gmx grompp -f em.mdp -c ionized.gro -p topol.top -o em.tpr -po mdout_em.mdp
+```
 
-## Version and method applicability through 2026-11-29
+3. **Check GROMACS 2026 force-field port caveats (through 2026-11-29):** [GROMACS 2026](https://manual.gromacs.org/documentation/2026.4/release-notes/2026/major/features.html) adds `ff14SB`/`ff19SB` ports (validation-pending; pair `AMBER19SB` with `OPC`/`OPC3` and verify CMAP terms) and defaults `pdb2gmx -rtpres` to `auto` (can rename residues for CMAP—retain the source-to-prepared residue map!).
 
-GROMACS 2026 adds ff14SB/ff19SB ports; its major notes still label these ports validation-pending. For AMBER19SB use its OPC/OPC3 and matching-ion convention and verify the actual per-residue CMAP terms. pdb2gmx -rtpres now defaults to auto and may rename residues to the chosen residue type for CMAP assignment: retain the source-to-prepared residue/atom map. An older validated conversion remains a reproducibility branch; a matching force-field name does not prove equivalent parameters or broad physical validation. See [official 2026 features](https://manual.gromacs.org/documentation/2026.4/release-notes/2026/major/features.html).
+## Sanity Ranges & Worked Checks
+
+| Parameter / Step | Expected Standard | Critical Pitfall |
+| --- | --- | --- |
+| Box clearance (`-d`) | `>= 1.0–1.2 nm` (`>= 2.0–2.4 nm` between periodic images, `> 2 * rcut`) | `-d 0.5 nm` allows direct solute self-interaction across PBC |
+| Net system charge (`grompp`) | `0.000 ± 1e-4 e` after `genion -neutral` | Nonzero net charge triggers PME background charge warning |
+| `genion -conc` + `-neutral` | Report **actual final** ion counts in `[ molecules ]` | `-conc` computes added salt from total box volume and ignores retained crystallographic ions |
+| Force field + water match | `ff14SB + TIP3P`; `ff19SB + OPC`; `CHARMM36m + CHARMM TIP3P` | Mixing incompatible water/ion parameters corrupts solvation and electrostatics |
+| `grompp -maxwarn` | Resolve root cause of every warning (`0` warnings for production!) | Blind `-maxwarn 99` hides missing parameters, wrong charge, or broken box |
+
+## Stop / Reject Conditions
+
+- **Reject** calling a complex "prepared" when `HETATM` ligands, cofactors, or coordinated metals were silently discarded by `pdb2gmx`.
+- **Reject** running `grompp` with unresolved charge warnings, mismatched `[ molecules ]` counts vs `.gro` atoms, or unverified `-maxwarn` overrides.
+- **Stop** if `pdb2gmx -rtpres auto` silently renames residues without recording a reversible source-to-prepared residue/atom map.
+
+## Acceptance Output
+
+Return exact `gmx --version`, force-field/water/ion versions, box geometry & dimensions (`nm`), final `[ molecules ]` inventory, verified net charge (`e`), `grompp` warning audit, and digests of `ionized.gro`, `topol.top`, and `em.tpr`.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/gromacs-system-preparation.md)

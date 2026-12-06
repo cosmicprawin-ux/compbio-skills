@@ -15,8 +15,8 @@ Validate any chosen SO(3) interpolation, endpoint-conditioned path or VP-noise a
 
 ## Practical contract and result
 
-For the retained linear control, t=0 is noise and t=1 is data, z_t=(1-t)a+t*b and the conditional velocity is b-a. Other releases can reverse time. The inspected FrameDiff formulation uses nanometer translations, whereas the inspected FrameFlow corruption code scales its centered Gaussian from nm to Å and labels trans_1 in Å; normalization must follow the actual implementation. FrameFlow diffuse_mask=1 means diffuse, so convert explicitly from fixed-site masks. A solver given both endpoints is an oracle plumbing check; straight training interpolants do not guarantee one-step learned generation. Return state, time direction, target conversion/weighting, manifold convention and numerical versus learned-model evidence.
+For the retained linear control, t=0 is noise and t=1 is data, z_t=(1-t)a+t*b and the conditional velocity is b-a. Other releases can reverse time. The inspected FrameDiff formulation uses nanometer translations, whereas the inspected FrameFlow corruption code scales its centered Gaussian from nm to Å and labels trans_1 in Å; normalization must follow the actual implementation.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/protein-diffusion-flow-contracts.md) records changes and actual inspected sources; the public citation page supplies source context.
+FrameFlow diffuse_mask=1 means diffuse, so convert explicitly from fixed-site masks. A solver given both endpoints is an oracle plumbing check; straight training interpolants do not guarantee one-step learned generation. Return state, time direction, target conversion/weighting, manifold convention and numerical versus learned-model evidence.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-diffusion-flow-contracts.md)

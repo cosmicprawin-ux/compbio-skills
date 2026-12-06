@@ -11,7 +11,9 @@ description: "Plot verified trajectory observables with explicit time origin, fi
 
 ## Applicable decision details
 
-Keep plotted source rows, time origin, atom/frame selection, fit/reference and any filtering recoverable from editable code and receipts. The tutorial's 0–4.5 ps axis is relative to its first saved frame, not an inferred absolute simulation start. Validate numerical/semantic content and legibility beyond image dimensions. For suitable publication Matplotlib plots use the user's figures4papers preference and preserve editable plotting code plus vector and PNG outputs; molecular rendering retains its own renderer provenance. If comparing selected model/sample series, record their different native confidence/centrality or selection semantics instead of treating them as equivalent independent samples.
+Keep plotted source rows, time origin, atom/frame selection, fit/reference and any filtering recoverable from editable code and receipts. The tutorial's 0–4.5 ps axis is relative to its first saved frame, not an inferred absolute simulation start. Validate numerical/semantic content and legibility beyond image dimensions.
+
+For suitable publication Matplotlib plots use the user's figures4papers preference and preserve editable plotting code plus vector and PNG outputs; molecular rendering retains its own renderer provenance. If comparing selected model/sample series, record their different native confidence/centrality or selection semantics instead of treating them as equivalent independent samples.
 
 Bind plotted values, transformations, reference frame, units and source artifacts to editable figure output. Image/export success cannot establish sampling uncertainty or scientific adequacy.
 

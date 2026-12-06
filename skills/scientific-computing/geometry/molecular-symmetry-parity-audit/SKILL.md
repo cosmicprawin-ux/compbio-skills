@@ -15,6 +15,8 @@ Separate analytic rigid-transform/parity checks, native alignment/stereochemistr
 
 ## Practical result and retained limits
 
-For row-vector positions use Xprime = X R^T + 1 t^T and record the active/passive convention. A proper rotation has determinant +1; reflection is a separate parity operation. The retained ubiquitin mirror aligns near zero only if an improper fit is allowed; its proper-fit RMSD is about 10.69 Angstrom. Return the tested group/output transformation, chemically allowed permutation map, atom denominator and residual/tolerance. The RDKit control uses 45 atoms including hydrogen, with 23 heavy atoms reported separately; it is not a docking benchmark.
+For row-vector positions use Xprime = X R^T + 1 t^T and record the active/passive convention. A proper rotation has determinant +1; reflection is a separate parity operation. The retained ubiquitin mirror aligns near zero only if an improper fit is allowed; its proper-fit RMSD is about 10.69 Angstrom.
+
+Return the tested group/output transformation, chemically allowed permutation map, atom denominator and residual/tolerance. The RDKit control uses 45 atoms including hydrogen, with 23 heavy atoms reported separately; it is not a docking benchmark.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/molecular-symmetry-parity-audit.md)

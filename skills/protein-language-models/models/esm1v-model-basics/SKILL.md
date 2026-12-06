@@ -21,18 +21,20 @@ Primary repository and original variant-scoring paper were archived; native ESM-
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/esm1v-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-The ESM-1v reference describes five independently initialized 650M checkpoints. Bind each member to the same WT sequence, mutation positions/offsets, masking strategy and score normalization before aggregating. Keep member scores and variation; an average over mismatched mutation contexts is invalid. Return per-member WT-relative dimensionless scores, aggregation rule, WT checks and explicit endpoint interpretation. Ensemble spread is not an experimental-unit calibration or proof against pretraining exposure.
+The ESM-1v reference describes five independently initialized 650M checkpoints. Bind each member to the same WT sequence, mutation positions/offsets, masking strategy and score normalization before aggregating. Keep member scores and variation; an average over mismatched mutation contexts is invalid. Return per-member WT-relative dimensionless scores, aggregation rule, WT checks and explicit endpoint interpretation.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/esm1v-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Ensemble spread is not an experimental-unit calibration or proof against pretraining exposure.
 
 ## Version and backend boundary
 
-The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs. [Official legacy repository](https://github.com/facebookresearch/esm).
+The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs.
+
+[Official legacy repository](https://github.com/facebookresearch/esm).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/esm1v-model-basics.md)

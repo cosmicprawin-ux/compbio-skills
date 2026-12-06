@@ -31,7 +31,9 @@ Verify feature ordering, stored scaler and classifier compatibility. In the qual
 
 ## Qualified example
 
-Normalize the declared all-available-gene universe before selecting model features, and preserve immutable counts/cell-gene keys plus missing/reference coverage. Bind model/scaler/class identities and inspect serialization/runtime compatibility independently of a quiet warning capture. Distinguish raw decision scores, independent sigmoids, forced best-match labels and probability-match unassigned/multi-label outcomes; sigmoid rows are not automatically a class-normalized distribution and must not be silently softmax-normalized. Numerical score agreement does not establish taxonomy accuracy, unknown-cell sensitivity or general pickle compatibility.
+Normalize the declared all-available-gene universe before selecting model features, and preserve immutable counts/cell-gene keys plus missing/reference coverage. Bind model/scaler/class identities and inspect serialization/runtime compatibility independently of a quiet warning capture.
+
+Distinguish raw decision scores, independent sigmoids, forced best-match labels and probability-match unassigned/multi-label outcomes; sigmoid rows are not automatically a class-normalized distribution and must not be silently softmax-normalized. Numerical score agreement does not establish taxonomy accuracy, unknown-cell sensitivity or general pickle compatibility.
 
 Model metadata identify 20 tissues and 18 studies, not a complete training/query donor audit. Query taxonomy differs from model taxonomy. Label cross-tabs are contextual only. Plausible-looking labels and model disagreement are prompts for marker and context review, not an accuracy metric.
 
@@ -39,8 +41,6 @@ Model metadata identify 20 tissues and 18 studies, not a complete training/query
 
 Deliver annotated expression with immutable count layer, both native label modes, raw scores, feature coverage and missing-feature list, model metadata/hash, normalization universe, uncertainty and overlap limits. Review biologically implausible predictions and condition/state effects before reuse. Do not use these labels as independent ground truth for training or downstream benchmarks.
 
-Read [public source metadata](../../../../citations/by-skill/single-cell-celltypist-external-annotation.md), [public source metadata](../../../../citations/by-skill/single-cell-celltypist-external-annotation.md) and [portable execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-celltypist-external-annotation/SKILL.md). This skill does not qualify new model training, cross-species mapping, majority voting, atlas integration or reference-independent discovery.
-
-## Practical result and retained limits
+com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-celltypist-external-annotation/SKILL.md). This skill does not qualify new model training, cross-species mapping, majority voting, atlas integration or reference-independent discovery.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/single-cell-celltypist-external-annotation.md)

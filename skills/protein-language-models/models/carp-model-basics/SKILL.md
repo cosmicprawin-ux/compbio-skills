@@ -10,7 +10,8 @@ Use the scientific procedure below with an execution profile selected for the ac
 Dilated ByteNet convolutional encoder trained by masked protein sequence reconstruction. The upstream sequence-models repository identifies the March 2020 UniRef50 release. [Primary documentation](https://github.com/microsoft/protein-sequence-models).
 
 1. Resolve the named CARP checkpoint and collater.
-2. Check padded lengths, representation layer and logits export separately. In the pinned CARP wrapper, forward returns a dictionary with named `representations` and optional `logits`; retrieve the requested layer explicitly. The layer-zero path in that source stores key `0` at the top level, so inspect the selected implementation before treating every layer as the same schema. An older README tensor-shape example does not establish the wrapper's return type.
+2. Check padded lengths, representation layer and logits export separately. In the pinned CARP wrapper, forward returns a dictionary with named `representations` and optional `logits`; retrieve the requested layer explicitly. The layer-zero path in that source stores key `0` at the top level, so inspect the selected implementation before treating every layer as the same schema.
+   An older README tensor-shape example does not establish the wrapper's return type.
 3. Use convolutional receptive-field and length behavior when planning sequence windows.
 
 ## Model details
@@ -21,14 +22,14 @@ Public repository and model API documentation were collected; native validation 
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/carp-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-CARP uses a dilated ByteNet convolutional encoder and model-specific residue collater; the source reference lists small models through carp_640M. MIF and MIF-ST share the repository but require distinct structure-aware contracts. Preserve padded length, selected representation layer and logits separately, with windows justified by the checkpoint receptive field. Return the resolved checkpoint/collater, normalized input and residue map, extraction or scoring definition and resulting shape; retain documentation-only qualification.
+CARP uses a dilated ByteNet convolutional encoder and model-specific residue collater; the source reference lists small models through carp_640M. MIF and MIF-ST share the repository but require distinct structure-aware contracts. Preserve padded length, selected representation layer and logits separately, with windows justified by the checkpoint receptive field.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/carp-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return the resolved checkpoint/collater, normalized input and residue map, extraction or scoring definition and resulting shape; retain documentation-only qualification.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/carp-model-basics.md)

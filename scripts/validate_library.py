@@ -13,8 +13,8 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 LAYERS = {"scientific": "skills"}
-ALLOWED_DIRS = {"assets", "citations", "docs", "navigation", "references", "skills", "scripts"}
-ALLOWED_EXTENSIONS = {".cff", ".json", ".md", ".py", ".svg"}
+ALLOWED_DIRS = {".github", "assets", "citations", "docs", "navigation", "references", "skills", "scripts"}
+ALLOWED_EXTENSIONS = {".cff", ".json", ".md", ".py", ".svg", ".yml"}
 PRIVATE_PATTERNS = {
     "personal email": re.compile(r"[\w.%+-]+@[\w.-]+\.[A-Za-z]{2,}"),
     "deployment path": re.compile(r"(?<![\w/])/(?:Users|home|project|scratch)/[\w.-]+/"),
@@ -27,6 +27,24 @@ MARKDOWN_LINKS = (
     re.compile(r"^ {0,3}\[[^\]\n]+\]:\s*(?:<([^>\n]+)>|(\S+))", re.MULTILINE),
 )
 MARKDOWN_FENCES = re.compile(r"^```[^\n]*\n.*?^```[^\n]*", re.DOTALL | re.MULTILINE)
+DIARY_LEAK_RE = re.compile(
+    r"\bthis wave\b|\bSLC6A8\b|repaired by CPU readback|No new [A-Za-z0-9-]+ (?:inference|run)",
+    re.IGNORECASE,
+)
+BOILERPLATE_SEARCH_ALIASES = frozenset({
+    "Additional decision checks",
+    "Practical contract and result",
+    "Applying the evidence to the requested task",
+    "Practical result and retained limits",
+    "Model and runtime details",
+    "Release-sensitive decision checks",
+    "Model details",
+    "Decisions carried into this core",
+    "Execution and evidence",
+    "Applicable decision details",
+    "Release-sensitive applicability review (2026-11-29)",
+    "Version and method applicability through 2026-11-29",
+})
 
 
 class ExplicitAnchors(HTMLParser):
@@ -100,9 +118,54 @@ def check_entries(catalog, files, errors):
             errors.append(f"Skill ID and frontmatter name disagree for {skill_id}")
         if sha256((ROOT / relative_path).read_bytes()).hexdigest() != entry["sha256"]:
             errors.append(f"Entrypoint digest mismatch for {skill_id}")
+        keywords = entry.get("keywords")
+        if not isinstance(keywords, list) or not keywords or not all(isinstance(k, str) and k.strip() for k in keywords):
+            errors.append(f"Missing or invalid keywords list for {skill_id}")
     if paths != {path for path in files if path.endswith("/SKILL.md")}:
         errors.append("Skill files and catalog entries are not in one-to-one correspondence")
     return entries
+
+
+def check_skill_hygiene(entries, files, errors):
+    """Enforce quality lint rules across all scientific SKILL.md files."""
+    for skill_id, entry in sorted(entries.items()):
+        content = files.get(entry["path"], "")
+        parts = content.split("---", maxsplit=2)
+        body = parts[2] if len(parts) == 3 else content
+        body_no_code = MARKDOWN_FENCES.sub("", body)
+
+        if "](SKILL.md)" in body_no_code:
+            errors.append(f"Self-loop SKILL.md link in {skill_id}")
+        if "[public source metadata](" in body_no_code:
+            errors.append(f"Misdirected [public source metadata] link in {skill_id}")
+        if len(re.findall(r"citations/by-skill/[a-z0-9-]+\.md", body_no_code)) > 1:
+            errors.append(f"Duplicate per-skill citation link in {skill_id}")
+        if DIARY_LEAK_RE.search(body_no_code):
+            errors.append(f"Authoring diary or private target leak in {skill_id}")
+
+        # Check empty H2 sections and >800-char prose lines
+        lines = body_no_code.splitlines()
+        for idx, line in enumerate(lines):
+            if line.startswith("## "):
+                nxt = idx + 1
+                while nxt < len(lines) and not lines[nxt].strip():
+                    nxt += 1
+                if nxt >= len(lines) or lines[nxt].startswith("#") or lines[nxt].strip().startswith("[Usage and qualification]("):
+                    errors.append(f"Empty H2 section '{line.strip()}' in {skill_id}")
+            if len(line) > 800 and not line.strip().startswith("|"):
+                errors.append(f"Prose line exceeds 800 chars ({len(line)}) in {skill_id}")
+
+        # Check top-level numbered lists do not skip numbers
+        nums = [int(m.group(1)) for m in re.finditer(r"^(\d+)\.\s+", body_no_code, re.MULTILINE)]
+        expected = 1
+        for num in nums:
+            if num == 1:
+                expected = 2
+            elif num == expected:
+                expected += 1
+            else:
+                errors.append(f"Broken numbered list sequence {nums} in {skill_id}")
+                break
 
 
 def check_indexes(entries, files, errors):
@@ -127,6 +190,10 @@ def check_indexes(entries, files, errors):
         for row in indexed:
             if row["id"] in entries and row["path"] != entries[row["id"]]["path"]:
                 errors.append(f"Outdated path for {row['id']} in {filename}")
+            if filename == "navigation/skills.json":
+                bad_aliases = [a for a in row.get("search_aliases", []) if a in BOILERPLATE_SEARCH_ALIASES]
+                if bad_aliases:
+                    errors.append(f"Boilerplate heading alias {bad_aliases} for {row['id']} in {filename}")
 
     sources = {source["id"] for source in read_json("citations/sources.json")["sources"]}
     per_skill = read_json("citations/skills.json")["skills"]
@@ -205,6 +272,7 @@ def main():
     try:
         files = inventory(errors)
         entries = check_entries(read_json("catalog.json"), files, errors)
+        check_skill_hygiene(entries, files, errors)
         workflows = check_indexes(entries, files, errors)
         links = check_local_links(files, errors)
     except (KeyError, OSError, UnicodeError, ValueError, TypeError) as error:

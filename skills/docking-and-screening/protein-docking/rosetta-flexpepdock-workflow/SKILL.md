@@ -16,13 +16,13 @@ Receptor and peptide chains with mapped sequences/termini, initial relative pose
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/rosetta-flexpepdock-workflow.md) for architecture, release differences, examples and the tested boundary.
+For any coordinate comparison, bind receptor-fit selection, peptide atom mapping and RMSD units. Single-pose minimization/readback is distinct from blind docking or global search; omitted calcium, solvent or receptor-state context limits physical interpretation. No pose score or runtime check establishes binding affinity.
 
-For any coordinate comparison, bind receptor-fit selection, peptide atom mapping and RMSD units. Single-pose minimization/readback is distinct from blind docking or global search; omitted calcium, solvent or receptor-state context limits physical interpretation. No pose score or runtime check establishes binding affinity. Supply and identify the native reference for accuracy claims: the documented FlexPepDock fallback uses the starting structure as reference when native is absent, and PIPER can use a top-scoring model. RMSD to those defaults measures structural agreement, not experimental pose recovery.
+Supply and identify the native reference for accuracy claims: the documented FlexPepDock fallback uses the starting structure as reference when native is absent, and PIPER can use a top-scoring model. RMSD to those defaults measures structural agreement, not experimental pose recovery.
 
 ## Additional decision checks
 
-- For peptide search versus known-site refinement, read [public source metadata](../../../../citations/by-skill/rosetta-flexpepdock-workflow.md). Declare receptor/peptide roles, construct, termini/modifications, initial relative pose and known-site/restraint information.
+- For peptide search versus known-site refinement: Declare receptor/peptide roles, construct, termini/modifications, initial relative pose and known-site/restraint information.
 
 These checks preserve the original native/evidence scope.
 

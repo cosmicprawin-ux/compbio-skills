@@ -16,15 +16,11 @@ FASTA or compatible processed features/alignments, OpenFold model preset/configu
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/openfold-prediction-workflow.md) for architecture, release differences, examples and the tested boundary.
-
-No separate runtime or forward pass established in this wave.
-
-AF2-like architecture does not make every OpenFold release/checkpoint binary compatible. No OpenFold model inference was executed in this wave.
+AF2-like architecture does not make every OpenFold release/checkpoint binary compatible.
 
 ## Additional decision checks
 
-- For operational depth of documented predictors, read [public source metadata](../../../../citations/by-skill/openfold-prediction-workflow.md). Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
+- For operational depth of documented predictors: Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
 
 These checks preserve the original native/evidence scope.
 
@@ -32,8 +28,8 @@ These checks preserve the original native/evidence scope.
 
 Choose monomer, AlphaFold-Multimer or Soloseq mode explicitly. The pinned multimer guide uses AlphaFold-Multimer v2.3 weights with model_1_multimer_v3 and matched PDB SeqRes/mmCIF snapshots; it states that only AlphaFold weights are available for this multimer mode. Multiple sequences passed through an older monomer AlphaFold-Gap route do not establish equivalent multimer inference.
 
-Original OpenFold is a trainable PyTorch AF2 reproduction, separate from the OpenFold3 complex-prediction line. Match native or supported converted AF2 parameters to the exact config and feature schema; record conversion provenance instead of inferring compatibility from architecture. Return processed-feature/MSA/template identities and date policy, checkpoint/config, predicted and optional relaxed structures with corresponding confidence and sample IDs. Source-backed planning/input review is valid without claiming a native forward.
+Original OpenFold is a trainable PyTorch AF2 reproduction, separate from the OpenFold3 complex-prediction line. Match native or supported converted AF2 parameters to the exact config and feature schema; record conversion provenance instead of inferring compatibility from architecture.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/openfold-prediction-workflow.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return processed-feature/MSA/template identities and date policy, checkpoint/config, predicted and optional relaxed structures with corresponding confidence and sample IDs. Source-backed planning/input review is valid without claiming a native forward.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/openfold-prediction-workflow.md)

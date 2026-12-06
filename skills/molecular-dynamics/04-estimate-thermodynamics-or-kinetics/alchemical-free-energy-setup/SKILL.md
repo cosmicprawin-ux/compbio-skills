@@ -3,26 +3,49 @@ name: alchemical-free-energy-setup
 description: "Audit alchemical chemical-state and cycle contracts, then distinguish setup defects, missing analysis data and sampling failures before interpreting binding free energies."
 ---
 
-# Audit an alchemical free-energy setup
+# Audit an Alchemical Free-Energy Setup
 
-Read [decision evidence and limits](../../../../references/guide-46a7748693002482.md) for the relevant branch. Preserve the chemical, cycle and native-input checks below when applying that branch.
+Verify chemical states, thermodynamic cycle legs, atom mappings, soft-core/charge corrections, and state-overlap graph connectivity before running or interpreting ABFE/RBFE binding free energies.
 
-Define the requested quantity, endpoint direction, physical legs and decision metric first. Pin chemical/protonation/tautomer states, atom mapping, topology/coordinates, force-field and solvent versions, temperature, net charges and assay conditions. Distinguish relative transformations from absolute decoupling, identifying restraint, standard-state, symmetry/multiple-pose and charge corrections. Unresolved chemistry or a missing cycle term is a setup gate; resolve it or bound its effect before interpreting affinity.
+## Decision Procedure & Commands
 
-Use the observations below to choose the next check. The scientific interpretation is source-grounded; the explicit routing and report statuses are local workflow design.
+1. **Freeze thermodynamic cycle, chemical states, and corrections before running MD:** Declare exact quantity (`ΔG_bind` ABFE vs `ΔΔG_bind` RBFE), endpoint direction (`A -> B`), physical legs (`complex`, `solvent`), protonation/tautomer/stereochemistry, atom mapping, force-field/water versions, temperature, and net-charge change (`ΔQ != 0` requires finite-size/co-alchemical ion correction!). For ABFE, include explicit Boresch restraint + standard-state (`1660 Å³`) and symmetry corrections.
+2. **Audit overlap-matrix connectivity and inspect cycle closure programmatically:**
 
-| Observation | Decision | Verification before upgrading the claim |
+```python
+import numpy as np
+from scipy.sparse.csgraph import connected_components
+
+# Check lambda-window overlap matrix O (K x K) connectivity at declared support threshold (illustrative 0.03):
+adj = (O >= 0.03).astype(int)
+n_comp, labels = connected_components(adj, directed=False)
+min_neighbor_ov = float(np.min(np.diag(O, k=1)))
+print(f"connected_components={n_comp}, min_neighbor_overlap={min_neighbor_ov:.4f}")
+# Cycle closure check for a closed 3-ligand RBFE triangle (A->B, B->C, C->A):
+closure = dG_AB + dG_BC + dG_CA
+closure_err = float(np.sqrt(err_AB**2 + err_BC**2 + err_CA**2))
+print(f"cycle_closure={closure:+.2f} ± {closure_err:.2f} kcal/mol")
+```
+
+3. **Triage defects into four distinct status gates** (`setup blocked`, `analysis incomplete`, `sampling unresolved`, `ready`):
+
+| Observation | Status & Decision | Verification Before Upgrading |
 | --- | --- | --- |
-| Wrong molecule/state, nonfinite schedule/energy, inconsistent component lengths, units or endpoint Hamiltonian | Stop estimation; repair the producing input or extraction. Finite entries alone do not prove the intended interactions change. | Reopen native resolved inputs at every state; verify endpoint direction, coupling copies, intramolecular terms and version-supported soft-core treatment. Repeat endpoint/intermediate smoke and wrong-molecule negative control in a derived workspace. |
-| Required foreign-state energies or sampled windows are absent after the chosen time cut | Mark estimator support **unknown/incomplete**, not zero overlap. TI needs its own derivative/integration contract; do not demand MBAR inputs for every estimator. | Inventory retained counts by producing state, evaluated state, leg, repeat, time and units. Restore missing data or choose a justified compatible estimator. Do not fabricate matrix entries. |
-| An estimator-supported path disconnects after burn-in although the all-data estimate looked stable | Withhold a supported end-to-end estimate; investigate the particular failing intervals and the path. Early bridge samples can be nonequilibrium. | Recompute support and uncertainty on retained data and examine forward/reverse cumulative estimates. If changing intermediate states is justified, verify the revised path with newly equilibrated samples; added states alone do not establish convergence. |
-| Support is present but forward/reverse estimates, starts or individual legs disagree | Treat conformational, hydration or equilibration failure as unresolved. Diagnose solvent and complex legs separately; extra lambda states may not cross a slow conformational barrier. | Inspect alternative starting conformations, explored basins, time dependence and repeat variation. Use redundant cycles to detect inconsistency; closure neither identifies a unique bad edge nor proves accuracy. |
-| A small reported BAR/bootstrap uncertainty accompanies stable-looking curves | Interpret it as uncertainty conditional on observed support and the correlation treatment, not unseen-state coverage. | Record uncertainty definition, blocks/decorrelation, retained sample counts and independent starts. Seed repeats can remain in the same basin. |
-| Buried-water occupancy differs across starts or lambda states | Treat hydration as a possible slow variable. Water placement and water-distribution analysis do not supply exchange sampling. | Examine occupancy equilibration and use any accelerated equilibrium method only with its equilibrium contract; nonphysical MC moves cannot yield physical exchange kinetics. |
-| Experimental agreement is requested | Match assay mechanism/conditions and target/chemical-series applicability. Separate ranking from magnitude error and disclose experimental calibration/offset inputs. | Compare the requested metric without counting fitted experimental offsets as independent prediction. Longer sampling may improve error without improving ranking. IC50-derived relative labels need compatible assay conditions and mechanism. |
+| Wrong molecule/charge, nonfinite schedule, mismatched units/Hamiltonians | **setup blocked** — stop estimation and fix input topology/mapping | Reopen resolved lambda inputs; verify soft-core, decoupling copies, and negative control |
+| Missing foreign-state energies or sampled windows after burn-in | **analysis incomplete** — mark support unknown (never zero-fill!) | Inventory `N_k` by leg/state/repeat; restore data or switch to valid TI contract |
+| Path disconnects (`n_comp > 1`) after burn-in despite all-data overlap | **sampling unresolved** — withhold end-to-end `ΔG` | Diagnose failing intervals; add equilibrated intermediate windows and re-check |
+| Forward/reverse curves, independent starts, or cycle closure disagree | **sampling unresolved** — diagnose conformational/hydration barrier | Separate solvent vs complex legs; inspect buried waters and alternative starting poses |
+| Small BAR/MBAR SE on stable-looking curve | Conditional precision ONLY (not unseen-basin coverage) | Report decorrelation/block SE, repeat variance, and independent starting poses |
+| Experimental comparison requested | Separate ranking (`ρ`/`τ`) from magnitude (`RMSE`/`MUE`) | Match assay mechanism/conditions; disclose any fitted experimental offset separately |
 
-Return a compact record: observation and artifact locator; status (**setup blocked**, **analysis incomplete**, **sampling unresolved**, or **ready for the stated next check**); chosen remedy and rationale; verification artifact; unknowns and decision-limiting uncertainty. These statuses are local reporting labels, not universal release criteria. Do not transfer a schedule or numerical threshold from one molecule class or engine to another.
+## Stop / Reject Conditions
 
-Validate supplied overlap-matrix dimensions, symmetry/support convention and graph connectivity under explicit state identity. Connectivity is a graph fact, not overlap estimation from trajectories or convergence. Native readback, small estimator errors and syntactic consistency do not establish affinity accuracy or model utility; public citation metadata is bibliographic only.
+- **Reject** interpreting a binding free energy when a charge-changing perturbation (`ΔQ != 0`) lacks a validated net-charge correction or when an ABFE cycle omits standard-state/restraint corrections.
+- **Reject** fabricating or zero-filling missing foreign-state energies in `u_kn`, or promoting graph connectivity alone as proof of thermodynamic convergence.
+- **Stop** before treating closed-cycle agreement (`|closure| < 1 kcal/mol`) as proof of force-field accuracy (cycle closure detects sampling/hysteresis error, not systematic Hamiltonian bias).
+
+## Acceptance Output
+
+Return chemical-state/mapping digests, cycle legs and corrections (`ΔQ`, Boresch/standard-state), status label (`setup blocked` / `analysis incomplete` / `sampling unresolved` / `ready`), `n_comp` and `min_neighbor_overlap`, cycle-closure receipts, and decision-limiting uncertainties. See [decision evidence and limits](../../../../references/guide-46a7748693002482.md).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/alchemical-free-energy-setup.md)

@@ -7,7 +7,9 @@ description: "Read back docking exports, validate ligand identity and report sym
 
 Bind receptor state/preparation, ligand graph/stereo/protonation, prepared input, seed/rank and output files. Reopen exported poses to check identity, finite coordinates and atom correspondence. Retain attempted poses and failures, including poses that are chemically valid but inaccurate.
 
-Resolve the frame before measuring pose error. Use a common receptor frame or a transform determined independently from receptor correspondences and a declared fitting region. For the inherited helper, transform candidate row vectors into the reference frame as candidate @ rotation + translation; record the direction and units. Use a proper rigid rotation. A ligand-only fit would erase the displacement this metric measures.
+Resolve the frame before measuring pose error. Use a common receptor frame or a transform determined independently from receptor correspondences and a declared fitting region. For the inherited helper, transform candidate row vectors into the reference frame as candidate @ rotation + translation; record the direction and units. Use a proper rigid rotation.
+
+A ligand-only fit would erase the displacement this metric measures.
 
 Provide chemically approved bijective atom maps, including allowed symmetry equivalents with stereo respected, and report the minimum RMSD over those maps. Numeric permutation validity does not establish chemical equivalence. A separately chosen implementation does not derive the receptor alignment or approve the molecular graph.
 

@@ -10,16 +10,14 @@ description: "Plan protein model full fine-tuning or adapters with checkpoint-co
 
 ## Practical reference
 
-Read [public source metadata](../../../../citations/by-skill/plm-parameter-efficient-tuning.md) for concrete definitions, checks and examples.
-
-Read [public source metadata](../../../../citations/by-skill/plm-parameter-efficient-tuning.md) for the artifact and tested boundaries. This is a native fair-esm wrapper; PEFT-package integration and biological model improvement are not established.
+This is a native fair-esm wrapper; PEFT-package integration and biological model improvement are not established.
 
 Read the [model guide](../../../../references/guide-57e12f75ff7309b6.md) to choose a matching objective and input contract.
 
 ## Additional decision checks
 
-- For adapter training beyond engineering round trip, read [public source metadata](../../../../citations/by-skill/plm-parameter-efficient-tuning.md).
+For an out×in standard linear target and rank r, count r(in+out) LoRA parameters, plus trained biases/head separately; resolve actual matched modules and reject empty/unintended matches. Confirm the real forward calls wrapped modules: fused raw-weight projection can bypass wrappers.
 
-For an out×in standard linear target and rank r, count r(in+out) LoRA parameters, plus trained biases/head separately; resolve actual matched modules and reject empty/unintended matches. Confirm the real forward calls wrapped modules: fused raw-weight projection can bypass wrappers. For exact continuation, save the needed optimizer/scheduler/RNG/data state and validate resumed updates; plain weight reload or disposable merge parity is a different claim.
+For exact continuation, save the needed optimizer/scheduler/RNG/data state and validate resumed updates; plain weight reload or disposable merge parity is a different claim.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-parameter-efficient-tuning.md)

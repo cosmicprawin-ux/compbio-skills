@@ -14,8 +14,8 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 ## Additional decision checks
 
-- For realistic assistant behavior evaluation, read [public source metadata](../../../../citations/by-skill/citation-retrieval-evaluation.md). Use realistic requests with explicit outcome criteria and minimum artifacts, including boundary and supported cases.
-- For claim-to-passage retrieval and abstention, read [public source metadata](../../../../citations/by-skill/citation-retrieval-evaluation.md). Retrieve exact versions and inspect the supporting passage before citing a claim.
+- For realistic assistant behavior evaluation: Use realistic requests with explicit outcome criteria and minimum artifacts, including boundary and supported cases.
+- For claim-to-passage retrieval and abstention: Retrieve exact versions and inspect the supporting passage before citing a claim.
 
 These checks preserve the original native/evidence scope.
 

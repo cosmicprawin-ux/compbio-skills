@@ -9,7 +9,7 @@ description: "Verify archived A3M query identity, aligned width, source database
 
 ## Additional decision checks
 
-- For search/alignment coverage and complex chain pairing, read [public source metadata](../../../../citations/by-skill/msa-query-provenance.md). For search/alignment retain database release, query identity, bidirectional coverage, domain architecture and row-selection/pairing rules.
+- For search/alignment coverage and complex chain pairing: For search/alignment retain database release, query identity, bidirectional coverage, domain architecture and row-selection/pairing rules.
 
 For the archived MMseqs2 export, one terminal NUL record marker is a documented accepted case; reject an internal record boundary. Do not generalize that exception to arbitrary malformed A3M. Return exact query hash, per-source row/match-width/coverage facts and paired/unpaired roles; a short exact domain match does not establish full-length correspondence.
 

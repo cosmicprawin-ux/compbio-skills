@@ -25,20 +25,26 @@ For every supplied rho, require numeric finite values in [0,1]. Reject booleans,
 
 Run subtraction correction with the declared clustering. Preserve floating estimates when roundToInt=False. If integer stochastic rounding is required downstream, specify the algorithm and seed and retain the fractional estimates. Do not relabel corrected estimates as measured raw UMIs.
 
-Export the corrected sparse matrix plus feature/barcode order, rho and profile, parameters, source hashes and original counts. Require unchanged dimensions/IDs, finite nonnegative outputs, and no per-entry increase under this subtraction path. Check a zero-rho identity control and independently reconstruct a small background profile. These controls establish mechanics; count reduction does not establish improved annotation or biological signal.
+Export the corrected sparse matrix plus feature/barcode order, rho and profile, parameters, source hashes and original counts. Require unchanged dimensions/IDs, finite nonnegative outputs, and no per-entry increase under this subtraction path. Check a zero-rho identity control and independently reconstruct a small background profile.
+
+These controls establish mechanics; count reduction does not establish improved annotation or biological signal.
 
 ## Qualified example and limits
 
-Keep raw droplets, filtered cells, background profile, gene/barcode maps and keyed external metadata distinct. A missing raw-droplet source cannot be replaced by inventing a new ambient estimate. Preserve supplied versus estimated contamination assumptions, fractional corrected counts and exact output identities. Nonrepresentative toy/fixed-rho checks are not contamination truth or downstream biological gain. Verify actual package/namespace capabilities separately from sourcing isolated functions; this package supplies none.
+Keep raw droplets, filtered cells, background profile, gene/barcode maps and keyed external metadata distinct. A missing raw-droplet source cannot be replaced by inventing a new ambient estimate. Preserve supplied versus estimated contamination assumptions, fractional corrected counts and exact output identities. Nonrepresentative toy/fixed-rho checks are not contamination truth or downstream biological gain.
+
+Verify actual package/namespace capabilities separately from sourcing isolated functions; this package supplies none.
 
 ## Interpretation and escalation
 
 Report raw-background availability, capture lineage, gene coverage, rho assumptions, preservation checks and biological questions left open. Stop for missing/ambiguous capture lineage, empty background, incomplete features or metadata, invalid rho, unsuitable homogeneous samples or unexplained correction warnings. Do not substitute CellBender/DecontX output without a separately qualified method and input contract.
 
-Read [public source metadata](../../../../citations/by-skill/single-cell-soupx-ambient-correction.md), [public source metadata](../../../../citations/by-skill/single-cell-soupx-ambient-correction.md) and [portable execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-soupx-ambient-correction/SKILL.md). Scientific decisions stay here; environment paths and scheduling belong to execution/site profiles.
+com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-soupx-ambient-correction/SKILL.md). Scientific decisions stay here; environment paths and scheduling belong to execution/site profiles.
 
 ## Practical result and retained limits
 
-For the PBMC case explicitly state that raw droplets were discarded: the retained profile can support its declared correction, but cannot be presented as newly estimated background. Keep the nonrepresentative toy reconstruction as a separate function control. Hand off raw counts, fractional corrected estimates, exact feature/barcode order, rho/profile and flags without calling reduced counts measured raw UMIs or demonstrated biological improvement. The unmodified sourced computational R functions do not qualify the full package namespace. The retained source notes report conflicting GPL declarations; no blanket redistribution license is resolved here.
+For the PBMC case explicitly state that raw droplets were discarded: the retained profile can support its declared correction, but cannot be presented as newly estimated background. Keep the nonrepresentative toy reconstruction as a separate function control.
+
+Hand off raw counts, fractional corrected estimates, exact feature/barcode order, rho/profile and flags without calling reduced counts measured raw UMIs or demonstrated biological improvement. The unmodified sourced computational R functions do not qualify the full package namespace. The retained source notes report conflicting GPL declarations; no blanket redistribution license is resolved here.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/single-cell-soupx-ambient-correction.md)

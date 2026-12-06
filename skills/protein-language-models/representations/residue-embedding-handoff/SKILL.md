@@ -13,8 +13,8 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Practical contract and result
 
-The retained P00918 handoff is ESM-2 650M layer 33 with 260 x 1280 residue features, ordered positions and pooled-vector readback. Wrong accession, shifted positions and wrong layer were rejected. These dimensions are illustrative case-specific; determine expected length/width from each producing contract. Return the checked FASTA/accession/isoform and model/layer identities, position map, finite shape/pooling checks and file digests, preserving any unresolved provenance.
+The retained P00918 handoff is ESM-2 650M layer 33 with 260 x 1280 residue features, ordered positions and pooled-vector readback. Wrong accession, shifted positions and wrong layer were rejected. These dimensions are illustrative case-specific; determine expected length/width from each producing contract.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/residue-embedding-handoff.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return the checked FASTA/accession/isoform and model/layer identities, position map, finite shape/pooling checks and file digests, preserving any unresolved provenance.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/residue-embedding-handoff.md)

@@ -20,7 +20,9 @@ Read [the ML force-field review decisions](../../../../references/guide-1b5b7ec0
 
 ## Preserve numerical and hybrid checks
 
-Use tiny supported systems to compare forces with minus the energy gradient over a documented finite-difference step-size plateau. Match force sign and energy/length units, atom order and energy-offset conventions. Check energy invariance under rigid translations/rotations and identical-atom permutations, with corresponding equivariance/permutation of force vectors. Test cutoff/periodic behavior where applicable. Conservative forces alone do not prove timestep-converged or thermostatted-ensemble correctness.
+Use tiny supported systems to compare forces with minus the energy gradient over a documented finite-difference step-size plateau. Match force sign and energy/length units, atom order and energy-offset conventions. Check energy invariance under rigid translations/rotations and identical-atom permutations, with corresponding equivariance/permutation of force vectors. Test cutoff/periodic behavior where applicable.
+
+Conservative forces alone do not prove timestep-converged or thermostatted-ensemble correctness.
 
 Write the actual hybrid Hamiltonian and removed/retained terms. A subtractive conceptual form is MM(all)+ML(subset)−MM(subset); it is not a universal specification of every interface. Cross interactions, capping, charge redistribution and force projection require the version-matched implementation contract. An isolated-molecule model does not automatically learn environmental response.
 
@@ -32,7 +34,9 @@ Historical implementation notes and controls remain in the provenance links. No 
 
 ## Portable execution
 
-Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence. These execution skills do not establish the scientific assumptions above.
+Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence.
+
+These execution skills do not establish the scientific assumptions above.
 
 ## Hybrid boundary detail retained from the original workflow
 
@@ -40,17 +44,25 @@ Audit every crossing bond, link-atom count/placement, cap identity, charge redis
 
 ## Simulation usability and deployment-domain decisions
 
-Pair held-out force/energy errors with simulation stability and observables matched to the use case, such as structural distributions, diffusivity or free-energy surfaces. Predeclare and retain the stable-window rule, failure time and excluded unstable part for every attempted run. Distinguish intended trajectory length, stable exposure and observable uncertainty; retain NVE energy-conservation diagnostics for conservative-force claims. [DA-M01](../../../../references/guide-65549d26e754b7b5.md)
+Pair held-out force/energy errors with simulation stability and observables matched to the use case, such as structural distributions, diffusivity or free-energy surfaces. Predeclare and retain the stable-window rule, failure time and excluded unstable part for every attempted run.
 
-For correlated AIMD data, supplement random CV with separated conditions and target-use configurations. Check that training structures, chemical states and relevant physics match the requested use, and explicitly assess needed nonlocal interactions when a local descriptor is used. Compare new-condition reference labels and the requested property where reliable references exist; inventory long-range/charge/spin/phase assumptions before a readiness claim. [DA-M02](../../../../references/guide-65549d26e754b7b5.md)
+Distinguish intended trajectory length, stable exposure and observable uncertainty; retain NVE energy-conservation diagnostics for conservative-force claims. [DA-M01](../../../../references/guide-65549d26e754b7b5.md)
+
+For correlated AIMD data, supplement random CV with separated conditions and target-use configurations. Check that training structures, chemical states and relevant physics match the requested use, and explicitly assess needed nonlocal interactions when a local descriptor is used.
+
+Compare new-condition reference labels and the requested property where reliable references exist; inventory long-range/charge/spin/phase assumptions before a readiness claim. [DA-M02](../../../../references/guide-65549d26e754b7b5.md)
 
 ## Practical result and retained limits
 
-Return a domain/reference/split matrix, available force and hybrid-partition checks, simulation stability/observable evidence and unmet requirements. Use interface-specific link-atom and returnInfo mapping requirements rather than treating a subtractive formula as the whole hybrid contract. Documentary review and permitted arithmetic/export remain useful with explicit limits while simulation readiness is unsupported. The selected PDF/XML passages support these bounded decisions; no learned potential, quantum calculation or dynamics is requalified.
+Return a domain/reference/split matrix, available force and hybrid-partition checks, simulation stability/observable evidence and unmet requirements. Use interface-specific link-atom and returnInfo mapping requirements rather than treating a subtractive formula as the whole hybrid contract. Documentary review and permitted arithmetic/export remain useful with explicit limits while simulation readiness is unsupported.
+
+The selected PDF/XML passages support these bounded decisions; no learned potential, quantum calculation or dynamics is requalified.
 
 ## Release-sensitive applicability review (2026-11-29)
 
-For a FAIRChem/UMA workflow, bind the exact checkpoint/model_id, task name, library revision and reference electronic-structure level. The pre-cutoff October2026 changelog says current loaders reject UMA1.0 checkpoints and identifies fairchem-core<=2.21.0 as the historical compatibility branch; retain that branch separately rather than upgrading a shared environment or relabeling old weights as current. The newer omol D4rev fine-tune and omat r2SCAN fine-tune have different reference levels/tasks: never mix their energies or forces solely because both use UMA. Recheck charge/spin conventions, units and the applicable domain for the selected checkpoint. A maintainer recommendation or new model number is not independent evidence that it outperforms the prior model for this scientific question.
+For a FAIRChem/UMA workflow, bind the exact checkpoint/model_id, task name, library revision and reference electronic-structure level. The pre-cutoff October 2026 changelog says current loaders reject UMA 1.0 checkpoints and identifies fairchem-core<=2.21.0 as the historical compatibility branch; retain that branch separately rather than upgrading a shared environment or relabeling old weights as current.
+
+The newer omol D4rev fine-tune and omat r2SCAN fine-tune have different reference levels/tasks: never mix their energies or forces solely because both use UMA. Recheck charge/spin conventions, units and the applicable domain for the selected checkpoint. A maintainer recommendation or new model number is not independent evidence that it outperforms the prior model for this scientific question.
 
 Sources: [official source 1](https://raw.githubusercontent.com/facebookresearch/fairchem/fc9c33b717e4bd9fb04d5fca149fd6beca10728f/docs/core/uma_changelog.md)
 

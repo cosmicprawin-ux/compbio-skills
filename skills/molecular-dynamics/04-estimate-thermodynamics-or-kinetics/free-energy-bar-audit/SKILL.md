@@ -3,32 +3,52 @@ name: free-energy-bar-audit
 description: "Audit signed BAR data and estimator-specific convergence diagnostics without promoting arithmetic agreement to sampling acceptance."
 ---
 
-# Audit signed BAR data and estimator-specific convergence diagnostics without promoting arithmetic agreement to sampling acceptance
+# Audit Signed BAR, MBAR, and Free-Energy Convergence
 
-Identify whether input is equilibrium neighbor-state energy differences or work from explicitly driven protocols. Do not silently pool those ensembles. Bind forward/reverse definitions, temperature, energy units, physical leg, repeat, snapshots and producing Hamiltonians. Preserve the frozen equal-count BAR illustrative case's matching policy; other sample counts require their estimator's correct count terms.
+Audit equilibrium BAR/MBAR/TI or nonequilibrium work free-energy calculations with verified reduced potentials, sign conventions, overlap/decorrelation checks, and separate arithmetic versus sampling conclusions.
 
-Inspect completeness, finite values, equilibration and correlation before computing or interpreting estimates. For equilibrium BAR/MBAR examine neighbor energy-distribution support/connectivity. For TI inspect derivative behavior and quadrature/lambda resolution separately; an overlap matrix does not certify TI integration. Cross-estimator agreement is a diagnostic, and disagreement can arise from either sampling or interpolation rather than one estimator being the automatic authority (MD-F01).
+## Decision Procedure & Commands
 
-Inspect forward/reverse cumulative estimates, block sensitivity and independent repeat/leg results. Time-reversed plateaus that develop a trend as earlier data are included warn about nonequilibrated data; absence of that trend cannot reveal unseen states. Preserve missing-overlap windows and cumulative disagreement as failures even when final BAR arithmetic is reproduced (MD-F02).
+1. **Bind ensemble and sign conventions:** Distinguish equilibrium neighbor-state energy differences from explicitly driven nonequilibrium work (never pool them; driven work requires [nonequilibrium-work-batch-audit](../nonequilibrium-work-batch-audit/SKILL.md)). Record temperature `T`, energy units (`kcal/mol`, `kJ/mol`, or dimensionless `kT`), physical leg, repeat, and producing Hamiltonians.
+2. **Form the PyMBAR 4 reduced-potential matrix cleanly:** For common-temperature NVT molar energies `U`, form `u_kn = U / (R * T)` (`R = 1.987204e-3 kcal/(mol·K)` or `8.314463e-3 kJ/(mol·K)`). Require a complete `K x N` matrix and count vector `N_k` with `sum(N_k) == N`. Apply any keep/subsample mask to the **same columns across all `K` rows** and recompute `N_k`; supply `x_kindices` if columns are not state-contiguous.
+3. **Run PyMBAR 4 (`compute_free_energy_differences`) and inspect overlap & time-reversal convergence:**
 
-Treat published overlap values and trajectory-to-correlation-time ratios as context-dependent examples, not universal acceptance thresholds. Report units/sign conversions once, estimator assumptions and any warnings. Retain failed convergence from inherited archives: reproducing the historical cycle does not reverse its rejection.
+```python
+import numpy as np
+from pymbar import MBAR, timeseries, other_estimators
 
-Return signed estimates per leg/repeat and cycle, uncertainty/covariance convention, retained data, missing-input/overlap failures and separate arithmetic versus sampling conclusions. Driven-work inference additionally requires the protocol assumptions in the [nonequilibrium-work workflow](../nonequilibrium-work-batch-audit/SKILL.md).
+# Equilibration + decorrelation per state (apply indices consistently to u_kn columns and origin labels)
+t0, g, Neff = timeseries.detect_equilibration(u_k_series)
+idx = timeseries.subsample_correlated_data(u_k_series[t0:], g=g)
+# PyMBAR 4 API (returns dict with 'Delta_f' and 'dDelta_f' in dimensionless kT; do NOT tuple-unpack like v3):
+mbar = MBAR(u_kn, N_k)
+res = mbar.compute_free_energy_differences(compute_uncertainty=True)
+ov = mbar.compute_overlap()["matrix"]  # K x K overlap matrix; inspect off-diagonal neighbor entries
+RT_kcal = 1.987204e-3 * T_kelvin       # e.g., at 298.15 K -> 0.59248 kcal/mol; at 300 K -> 0.59616 kcal/mol
+dG_kcal = res["Delta_f"][0, -1] * RT_kcal
+dG_err  = res["dDelta_f"][0, -1] * RT_kcal
+```
 
-[public source metadata](../../../../citations/by-skill/free-energy-bar-audit.md) · [public source metadata](../../../../citations/by-skill/free-energy-bar-audit.md) · [Portable numerical controls](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/ensemble-numerical-controls/SKILL.md)
+4. **Separate arithmetic reproduction from sampling acceptance:** Check neighbor overlap (`ov[k, k+1]`), forward vs reverse cumulative `ΔG(t)` curves, block sensitivity, and independent repeats. For TI, inspect `dU/dλ` smoothness and quadrature spacing separately (an overlap matrix does not certify TI integration). Retain historical convergence failures even if final BAR arithmetic reproduces.
 
-For Amber TI eligibility bind native per-state MDOUT records to the actual lambda decks, topology and leg; launcher diagnostics do not supply scientific state outputs. [TI and nonequilibrium conditional details](../../../../references/guide-2b74ddae1c1b9ce8.md)
+## Sanity Ranges & Worked Checks
 
-For a PyMBAR 4 MBAR calculation, require a K-by-N reduced-potential matrix with one column per retained configuration evaluated at every required state, and a K-element sample-origin count vector whose sum is N. Apply a chosen configuration keep mask to the same columns across all state rows, then recompute retained counts by origin state. Preserve state-contiguous sample ordering, or supply matching x_kindices when columns are interleaved or reordered, so native bootstrap resampling uses the actual origin state. A zero-sample evaluation state can have N_k=0. Reject an incomplete energy matrix until a compatible estimator/input representation is established; independent row filtering or zero-filling missing energies changes the problem.
+| Diagnostic | Typical Guidance (Context-Dependent) | Failure / Pitfall |
+| --- | --- | --- |
+| PyMBAR 4 API | `res["Delta_f"]` (`f_j - f_i` dimensionless), `other_estimators.bar(...)` | Tuple-unpacking v4 dict or copying v3 camelCase calls fails |
+| `RT` unit check (`300 K`) | `0.5962 kcal/mol` or `2.4943 kJ/mol` | Mixing `kJ/mol` and `kcal/mol` (`4.184x` error) |
+| Neighbor overlap `O[k, k+1]` | Commonly inspected against `>= 0.03` (illustrative, not universal) | Zero/disconnected overlap invalidates MBAR variance |
+| Forward vs reverse cumulative `ΔG` | Both plateau consistently; agreement within uncertainty | Drift as early data enter signals incomplete equilibration |
+| Incomplete `u_kn` entries | Reject and fix missing evaluations | Zero-filling missing energies corrupts the estimator |
 
-For common-temperature molar NVT potential energies, form u=U/(RT) with consistent energy units. More general ensembles require their full reduced potential and state-specific thermodynamic parameters. PyMBAR returns dimensionless Delta_f[i,j]=f_j-f_i; a common-temperature physical difference uses RT times that result. Preserve the dimensionless result and the state definitions when a single-temperature conversion is inapplicable. Request uncertainty explicitly when needed and check whether dDelta_f was returned. detect_equilibration yields t0, g and an effective sample estimate; subsample_correlated_data yields retained indices. Apply those indices consistently to energy columns and origin labels. [PyMBAR 4.0.3 input and result contract](https://pymbar.readthedocs.io/en/4.0.3/mbar.html) · [Timeseries return values](https://pymbar.readthedocs.io/en/4.0.3/timeseries.html)
+## Stop / Reject Conditions
 
-[Source-located decisions](../../../../references/guide-261257653f57db03.md) · [public source metadata](../../../../citations/by-skill/free-energy-bar-audit.md)
+- **Reject** if `u_kn` has `NaN`/infinite entries, missing state evaluations zero-filled, or mismatched `sum(N_k) != u_kn.shape[1]`.
+- **Reject** promoting arithmetic agreement (reproducing a historical BAR value) to sampling acceptance when overlap windows are disconnected or forward/reverse cumulative estimates diverge.
+- **Stop** before using a single `RT` scalar conversion when states differ in temperature (use full reduced potential `u_k(x)`).
 
-Source materials and tools retain their own rights.
+## Acceptance Output
 
-## Version and method applicability through 2026-11-29
-
-Bind the PyMBAR major version to extraction. In [PyMBAR 4](https://pymbar.readthedocs.io/en/4.0.0/moving_from_pymbar3.html), use compute_free_energy_differences and named Delta_f/dDelta_f dictionary entries, and other_estimators.bar for BAR; timeseries uses snake_case while retaining its own return patterns. Do not blindly tuple-unpack a v4 estimator or copy old camelCase calls. Later 4.1/4.2 releases fix selected correlated-data/bootstrap behavior and permit runtime JAX disabling; none establish overlap or convergence. Keep old native/independent estimates and rejection evidence pinned to their original analysis context.
+Return signed `ΔG` per leg/repeat/cycle with units and `RT`, uncertainty convention (`dDelta_f` vs repeat SE), `t0`/`g`/`Neff`, neighbor overlap minimum, forward/reverse convergence summary, PyMBAR version (`4.0.x`/`4.1+`/`4.2+`), and separate arithmetic vs sampling verdicts. See [TI/nonequilibrium details](../../../../references/guide-2b74ddae1c1b9ce8.md), [source-located decisions](../../../../references/guide-261257653f57db03.md), [PyMBAR 4 docs](https://pymbar.readthedocs.io/en/4.0.3/mbar.html), and [portable numerical controls](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/ensemble-numerical-controls/SKILL.md).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/free-energy-bar-audit.md)

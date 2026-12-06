@@ -12,8 +12,8 @@ Use the scientific procedure below with an execution profile selected for the ac
 3. Exclude the same asymmetric unit using identity and zero translation. Define how to handle coincident special-position or alternate sites. Record the cutoff, image operator and translation with each atom pair. State whether counts are directed hits, unique atom pairs or symmetry-unique interfaces.
 4. Verify distances using an explicit Cartesian reconstruction, and test that moving the deposited model by a whole unit cell preserves physical hits. Keep any biological assembly interpretation tied to its separate evidence.
 
-The [Gemmi neighbor/contact-search manual](https://gemmi.readthedocs.io/en/latest/analysis.html#neighbor-search) documents contacts spanning multiple cells and configurable special-position, occupancy and duplicate-pair filters. Record those settings when using this engine. Its image index can also represent strict NCS, so preserve whether an image is crystallographic symmetry or NCS before interpreting a packing contact.
+The [Gemmi neighbor/contact-search manual](https://gemmi.readthedocs.io/en/latest/analysis.html#neighbor-search) documents contacts spanning multiple cells and configurable special-position, occupancy and duplicate-pair filters. Record those settings when using this engine.
 
-## Execution and evidence
+Its image index can also represent strict NCS, so preserve whether an image is crystallographic symmetry or NCS before interpreting a packing contact.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/crystal-packing-contact-review.md)

@@ -6,4 +6,4 @@ Linked reference metadata is distinguished from newly selected curated-topic-ref
 
 bibliography_not_required identifies reviewed authored procedural, numerical or artifact contracts that make no independent scientific-method or performance claim. citationcoverageincomplete retains unresolved assignments or excluded URLs. A public_resource_label is a descriptive URL/resource label, not an invented publication title or author list.
 
-See [sources.json](sources.json), [skills.json](skills.json) and the pages in by-skill/.
+See [BIBLIOGRAPHY.md](BIBLIOGRAPHY.md), [sources.json](sources.json), [skills.json](skills.json) and the pages in by-skill/.

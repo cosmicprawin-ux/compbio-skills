@@ -13,8 +13,10 @@ Compare uninterrupted versus resumed losses/sample choices, parameters, optimize
 
 Repetitions do not create independent samples. Complete resume means complete state for adapter/head training, not all-weight tuning. Establish software continuation only; do not infer biological accuracy, calibration, homology generalization, PEFT interchange, GPU/AMP, distributed or multiworker support.
 
-Read [public source metadata](../../../../citations/by-skill/native-plm-training-resume.md) before quoting results. Sources: [public source metadata](../../../../citations/by-skill/native-plm-training-resume.md).
+Sources:
 
-The retained complete-state continuation result is scoped to fresh-process CPU float32 adapter/head training, including active dropout, shuffle/truncation RNG, StepLR and both update-boundary/mid-accumulation restoration. Return comparison traces and the specific failed contract/native-loader exceptions. Do not load untrusted pickle checkpoints: the illustrative case's weights_only=False state restoration applies only to trusted user-owned/local-generated inputs.
+The retained complete-state continuation result is scoped to fresh-process CPU float32 adapter/head training, including active dropout, shuffle/truncation RNG, StepLR and both update-boundary/mid-accumulation restoration. Return comparison traces and the specific failed contract/native-loader exceptions.
+
+Do not load untrusted pickle checkpoints: the illustrative case's weights_only=False state restoration applies only to trusted user-owned/local-generated inputs.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/native-plm-training-resume.md)

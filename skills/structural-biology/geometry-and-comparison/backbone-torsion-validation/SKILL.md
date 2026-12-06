@@ -14,6 +14,4 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 [wwPDB X-ray validation guide](https://west.k8s.wwpdb.org/validation/2016/XrayValidationReportHelp), [MolProbity reference distributions](https://pmc.ncbi.nlm.nih.gov/articles/PMC5734394/)
 
-## Execution and evidence
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/backbone-torsion-validation.md)

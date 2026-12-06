@@ -10,6 +10,6 @@ description: "Set up or verify a GROMACS energy minimization and distinguish a f
 3. Read the native stop message, terminal maximum force, potential energy, affected atom and warnings. A lower energy alone establishes energy reduction. Classify force convergence by the requested threshold and the actual stop reason.
 4. Match the output coordinates to the original topology and check the periodic box, atom counts and readable finite coordinates. Record any clashes, force outliers or restraint issues before preparing a new dynamics stage.
 
-GROMACS2025.1 clean-protein native minimization illustrative case; other minimizers and stopping conditions require version-matched interpretation.
+GROMACS 2025.1 clean-protein native minimization illustrative case; other minimizers and stopping conditions require version-matched interpretation.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/gromacs-minimization.md)

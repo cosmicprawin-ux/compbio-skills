@@ -12,6 +12,4 @@ Use the scientific procedure below with an execution profile selected for the ac
 3. Define the pocket from the experimental holo ligand and report pocket RMSD under the same global fit. Report ligand and ion identities separately from protein geometry. In an apo overlay, describe distances to the aligned holo ligand coordinates as geometric comparisons.
 4. Keep both source files unchanged and record the numerical controls, observed scope, and result files.
 
-## Execution and evidence
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/cdk2-apo-holo-review.md)

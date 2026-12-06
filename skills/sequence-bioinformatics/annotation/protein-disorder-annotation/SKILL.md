@@ -16,12 +16,14 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For annotation and variant batch validation, read [public source metadata](../../../../citations/by-skill/protein-disorder-annotation.md). Keep accession/isoform/release, reference allele, annotation evidence and coordinate mapping in every batch row.
+- For annotation and variant batch validation: Keep accession/isoform/release, reference allele, annotation evidence and coordinate mapping in every batch row.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical result and retained limits
 
-The retained p27 control matches DisProt DP00018 and UniProt P46527 at 198 residues. Bound 1JSU chain C spans canonical 23-106, with 69 observed, 15 unobserved within construct and 114 positions outside it. Keep these three coverage categories separate. Bound coordinates in the curated disorder-to-order interval do not erase experimental disorder evidence in another state. Return both numbering systems, inclusive interval mapping, evidence terms/conditions and unmapped/conflicting regions.
+The retained p27 control matches DisProt DP00018 and UniProt P46527 at 198 residues. Bound 1JSU chain C spans canonical 23-106, with 69 observed, 15 unobserved within construct and 114 positions outside it. Keep these three coverage categories separate. Bound coordinates in the curated disorder-to-order interval do not erase experimental disorder evidence in another state.
+
+Return both numbering systems, inclusive interval mapping, evidence terms/conditions and unmapped/conflicting regions.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-disorder-annotation.md)

@@ -13,8 +13,8 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For peptide search versus known-site refinement, read [public source metadata](../../../../citations/by-skill/protein-peptide-evidence.md). Declare receptor/peptide roles, construct, termini/modifications, initial relative pose and known-site/restraint information.
-- For protein-protein docking beyond peptide refinement, read [public source metadata](../../../../citations/by-skill/protein-peptide-evidence.md). For protein-protein docking identify biological assemblies and partner stoichiometry, conformer/construct identity, missing interfaces and interface evidence.
+- For peptide search versus known-site refinement: Declare receptor/peptide roles, construct, termini/modifications, initial relative pose and known-site/restraint information.
+- For protein-protein docking beyond peptide refinement: For protein-protein docking identify biological assemblies and partner stoichiometry, conformer/construct identity, missing interfaces and interface evidence.
 
 These checks preserve the original native/evidence scope.
 

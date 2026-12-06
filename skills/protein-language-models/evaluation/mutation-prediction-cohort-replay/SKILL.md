@@ -21,8 +21,8 @@ Join prediction/label rows and any seed ensemble by exact keys, check finite com
 
 ## Practical contract and result
 
-Join nonempty unique task-identity tuples explicitly. Aggregate seeds only with identical nonempty key sets, compatible finite labels and a declared label tolerance. Compute correlation on its finite/nonconstant eligible domain; when correlation is undefined, report that status while retaining mathematically valid MAE/RMSE under their own assumptions. Check supplied protected group roles separately from biological homology. Return the frozen cohort/rejection ledger and keyed metrics without refitting.
+Join nonempty unique task-identity tuples explicitly. Aggregate seeds only with identical nonempty key sets, compatible finite labels and a declared label tolerance. Compute correlation on its finite/nonconstant eligible domain; when correlation is undefined, report that status while retaining mathematically valid MAE/RMSE under their own assumptions.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/mutation-prediction-cohort-replay.md) records changes and actual inspected sources; the public citation page supplies source context.
+Check supplied protected group roles separately from biological homology. Return the frozen cohort/rejection ledger and keyed metrics without refitting.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/mutation-prediction-cohort-replay.md)

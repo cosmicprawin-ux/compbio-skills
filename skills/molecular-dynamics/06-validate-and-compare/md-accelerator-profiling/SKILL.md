@@ -5,7 +5,7 @@ description: "Profile molecular dynamics configurations using fixed inputs, comp
 
 # Profile completed MD work
 
-Read [profiling contracts and evidence](../../../../references/guide-e1494f5337af00c7.md), then the [public source metadata](../../../../citations/by-skill/md-accelerator-profiling.md) for the actual measured implementation.
+Read [profiling contracts and evidence](../../../../references/guide-e1494f5337af00c7.md), then the
 
 Freeze coordinates, topology/System, force field, nonbonded settings, constraints, integrator, timestep, temperature/pressure control, seed, step budget and output cadence. Record actual engine/version, host, CPU resources, accelerator, precision, threading and offload/PME settings. Identical inputs and seed do not guarantee identical platform arithmetic/RNG trajectories.
 
@@ -19,6 +19,6 @@ Describe measured configurations. If hosts, precision, arithmetic implementation
 
 Require matched source hashes, scientific recipe, settings, completed work and timing scope before a configuration-specific performance ratio. Validate actual outputs and requested-versus-observed platform separately. A selected comparison/tolerance does not provide a generic MD benchmark or establish physical accuracy.
 
-Matched-recipe native14446-atom OpenMMCPU4-thread versus H100NVLCUDA-mixed three1000-step blocks; different hosts/arithmetic; no pure hardware or general MD accuracy ranking.
+Matched-recipe native 14,446-atom OpenMMCPU4-thread versus H100NVLCUDA-mixed three1000-step blocks; different hosts/arithmetic; no pure hardware or general MD accuracy ranking.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/md-accelerator-profiling.md)

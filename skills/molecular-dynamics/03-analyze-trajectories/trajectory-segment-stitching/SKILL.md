@@ -12,8 +12,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 3. Write to a new trajectory. GROMACS trjcat normally retains the later frame for a duplicate timestamp. It cannot resolve whether that duplicate is scientifically valid. Preserve required velocities and forces by choosing a format that carries them.
 4. Reopen the output with the matching topology. Verify order, times, cell metadata, and the coordinates around each join against the selected originals. Report differences at the precision of the readback representation. Keep segment bounds and evidence for any dropped frame.
 
-## Execution and evidence
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/trajectory-segment-stitching.md)

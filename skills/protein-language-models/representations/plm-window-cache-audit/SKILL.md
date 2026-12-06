@@ -21,8 +21,8 @@ Apply the recipe/content/window checks described here: validate exact identities
 
 ## Practical contract and result
 
-For window merging, require zero-based half-open (start,end) intervals, arrays with end-minus-start rows and equal feature widths. Reject invalid/duplicate bounds, nonfinite retained arrays and uncovered residues. Combine overlaps by the declared rule and return per-residue coverage counts. Bind checkpoint/sequence identity, model/input/extraction mode, dtype, tokenizer and windows; structure-conditioned inputs need structure identity too. A receipt match does not replace array-content validation or make windowed inference full-chain context.
+For window merging, require zero-based half-open (start,end) intervals, arrays with end-minus-start rows and equal feature widths. Reject invalid/duplicate bounds, nonfinite retained arrays and uncovered residues. Combine overlaps by the declared rule and return per-residue coverage counts.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/plm-window-cache-audit.md) records changes and actual inspected sources; the public citation page supplies source context.
+Bind checkpoint/sequence identity, model/input/extraction mode, dtype, tokenizer and windows; structure-conditioned inputs need structure identity too. A receipt match does not replace array-content validation or make windowed inference full-chain context.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-window-cache-audit.md)

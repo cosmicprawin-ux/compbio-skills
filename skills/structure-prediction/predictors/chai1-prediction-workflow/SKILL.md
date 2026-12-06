@@ -12,13 +12,11 @@ Chai FASTA-style typed entity records, molecular descriptions, optional provided
 3. Run the matching local CLI/SDK with existing assets in a fresh output directory and preserve run metadata.
 4. Match pred.model_idx_N.cif to scores.model_idx_N.npz. Rank using the recorded aggregate_score, preserving the distinction between rank one and model index zero.
 
-The [pinned inference example](https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/examples/predict_structure.py) returns `candidates.cif_paths` and corresponding `candidates.ranking_data`, with score files such as `scores.model_idx_2.npz`. Preserve this index association when selecting by aggregate score. For supplied MSAs, the [native aligned.pqt guide](https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/examples/msas/README.md) requires query-first rows and sequence/source_database/pairing_key/comment columns. Database identity is featurized, so relabeling its source changes the model input. Pairing keys and per-sequence hash filenames must match the actual construct.
+The [pinned inference example](https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/examples/predict_structure.py) returns `candidates.cif_paths` and corresponding `candidates.ranking_data`, with score files such as `scores.model_idx_2.npz`. Preserve this index association when selecting by aggregate score.
+
+For supplied MSAs, the [native aligned.pqt guide](https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/examples/msas/README.md) requires query-first rows and sequence/source_database/pairing_key/comment columns. Database identity is featurized, so relabeling its source changes the model input. Pairing keys and per-sequence hash filenames must match the actual construct.
 
 ## Model and runtime details
-
-[public source metadata](../../../../citations/by-skill/chai1-prediction-workflow.md) for architecture, release differences, examples and the tested boundary.
-
-Earlier native Chai-1 inference plus fresh SLC6A8 coordinate and same-index score readback.
 
 Native mmCIF ligand names can be generic; inspect chemistry and element inventories. Confidence fields are not cross-calibrated with AF3/Boltz.
 

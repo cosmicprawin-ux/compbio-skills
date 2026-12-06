@@ -21,14 +21,14 @@ Original public repository and paper were archived; model execution is pending. 
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/proteinbert-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Use the original ProteinBERT loader, sequence-local channel and model-specific global annotation dimensions resolved from its config. Record GO annotation availability and whether annotations are supplied or masked for each downstream role. The source describes about 106M UniRef90 proteins and 8,943 common GO labels, with uneven annotation availability. Return the sequence/global input contract and requested residue/protein representation or supervised output, documenting that target-derived annotations were not accidentally provided as prediction inputs.
+Use the original ProteinBERT loader, sequence-local channel and model-specific global annotation dimensions resolved from its config. Record GO annotation availability and whether annotations are supplied or masked for each downstream role. The source describes about 106M UniRef90 proteins and 8,943 common GO labels, with uneven annotation availability.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/proteinbert-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return the sequence/global input contract and requested residue/protein representation or supervised output, documenting that target-derived annotations were not accidentally provided as prediction inputs.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/proteinbert-model-basics.md)

@@ -13,8 +13,8 @@ description: "Map versioned protein variants and modification annotations to exp
 ## Additional decision checks
 
 - For mutation folding versus binding/conformational cycles, read [Mutation folding versus binding/conformational cycles](../../../../references/guide-2b74ddae1c1b9ce8.md). Declare whether the cycle concerns folding, ligand binding, association or two folded conformations.
-- For glycan/ptm/metal connectivity to usable simulation parameters, read [public source metadata](../../../../citations/by-skill/sequence-variant-modification-mapping.md). Carry deposited glycan/PTM/metal/covalent connectivity through atom mapping before choosing an engine parameter model.
-- For annotation and variant batch validation, read [public source metadata](../../../../citations/by-skill/sequence-variant-modification-mapping.md). Keep accession/isoform/release, reference allele, annotation evidence and coordinate mapping in every batch row.
+- For glycan/ptm/metal connectivity to usable simulation parameters: Carry deposited glycan/PTM/metal/covalent connectivity through atom mapping before choosing an engine parameter model.
+- For annotation and variant batch validation: Keep accession/isoform/release, reference allele, annotation evidence and coordinate mapping in every batch row.
 
 Return annotation/reference/coordinate status separately for every variant or modification. If the next task is simulation, carry deposited connectivity into a separate parameter-coverage assessment; a valid residue map or connection graph does not establish force-field support. Predicted mutant structures and activity/gel observations also do not become measured folding free energy.
 

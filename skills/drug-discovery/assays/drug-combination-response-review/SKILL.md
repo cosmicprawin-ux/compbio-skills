@@ -18,7 +18,7 @@ Build a reversible raw-to-summary map for any declared median/count/range view. 
 
 ## Additional decision checks
 
-- For combination response and assay-interference evidence, read [public source metadata](../../../../citations/by-skill/drug-combination-response-review.md). For interaction/interference reviews preserve source normalization, replicate dependence, assay context and model definitions.
+- For combination response and assay-interference evidence: For interaction/interference reviews preserve source normalization, replicate dependence, assay context and model definitions.
 
 These checks preserve the original native/evidence scope.
 

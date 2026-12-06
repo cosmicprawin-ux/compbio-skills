@@ -15,10 +15,6 @@ For a real tool round trip, serialize a minimal document, load it in the target 
 
 Check the actual PyEnzyme release and Python/schema requirements before import or roundtrip. If a compatible implementation is unavailable, provide document-level mapping with that limit instead of claiming execution. Do not modify a shared scientific environment to satisfy an incidental task.
 
-## Evidence and qualification
-
-Read [public source metadata](../../../../citations/by-skill/enzymeml-model-interoperability.md) for captured references and tool-specific limits. Local checks are recorded in the separate execution profile; native numerical controls do not establish model accuracy.
-
 ## Bounded task handling
 
 A supplied-file inventory, schema-version review or documentation-level mapping is a valid partial task without an installed target engine. Label untested mappings and missing fields. Claim a successful native round trip only after the matching versions actually load and reproduce the required quantities.

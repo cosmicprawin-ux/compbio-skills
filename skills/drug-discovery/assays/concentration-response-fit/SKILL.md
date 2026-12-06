@@ -14,6 +14,8 @@ description: "Review or fit normalized concentration–response data with explic
 
 ## Applying the evidence to the requested task
 
-For a new numerical implementation, specify model parameterization, bounds, initialization and noise/weighting and use the stated recovery/unit controls. For review of an existing fit, inspect its saved fit and range diagnostics without requiring a new benchmark. Optimizer termination alone does not establish identifiable plateaus or a precise midpoint. If using SciPy curve_fit, retain sigma and absolute_sigma: covariance rescales with residual variance by default, and the returned parameter covariance is a local linear approximation. Inspect covariance conditioning and assay-level uncertainty rather than treating that matrix as independent-run reproducibility.
+For a new numerical implementation, specify model parameterization, bounds, initialization and noise/weighting and use the stated recovery/unit controls. For review of an existing fit, inspect its saved fit and range diagnostics without requiring a new benchmark. Optimizer termination alone does not establish identifiable plateaus or a precise midpoint.
+
+If using SciPy curve_fit, retain sigma and absolute_sigma: covariance rescales with residual variance by default, and the returned parameter covariance is a local linear approximation. Inspect covariance conditioning and assay-level uncertainty rather than treating that matrix as independent-run reproducibility.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/concentration-response-fit.md)

@@ -11,13 +11,7 @@
             "https://github.com/sboresch/abfe_restraints",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "Author notebook export entire6KB, §II r² andsin Jacobians/finite torsion andRRHO, §III −RTln(8π²V0/Z) and1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
-        },
-        {
-          "public_source_urls": [
-            "https://github.com/sboresch/abfe_restraints",
-            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
-          ]
+          "locator": "Author notebook export entire 6 KB, §II r² and sin Jacobians/finite torsion and RRHO, §III −RTln(8π²V0/Z) and 1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         }
       ],
       "additional_public_source_urls": [
@@ -91,6 +85,29 @@
       "shared_source_references": []
     },
     {
+      "id": "afdb-alphamissense-api-lookup",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1093/nar/gkad1011"
+          ],
+          "locator": "EMBL-EBI AFDB REST API, CC-BY-4.0 licensing, fragment naming and confidence downloads."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1126/science.adg7492"
+          ],
+          "locator": "AlphaMissense score thresholds (<0.34 benign, >0.564 pathogenic) and pathogenicity vs stability scope."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1093/nar/gkad1011",
+        "https://doi.org/10.1126/science.adg7492"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "afdb-confidence-review",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -122,7 +139,7 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -130,7 +147,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -161,7 +178,7 @@
             "https://www.mdpi.com/1422-0067/22/2/828",
             "https://www.cambridge.org/core/journals/quarterly-reviews-of-biophysics/article/graph-theory-approaches-for-molecular-dynamics-simulations/1B188E8FD1EA0631205B371647961A9E"
           ],
-          "locator": "PMC6688844 selected ensemble/pathway/control/thermodynamic versus kinetic passages; see detailed source-read log; not entire review. | Pagano2021 §§2–3 fourstatethermodynamiccycle/Eq1–2 andfolding/reorganization/solvationconfounds; nonadditivitynotuniquecontact/path. | Publisher graph-MD review Eq6/7 lines757–786 and shortest/suboptimal paths864–899; application-specific thresholds and construct-matched experiments."
+          "locator": "PMC6688844 selected ensemble/pathway/control/thermodynamic versus kinetic passages; see detailed source-read log; not entire review. | Pagano2021 §§2–3 fourstatethermodynamiccycle/Eq 1–2 andfolding/reorganization/solvationconfounds; nonadditivitynotuniquecontact/path. | Publisher graph-MD review Eq 6/7 lines 757–786 and shortest/suboptimal paths864–899; application-specific thresholds and construct-matched experiments."
         },
         {
           "public_source_urls": [
@@ -257,6 +274,22 @@
       "shared_source_references": []
     },
     {
+      "id": "alphagenome-regulatory-variant-review",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://github.com/google-deepmind/alphagenome"
+          ],
+          "locator": "Apache 2.0 client interface, non-commercial research API ToS, genome interval and ontology conventions."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://github.com/google-deepmind/alphagenome"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "amber-constant-ph-validation",
       "method_status": "source-verified-revised",
       "source_references": [
@@ -264,13 +297,13 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§28.7 and §28.7.1 pp647–650, lines030102–030266"
+          "locator": "§28.7 and §28.7.1 pp 647–650, lines 030102–030266"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§28.7.1 p650; §28.7.5; Eq28.1–28.2 method text (not numerical fit tested)"
+          "locator": "§28.7.1 p650; §28.7.5; Eq 28.1–28.2 method text (not numerical fit tested)"
         },
         {
           "public_source_urls": [
@@ -299,7 +332,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "pp434,436–437:ntx/irest,ntr,restraintmask,refc,t"
+          "locator": "pp 434,436–437:ntx/irest,ntr,restraintmask,refc,t"
         },
         {
           "public_source_urls": [
@@ -322,7 +355,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§23.6.5 p437 lines019908–019925"
+          "locator": "§23.6.5 p437 lines 019908–019925"
         },
         {
           "public_source_urls": [
@@ -357,7 +390,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§23.6.2 p435 lines019792–019856"
+          "locator": "§23.6.2 p435 lines 019792–019856"
         },
         {
           "public_source_urls": [
@@ -398,7 +431,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§11.1 covalent boundaries PDFp172 lines007688–007726; §11.1.6–11.1.7 pp178–179 lines008020–008050"
+          "locator": "§11.1 covalent boundaries PDFp172 lines 007688–007726; §11.1.6–11.1.7 pp 178–179 lines 008020–008050"
         }
       ],
       "additional_public_source_urls": [
@@ -444,25 +477,25 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§14.6 check p264 and §14.6.35 p272 lines012334–012342"
+          "locator": "§14.6 check p264 and §14.6.35 p272 lines 012334–012342"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "pp262–263 addIons/addIons2/addIonsRand"
+          "locator": "pp 262–263 addIons/addIons2/addIonsRand"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§3.1 pp34–36 lines001186–001260"
+          "locator": "§3.1 pp 34–36 lines 001186–001260"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/AmberTools.php"
           ],
-          "locator": "lines23–26 release date and preparation tools;lines39–45 new-system-building changes"
+          "locator": "lines 23–26 release date and preparation tools;lines 39–45 new-system-building changes"
         }
       ],
       "additional_public_source_urls": [
@@ -479,14 +512,14 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused."
+          "locator": "Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         }
       ],
       "additional_public_source_urls": [
@@ -615,7 +648,7 @@
           "public_source_urls": [
             "https://opig.stats.ox.ac.uk/webapps/oas"
           ],
-          "locator": "Full original official OAS resource page lines5–16: studies, sequencing processing, paired/unpaired sequences"
+          "locator": "Full original official OAS resource page lines 5–16: studies, sequencing processing, paired/unpaired sequences"
         },
         {
           "public_source_urls": [
@@ -633,7 +666,7 @@
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkag1091"
           ],
-          "locator": "SAbDab2 pipeline and IDs, engineered constructs, antigen mapping and versioned splits, web lines285–344"
+          "locator": "SAbDab2 pipeline and IDs, engineered constructs, antigen mapping and versioned splits, web lines 285–344"
         }
       ],
       "additional_public_source_urls": [
@@ -669,7 +702,7 @@
           "public_source_urls": [
             "https://doi.org/10.1038/s41586-024-07487-w"
           ],
-          "locator": "Model limitations and Fig5c; archived XML text lines 111–122"
+          "locator": "Model limitations and Fig 5c; archived XML text lines 111–122"
         },
         {
           "public_source_urls": [
@@ -692,7 +725,7 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC7452723/"
           ],
-          "locator": "Jarmoskaite2020 Results sections159–187 Eq1–2;270–283 Eq4–5;319–355 active fraction/no signal"
+          "locator": "Jarmoskaite2020 Results sections 159–187 Eq 1–2;270–283 Eq 4–5;319–355 active fraction/no signal"
         }
       ],
       "additional_public_source_urls": [
@@ -740,7 +773,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/RosettaCommons/RFdiffusion/main/README.md"
           ],
-          "locator": "Motif scaffolding lines 162–188; checkpoint defaults lines120–124"
+          "locator": "Motif scaffolding lines 162–188; checkpoint defaults lines 120–124"
         },
         {
           "public_source_urls": [
@@ -763,13 +796,13 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC5734394/"
           ],
-          "locator": "Ramachandran section, web lines511–521"
+          "locator": "Ramachandran section, web lines 511–521"
         },
         {
           "public_source_urls": [
             "https://gemmi.readthedocs.io/en/latest/analysis.html"
           ],
-          "locator": "Torsion angles lines1187–1245"
+          "locator": "Torsion angles lines 1187–1245"
         }
       ],
       "additional_public_source_urls": [
@@ -797,7 +830,7 @@
           "public_source_urls": [
             "https://www.plumed.org/doc-v2.10/user-doc/html/_m_e_t_a_i_n_f_e_r_e_n_c_e.html"
           ],
-          "locator": "PLUMED2.10 METAINFERENCE lines7–19 and components/keywords298–426 likelihood, replica averaging, biasedweights, sigmaMean versusnoise, scaling/restart."
+          "locator": "PLUMED2.10 METAINFERENCE lines 7–19 and components/keywords298–426 likelihood, replica averaging, biasedweights, sigmaMean versusnoise, scaling/restart."
         }
       ],
       "additional_public_source_urls": [
@@ -834,7 +867,7 @@
           "public_source_urls": [
             "https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/bioassays.md"
           ],
-          "locator": "OfficialPubChemBioAssays2023-04-28 lines1–8;APIexamples11–35"
+          "locator": "OfficialPubChemBioAssays2023-04-28 lines 1–8;APIexamples11–35"
         },
         {
           "public_source_urls": [
@@ -879,7 +912,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/microsoft/bioemu/main/README.md"
           ],
-          "locator": "Sampling lines40–70; checkpoint reproduction120–129"
+          "locator": "Sampling lines 40–70; checkpoint reproduction120–129"
         },
         {
           "public_source_urls": [
@@ -914,6 +947,29 @@
       "additional_public_source_urls": [
         "https://github.com/microsoft/bioemu2/blob/main/docs/checkpoints.md",
         "https://github.com/microsoft/bioemu2/blob/main/MODEL_CARD.md"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "biophysics-database-api-lookup",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1093/nar/gkaa1038"
+          ],
+          "locator": "RCSB Data REST API endpoints and mmCIF/entry identifier conventions."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1093/nar/gkac1052"
+          ],
+          "locator": "UniProtKB REST API, canonical vs isoform numbering and SIFTS PDB mapping."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1093/nar/gkaa1038",
+        "https://doi.org/10.1093/nar/gkac1052"
       ],
       "shared_source_references": []
     },
@@ -955,7 +1011,7 @@
           "public_source_urls": [
             "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/prediction.md"
           ],
-          "locator": "YAML input schema lines183–214 and Constraints section"
+          "locator": "YAML input schema lines 183–214 and Constraints section"
         }
       ],
       "additional_public_source_urls": [
@@ -971,7 +1027,7 @@
           "public_source_urls": [
             "https://github.com/jwohlwend/boltz/blob/b1ebfc46ecf57f5414e0d1a6f9027bbb122c53bc/docs/prediction.md"
           ],
-          "locator": "Affinity prediction lines380–388, output tree and defaults305–315"
+          "locator": "Affinity prediction lines 380–388, output tree and defaults305–315"
         }
       ],
       "additional_public_source_urls": [
@@ -1112,6 +1168,22 @@
       "shared_source_references": []
     },
     {
+      "id": "cellgemma-single-cell-perturbation",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://huggingface.co/google/cellgemma-e4b"
+          ],
+          "locator": "Apache 2.0 Gemma 4 E4B open weights, ~20k whole-human-gene vocabulary and perturbation scope."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://huggingface.co/google/cellgemma-e4b"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "cellular-drug-response-evidence",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -1160,7 +1232,7 @@
           "public_source_urls": [
             "https://github.com/chaidiscovery/chai-lab/blob/27e6055bed9e2abeb455674108aaec453a42d84e/README.md"
           ],
-          "locator": "archived README lines25–32,78–84"
+          "locator": "archived README lines 25–32,78–84"
         }
       ],
       "additional_public_source_urls": [
@@ -1356,7 +1428,7 @@
           "public_source_urls": [
             "https://github.com/Nesvilab/FragPipe-Analyst/blob/main/README.md"
           ],
-          "locator": "Full original FragPipe-Analyst README lines6–26 features and unimputed/imputed exports"
+          "locator": "Full original FragPipe-Analyst README lines 6–26 features and unimputed/imputed exports"
         }
       ],
       "additional_public_source_urls": [
@@ -1373,19 +1445,19 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§15.1.6 p293 lines013368–013391"
+          "locator": "§15.1.6 p293 lines 013368–013391"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§14.6 pp262–263"
+          "locator": "§14.6 pp 262–263"
         },
         {
           "public_source_urls": [
             "https://github.com/openforcefield/openff-forcefields/releases"
           ],
-          "locator": "Sage release body lines348–350; Rosemary lines223–233"
+          "locator": "Sage release body lines 348–350; Rosemary lines 223–233"
         }
       ],
       "additional_public_source_urls": [
@@ -1402,13 +1474,13 @@
           "public_source_urls": [
             "https://ambermd.org/tutorials/basic/tutorial5/index.php"
           ],
-          "locator": "§4 LEaP saveAmberParm and parameter-load order; lines216–243"
+          "locator": "§4 LEaP saveAmberParm and parameter-load order; lines 216–243"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "pp262–263 addIons/addIons2/addIonsRand"
+          "locator": "pp 262–263 addIons/addIons2/addIonsRand"
         },
         {
           "public_source_urls": [
@@ -1443,25 +1515,25 @@
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkae1085"
           ],
-          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table3;articlelicense22"
+          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table 3;articlelicense22"
         },
         {
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkae1085"
           ],
-          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table3;articlelicense22"
+          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table 3;articlelicense22"
         },
         {
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkae1085"
           ],
-          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table3;articlelicense22"
+          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table 3;articlelicense22"
         },
         {
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkae1085"
           ],
-          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table3;articlelicense22"
+          "locator": "OriginalComplexPortal2025 source53,119–169,179–197,233;Table 3;articlelicense22"
         }
       ],
       "additional_public_source_urls": [
@@ -1496,7 +1568,7 @@
           "public_source_urls": [
             "https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/glossary.md"
           ],
-          "locator": "Glossary Compound/ComputedProperties38–46,Parent87–90,SID109–111,SMILES112–126,Substance140–142; PUG REST property table242–245; RDF2025July renaming5–8"
+          "locator": "Glossary Compound/ComputedProperties38–46,Parent87–90,SID109–111,SMILES112–126,Substance140–142; PUG REST property table 242–245; RDF2025July renaming5–8"
         },
         {
           "public_source_urls": [
@@ -1552,7 +1624,7 @@
           "public_source_urls": [
             "https://www.nature.com/articles/s41586-023-06728-8"
           ],
-          "locator": "Conditioning paragraphs149–175 and Fig3/4"
+          "locator": "Conditioning paragraphs149–175 and Fig 3/4"
         },
         {
           "public_source_urls": [
@@ -1594,7 +1666,7 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/reference-manual/special/pulling.html"
           ],
-          "locator": "Non-equilibrium pulling Eq331 and canonical initial ensemble"
+          "locator": "Non-equilibrium pulling Eq 331 and canonical initial ensemble"
         }
       ],
       "additional_public_source_urls": [
@@ -1617,7 +1689,7 @@
           "public_source_urls": [
             "https://arxiv.org/pdf/cond-mat/9610209"
           ],
-          "locator": "PDFpp2–3 Eqs1–3 and canonical-ensemble definition; parallel official GROMACS Eq331"
+          "locator": "PDFpp2–3 Eqs1–3 and canonical-ensemble definition; parallel official GROMACS Eq 331"
         },
         {
           "public_source_urls": [
@@ -1641,13 +1713,13 @@
           "public_source_urls": [
             "https://botorch.org/docs/v0.16.0/tutorials/constrained_multi_objective_bo"
           ],
-          "locator": "lines220,237–245,263,313"
+          "locator": "lines 220,237–245,263,313"
         },
         {
           "public_source_urls": [
             "https://botorch.org/docs/v0.16.0/tutorials/constrained_multi_objective_bo"
           ],
-          "locator": "lines263,284,305–313"
+          "locator": "lines 263,284,305–313"
         }
       ],
       "additional_public_source_urls": [
@@ -1663,7 +1735,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused."
+          "locator": "Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused."
         },
         {
           "public_source_urls": [
@@ -1679,6 +1751,36 @@
       "shared_source_references": []
     },
     {
+      "id": "continuum-pka-propka-delphi-review",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1021/ct100578z"
+          ],
+          "locator": "PROPKA3 empirical desolvation, hydrogen-bonding and Coulombic pKa shift rules."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1002/prot.24935"
+          ],
+          "locator": "Gaussian smooth-dielectric Poisson-Boltzmann continuum pKa calculation and dielectric parameters."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1002/pro.3280"
+          ],
+          "locator": "PDB2PQR/APBS continuum electrostatics and PQR charge/radius preparation."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1021/ct100578z",
+        "https://doi.org/10.1002/prot.24935",
+        "https://doi.org/10.1002/pro.3280"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "covalent-adduct-topology-handoff",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -1686,19 +1788,19 @@
           "public_source_urls": [
             "https://ambermd.org/tutorials/basic/tutorial5/index.php"
           ],
-          "locator": "Introduction and §3 lines119–159"
+          "locator": "Introduction and §3 lines 119–159"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/tutorials/basic/tutorial5/index.php"
           ],
-          "locator": "§2 lines95–109;§3 lines163–215;§4 lines221–236"
+          "locator": "§2 lines 95–109;§3 lines 163–215;§4 lines 221–236"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§3.1 pp35–36 scenarios1–2"
+          "locator": "§3.1 pp 35–36 scenarios1–2"
         },
         {
           "public_source_urls": [
@@ -1759,7 +1861,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/Rappsilber-Laboratory/xiFDR/master/README.md"
           ],
-          "locator": "Original xiFDR README sections FDR levels, self/heteromeric search space and ambiguity (web lines4–49), input mapping fields103–119"
+          "locator": "Original xiFDR README sections FDR levels, self/heteromeric search space and ambiguity (web lines 4–49), input mapping fields103–119"
         },
         {
           "public_source_urls": [
@@ -1782,13 +1884,13 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4912033/"
           ],
-          "locator": "archived text lines1163–1185, independent reconstruction and shared-reference bias"
+          "locator": "archived text lines 1163–1185, independent reconstruction and shared-reference bias"
         },
         {
           "public_source_urls": [
             "https://doi.org/10.1107/S2059798318009324"
           ],
-          "locator": "Methods2.1.1, Results3.3,3.6.1 and3.8; acquiredXMLsec2/sec3.8"
+          "locator": "Methods2.1.1, Results3.3,3.6.1 and 3.8; acquiredXMLsec2/sec3.8"
         }
       ],
       "additional_public_source_urls": [
@@ -1858,7 +1960,7 @@
           "public_source_urls": [
             "https://iubmb.qmul.ac.uk/kinetics/ek4t6.html"
           ],
-          "locator": "1981Recommendations §§4.1–4.3/5.1–5.2 lines24–95"
+          "locator": "1981Recommendations §§4.1–4.3/5.1–5.2 lines 24–95"
         },
         {
           "public_source_urls": [
@@ -2080,7 +2182,7 @@
           "public_source_urls": [
             "https://www.bioconductor.org/packages/release/bioc/vignettes/synergyfinder/inst/doc/User_tutorual_of_the_SynergyFinder_plus.html"
           ],
-          "locator": "section4.1 Drugsynergyscoring HSA/Bliss definitions"
+          "locator": "section 4.1 Drugsynergyscoring HSA/Bliss definitions"
         }
       ],
       "additional_public_source_urls": [
@@ -2198,7 +2300,7 @@
           "public_source_urls": [
             "https://platform-docs.opentargets.org/associations"
           ],
-          "locator": "Ontological selection lines2–27;Association scores29–44,72–98"
+          "locator": "Ontological selection lines 2–27;Association scores29–44,72–98"
         }
       ],
       "additional_public_source_urls": [
@@ -2231,14 +2333,14 @@
             "https://ambermd.org/doc12/Amber26.pdf",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4487606"
           ],
-          "locator": "Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused. | PMC4487606 §2 lines152–181 single/multiple-trajectory reorganization; §7 lines495–536 entropy approximation and omissions."
+          "locator": "Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused. | PMC4487606 §2 lines 152–181 single/multiple-trajectory reorganization; §7 lines 495–536 entropy approximation and omissions."
         },
         {
           "public_source_urls": [
             "https://github.com/Valdes-Tresanco-MS/gmx_MMPBSA/blob/v1.6.3/docs/input_file.md",
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "PBRadii273–279;PB1021–1032;idecomp1840–1850;actualpinnedversionread. | Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused."
+          "locator": "PBRadii273–279;PB1021–1032;idecomp1840–1850;actualpinnedversionread. | Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused."
         },
         {
           "public_source_urls": [
@@ -2270,7 +2372,7 @@
           "public_source_urls": [
             "https://iubmb.qmul.ac.uk/kinetics/ek4t6.html"
           ],
-          "locator": "Recommendation1981 §§4.1–4.3 and5.2; Eq8/9/10 definition and substrate-range limits"
+          "locator": "Recommendation1981 §§4.1–4.3 and 5.2; Eq 8/9/10 definition and substrate-range limits"
         },
         {
           "public_source_urls": [
@@ -2282,7 +2384,7 @@
           "public_source_urls": [
             "https://iubmb.qmul.ac.uk/kinetics/ek4t6.html"
           ],
-          "locator": "Recommendation1981 §§4.1–4.3 and5.2; Eq8/9/10 definition and substrate-range limits"
+          "locator": "Recommendation1981 §§4.1–4.3 and 5.2; Eq 8/9/10 definition and substrate-range limits"
         }
       ],
       "additional_public_source_urls": [
@@ -2300,7 +2402,7 @@
           "public_source_urls": [
             "https://doi.org/10.1038/s41467-025-57215-9"
           ],
-          "locator": "lines70,75,177; original Methods implementation"
+          "locator": "lines 70,75,177; original Methods implementation"
         },
         {
           "public_source_urls": [
@@ -2312,13 +2414,13 @@
           "public_source_urls": [
             "https://doi.org/10.1038/s41467-025-57215-9"
           ],
-          "locator": "Discussion lines149–153; dataset descriptions lines38–45"
+          "locator": "Discussion lines 149–153; dataset descriptions lines 38–45"
         },
         {
           "public_source_urls": [
             "https://github.com/DeepBxM/EnzGFM"
           ],
-          "locator": "lines23–144"
+          "locator": "lines 23–144"
         }
       ],
       "additional_public_source_urls": [
@@ -2381,7 +2483,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -2422,7 +2524,7 @@
           "public_source_urls": [
             "https://github.com/Biohub/esm-archive/tree/2b369911bb5b4b0dda914521b9475cad1656b2ac"
           ],
-          "locator": "Embedding example lines171–194; model checkpoint table"
+          "locator": "Embedding example lines 171–194; model checkpoint table"
         }
       ],
       "additional_public_source_urls": [
@@ -2444,7 +2546,7 @@
           "public_source_urls": [
             "https://papers.nips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf"
           ],
-          "locator": "§3 main method, PDFp4 Eq1 and adjacent paragraph; page rendered and inspected"
+          "locator": "§3 main method, PDFp4 Eq 1 and adjacent paragraph; page rendered and inspected"
         }
       ],
       "additional_public_source_urls": [
@@ -2460,7 +2562,7 @@
           "public_source_urls": [
             "https://doi.org/10.1126/science.ade2574"
           ],
-          "locator": "Science main paper PDFp2 lines124–139; rendered/read p2 to resolve mixed-column extraction"
+          "locator": "Science main paper PDFp2 lines 124–139; rendered/read p2 to resolve mixed-column extraction"
         },
         {
           "public_source_urls": [
@@ -2499,19 +2601,19 @@
           "public_source_urls": [
             "https://doi.org/10.1101/2024.07.01.600583"
           ],
-          "locator": "main methods lines288–340 and Fig1 caption; AppendixA.1.3 lines693–708"
+          "locator": "main methods lines 288–340 and Fig 1 caption; AppendixA.1.3 lines 693–708"
         },
         {
           "public_source_urls": [
             "https://doi.org/10.1101/2024.07.01.600583"
           ],
-          "locator": "main lines348–364; AppendixA.2.1 lines1799–1838 andA.6 lines2918–2944"
+          "locator": "main lines 348–364; AppendixA.2.1 lines 1799–1838 andA.6 lines 2918–2944"
         },
         {
           "public_source_urls": [
             "https://github.com/Biohub/esm/releases/tag/v3.4.3"
           ],
-          "locator": "release lines130–147, commitfddac93"
+          "locator": "release lines 130–147, commitfddac93"
         }
       ],
       "additional_public_source_urls": [
@@ -2534,7 +2636,7 @@
           "public_source_urls": [
             "https://github.com/Biohub/esm/releases/tag/v3.4.3"
           ],
-          "locator": "lines130–147"
+          "locator": "lines 130–147"
         }
       ],
       "additional_public_source_urls": [
@@ -2567,7 +2669,7 @@
           "public_source_urls": [
             "https://github.com/facebookresearch/esm/blob/main/README.md"
           ],
-          "locator": "ESMFold structure prediction README lines308–350 and CLI flags"
+          "locator": "ESMFold structure prediction README lines 308–350 and CLI flags"
         }
       ],
       "additional_public_source_urls": [
@@ -2619,7 +2721,7 @@
             "https://docs.openfe.org/en/latest/guide/results/simulation_health.html",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631"
           ],
-          "locator": "OpenFE simulation-health diagnostics275–312 and427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
+          "locator": "OpenFE simulation-health diagnostics275–312 and 427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
         }
       ],
       "additional_public_source_urls": [
@@ -2629,6 +2731,29 @@
         "https://doi.org/10.1021/acs.jcim.0c00900",
         "https://docs.openfe.org/en/latest/guide/results/simulation_health.html",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "experimental-and-statistical-rigor-audit",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x"
+          ],
+          "locator": "Benjamini-Hochberg FDR multiplicity procedure and tested-hypothesis denominator contract."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/s41592-021-01205-4"
+          ],
+          "locator": "Biological ML split independence, homology/scaffold clustering, preprocessing isolation and baseline reporting."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+        "https://doi.org/10.1038/s41592-021-01205-4"
       ],
       "shared_source_references": []
     },
@@ -2687,7 +2812,7 @@
           "public_source_urls": [
             "https://www.rcsb.org/docs/general-help/data-from-external-resources-integrated-into-rcsb-pdb"
           ],
-          "locator": "External data table111–137 and166–167: computed models, BMRB/EMDB links and external rights"
+          "locator": "External data table 111–137 and 166–167: computed models, BMRB/EMDB links and external rights"
         },
         {
           "public_source_urls": [
@@ -2732,7 +2857,7 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC2803126/"
           ],
-          "locator": "§1 Summary;§2.1 Addition of H atoms, web lines134–160"
+          "locator": "§1 Summary;§2.1 Addition of H atoms, web lines 134–160"
         }
       ],
       "additional_public_source_urls": [
@@ -2766,7 +2891,7 @@
           "public_source_urls": [
             "https://iubmb.qmul.ac.uk/kinetics/ek4t6.html"
           ],
-          "locator": "1981Recommendations §§4.1–4.3/5.1–5.2 lines24–95"
+          "locator": "1981Recommendations §§4.1–4.3/5.1–5.2 lines 24–95"
         }
       ],
       "additional_public_source_urls": [
@@ -2784,37 +2909,37 @@
           "public_source_urls": [
             "https://static.horiba.com/fileadmin/Horiba/Application/Health_Care/Life_Sciences/Proteomics/FL-03_Fluorescence_Anisotropy_Studies.pdf"
           ],
-          "locator": "PDF page1, visually checked HORIBA-FL-03-page1.png, Eq1–3 and Fig1 axes"
+          "locator": "PDF page 1, visually checked HORIBA-FL-03-page 1.png, Eq 1–3 and Fig 1 axes"
         },
         {
           "public_source_urls": [
             "https://www.horiba.com/fileadmin/uploads/Scientific/Downloads/UserArea/Fluorescence/Manuals/Polarizers_FluorEssence_Manual.pdf"
           ],
-          "locator": "HORIBA Polarizers revE14May2012 printed2-2/2-3 Eq4–7 and G convention/bandpass note; do NOT use ambiguous extractedEq3"
+          "locator": "HORIBA Polarizers revE14May2012 printed2-2/2-3 Eq 4–7 and G convention/bandpass note; do NOT use ambiguous extractedEq3"
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC5092215/"
           ],
-          "locator": "JOVE2016 Methods4/5 and Representative Results199–212, Eq5/6 brightness weighting"
+          "locator": "JOVE2016 Methods4/5 and Representative Results199–212, Eq 5/6 brightness weighting"
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC2993736/"
           ],
-          "locator": "Pollard2010 Equilibrium design/analysis, Fluorescence Anisotropy, Eq10 quadratic and assay-label perturbation"
+          "locator": "Pollard2010 Equilibrium design/analysis, Fluorescence Anisotropy, Eq 10 quadratic and assay-label perturbation"
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC2993736/"
           ],
-          "locator": "Pollard2010 Equilibrium design/analysis, Fluorescence Anisotropy, Eq10 quadratic and assay-label perturbation"
+          "locator": "Pollard2010 Equilibrium design/analysis, Fluorescence Anisotropy, Eq 10 quadratic and assay-label perturbation"
         },
         {
           "public_source_urls": [
             "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/applications/application_note/10545/jpa419008.pdf"
           ],
-          "locator": "Shimadzu A591 FirstEditionMarch2019 Eq1–6,table2: calibration and arithmetic cross-check"
+          "locator": "Shimadzu A 591 FirstEditionMarch2019 Eq 1–6,table 2: calibration and arithmetic cross-check"
         }
       ],
       "additional_public_source_urls": [
@@ -2823,6 +2948,22 @@
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC5092215/",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC2993736/",
         "https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/applications/application_note/10545/jpa419008.pdf"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "foldseek-structural-homology-search",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/s41587-023-01773-0"
+          ],
+          "locator": "3Di structural alphabet, alignment-type modes, E-value/prob calibration and AFDB search caveats."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1038/s41587-023-01773-0"
       ],
       "shared_source_references": []
     },
@@ -2853,7 +2994,7 @@
             "https://github.com/choderalab/pymbar/blob/4.0.3/pymbar/other_estimators.py",
             "https://arxiv.org/pdf/cond-mat/9901352"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines 100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq 3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq 8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
         },
         {
           "public_source_urls": [
@@ -2861,14 +3002,14 @@
             "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp 16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://github.com/choderalab/pymbar/tree/4.0.3",
             "https://github.com/choderalab/pymbar/releases"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
         }
       ],
       "additional_public_source_urls": [
@@ -2938,7 +3079,7 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0b5/ug/node63.html"
           ],
-          "locator": "NAMD parameters lines298–481"
+          "locator": "NAMD parameters lines 298–481"
         },
         {
           "public_source_urls": [
@@ -2950,7 +3091,7 @@
           "public_source_urls": [
             "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4535365/fullTextXML"
           ],
-          "locator": "Methods anharmonicity/cumulant discussion extracted lines570–635"
+          "locator": "Methods anharmonicity/cumulant discussion extracted lines 570–635"
         }
       ],
       "additional_public_source_urls": [
@@ -2968,7 +3109,7 @@
             "https://github.com/microsoft/bioemu/blob/28d6bac7bb102ee2948a816da2ca280aa2c6ce6b/MODEL_CARD.md",
             "https://github.com/microsoft/bioemu2/tree/8d4a2b7238716a94543ceaf411dfe32f99c1ae7c"
           ],
-          "locator": "Full pinned MODEL_CARD: uses/evaluation, backbone-only, multichain/chemical-entity restrictions, inherited simulation/data bias; benchmarks not newtarget guarantee. | Full pinnedcard knownlimitations/evaluation, plusREADMEa34ba8387fff0bd07d20ee31.md lines100–165: equilibrium sample versus lag_time_ns propagation modes."
+          "locator": "Full pinned MODEL_CARD: uses/evaluation, backbone-only, multichain/chemical-entity restrictions, inherited simulation/data bias; benchmarks not newtarget guarantee. | Full pinnedcard knownlimitations/evaluation, plusREADMEa34ba8387fff0bd07d20ee31.md lines 100–165: equilibrium sample versus lag_time_ns propagation modes."
         },
         {
           "public_source_urls": [
@@ -2996,7 +3137,7 @@
           "public_source_urls": [
             "https://www.prionalliance.org/works/minikel-2024-refining-the-impact-of-genetic-evidence-on-clinical-success.pdf"
           ],
-          "locator": "Author-hosted DOI10.1038/s41586-024-07316-0 PDF: Methods pp7–9 web1185–1296,1368–1434; limitationsp5 web1053–1095; cohortp1 web35–74"
+          "locator": "Author-hosted DOI10.1038/s41586-024-07316-0 PDF: Methods pp 7–9 web1185–1296,1368–1434; limitationsp5 web1053–1095; cohortp1 web35–74"
         }
       ],
       "additional_public_source_urls": [
@@ -3012,6 +3153,22 @@
       "shared_source_references": []
     },
     {
+      "id": "gnina-ml-docking-vs-physics-audit",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1186/s13321-021-00522-2"
+          ],
+          "locator": "CNNscore pose probability, CNNaffinity pK prediction, rescore vs refinement modes and Vina comparison."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1186/s13321-021-00522-2"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "gromacs-continuation",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -3019,19 +3176,19 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/user-guide/managing-simulations.html"
           ],
-          "locator": "lines1558–1572"
+          "locator": "lines 1558–1572"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/user-guide/managing-simulations.html"
           ],
-          "locator": "lines1636–1664"
+          "locator": "lines 1636–1664"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/user-guide/managing-simulations.html"
           ],
-          "locator": "lines1689–1768"
+          "locator": "lines 1689–1768"
         },
         {
           "public_source_urls": [
@@ -3054,7 +3211,7 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-grompp.html"
           ],
-          "locator": "lines1642–1662"
+          "locator": "lines 1642–1662"
         },
         {
           "public_source_urls": [
@@ -3066,7 +3223,7 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-grompp.html"
           ],
-          "locator": "lines1635–1639 -r; long-simulation changed-MDP restart guidance"
+          "locator": "lines 1635–1639 -r; long-simulation changed-MDP restart guidance"
         }
       ],
       "additional_public_source_urls": [
@@ -3089,7 +3246,7 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-grompp.html"
           ],
-          "locator": "Description lines1574–1632 and warning guidance1674–1689"
+          "locator": "Description lines 1574–1632 and warning guidance1674–1689"
         },
         {
           "public_source_urls": [
@@ -3118,19 +3275,19 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-grompp.html"
           ],
-          "locator": "Description lines1652–1662"
+          "locator": "Description lines 1652–1662"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2026.4/release-notes/2026/2026.4.html"
           ],
-          "locator": "2026.4 fixes web lines443–473"
+          "locator": "2026.4 fixes web lines 443–473"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/current/release-notes/index.html"
           ],
-          "locator": "lines424–426 support/maintenance policy"
+          "locator": "lines 424–426 support/maintenance policy"
         }
       ],
       "additional_public_source_urls": [
@@ -3149,13 +3306,13 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/user-guide/system-preparation.html"
           ],
-          "locator": "System preparation steps lines1622–1703"
+          "locator": "System preparation steps lines 1622–1703"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-grompp.html"
           ],
-          "locator": "lines1576–1632"
+          "locator": "lines 1576–1632"
         },
         {
           "public_source_urls": [
@@ -3167,13 +3324,13 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-genion.html"
           ],
-          "locator": "Description lines415–422;conc/neutral/known-issues lines491–500"
+          "locator": "Description lines 415–422;conc/neutral/known-issues lines 491–500"
         },
         {
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/onlinehelp/gmx-pdb2gmx.html"
           ],
-          "locator": "Description lines421–430; topology/forcefield/templates,protonation and termini"
+          "locator": "Description lines 421–430; topology/forcefield/templates,protonation and termini"
         }
       ],
       "additional_public_source_urls": [
@@ -3193,13 +3350,13 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887336/"
           ],
-          "locator": "Results Definition of normalized growth rate inhibition; Online Methods Calculating GR values using end-point drug response data, web lines112–120,198–204"
+          "locator": "Results Definition of normalized growth rate inhibition; Online Methods Calculating GR values using end-point drug response data, web lines 112–120,198–204"
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4887336/"
           ],
-          "locator": "Results lines117–120; Online Methods model lines256–268"
+          "locator": "Results lines 117–120; Online Methods model lines 256–268"
         }
       ],
       "additional_public_source_urls": [
@@ -3250,14 +3407,14 @@
             "https://amberhub.chpc.utah.edu/gist",
             "https://github.com/Amber-MD/cpptraj/blob/577fa20cc1dd4a4091997e5060c7919ff1aa8c55/src/Action_GIST.cpp"
           ],
-          "locator": "AmberHub GIST input/output lines3–26,40–66,102–132: grid/reference/unit/output terms; manual oxygen-population prose. | useCom_116/nocom212;DoAction1532/1564;calcMolCenter1838–1846;elementbinning1736–1768;densitynormalization2156–2157;output2504."
+          "locator": "AmberHub GIST input/output lines 3–26,40–66,102–132: grid/reference/unit/output terms; manual oxygen-population prose. | useCom_116/nocom212;DoAction1532/1564;calcMolCenter1838–1846;elementbinning1736–1768;densitynormalization2156–2157;output2504."
         },
         {
           "public_source_urls": [
             "https://amberhub.chpc.utah.edu/gist",
             "https://github.com/Amber-MD/cpptraj/blob/577fa20cc1dd4a4091997e5060c7919ff1aa8c55/src/Action_GIST.cpp"
           ],
-          "locator": "AmberHub GIST input/output lines3–26,40–66,102–132: grid/reference/unit/output terms; manual oxygen-population prose. | useCom_116/nocom212;DoAction1532/1564;calcMolCenter1838–1846;elementbinning1736–1768;densitynormalization2156–2157;output2504."
+          "locator": "AmberHub GIST input/output lines 3–26,40–66,102–132: grid/reference/unit/output terms; manual oxygen-population prose. | useCom_116/nocom212;DoAction1532/1564;calcMolCenter1838–1846;elementbinning1736–1768;densitynormalization2156–2157;output2504."
         }
       ],
       "additional_public_source_urls": [
@@ -3362,7 +3519,7 @@
           "public_source_urls": [
             "https://github.com/intact-portal/intact-portal-documentation/blob/master/docs/curation-manual/participant.md"
           ],
-          "locator": "Participant identifiers/isoforms/constructs81–131; biological/experimental roles220–245; expressed-in516–536"
+          "locator": "Participant identifiers/isoforms/constructs81–131; biological/experimental roles220–245; expressed-in 516–536"
         },
         {
           "public_source_urls": [
@@ -3522,7 +3679,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/openmm/openmm/8.3.1/wrappers/python/openmm/app/forcefield.py"
           ],
-          "locator": "getUnmatchedResidues lines985–1019; matching lines934–964;createSystem1093–1157"
+          "locator": "getUnmatchedResidues lines 985–1019; matching lines 934–964;createSystem1093–1157"
         }
       ],
       "additional_public_source_urls": [
@@ -3568,7 +3725,7 @@
           "public_source_urls": [
             "https://psi4.github.io/psi4docs/master/optking.html"
           ],
-          "locator": "Constrained Optimizations lines164–288, frozen_dihedral and PES loop; warning257–258"
+          "locator": "Constrained Optimizations lines 164–288, frozen_dihedral and PES loop; warning257–258"
         }
       ],
       "additional_public_source_urls": [
@@ -3591,6 +3748,29 @@
       "shared_source_references": []
     },
     {
+      "id": "literature-and-citation-verification",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://api.crossref.org/swagger-ui/index.html"
+          ],
+          "locator": "Free public DOI resolution, publication type, update/retraction notices and polite-pool etiquette."
+        },
+        {
+          "public_source_urls": [
+            "https://docs.openalex.org/"
+          ],
+          "locator": "Open scholarly catalog works endpoint, is_retracted flag and open-access citation metadata."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://api.crossref.org/swagger-ui/index.html",
+        "https://docs.openalex.org/"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "markov-state-kinetic-validation",
       "method_status": "source-verified-revised",
       "source_references": [
@@ -3598,12 +3778,6 @@
           "public_source_urls": [
             "https://publications.imp.fu-berlin.de/1411/1/14_CurrOpin_ChoderaNoe_MSMReview.pdf",
             "https://deeptime-ml.github.io/latest/notebooks/transition-counting.html"
-          ]
-        },
-        {
-          "public_source_urls": [
-            "https://deeptime-ml.github.io/latest/notebooks/transition-counting.html",
-            "https://publications.imp.fu-berlin.de/1411/1/14_CurrOpin_ChoderaNoe_MSMReview.pdf"
           ]
         },
         {
@@ -3634,7 +3808,7 @@
             "https://doi.org/10.1038/s41467-025-58199-2",
             "https://cgmartini.nl/docs/faq/index.html"
           ],
-          "locator": "Pitfalls Martini DOI9b00473 methods Martini2.2 and §3.2 lines1040–1094 bonded-site-density/partition artifact; not automatic Martini3 applicability. | PDFp3 bonded-fit/reference-trajectories andp9 limitations text1260–1285: nosecondarystructuretransitions, sidechain/sequencecoverage limits; selected interaction testsnot universal guarantee. | Official FAQmixing2/3, fixedsecondarystructure andprocess-dependentCGtime sections18–27; no universal4x kinetics."
+          "locator": "Pitfalls Martini DOI9b00473 methods Martini2.2 and §3.2 lines 1040–1094 bonded-site-density/partition artifact; not automatic Martini3 applicability. | PDFp3 bonded-fit/reference-trajectories andp9 limitations text1260–1285: nosecondarystructuretransitions, sidechain/sequencecoverage limits; selected interaction testsnot universal guarantee. | Official FAQmixing2/3, fixedsecondarystructure andprocess-dependentCGtime sections 18–27; no universal4x kinetics."
         }
       ],
       "additional_public_source_urls": [
@@ -3712,7 +3886,7 @@
             "https://doi.org/10.1371/journal.pone.0202764",
             "https://doi.org/10.1021/acs.jced.5c00010"
           ],
-          "locator": "Merz/Shirts2018 PDFpp4–5 kinetic gamma distribution/subset equipartition; pp8–9 ensemble-state ratios and isotropic-NPT implementation scope. Rendered p5 inspected. | Actual§3.1 text1262–1327 singlepoints/rigidgeometry and§3.7 text2501–2567 LJcutoff/LRC; model-engine setting scope."
+          "locator": "Merz/Shirts2018 PDFpp4–5 kinetic gamma distribution/subset equipartition; pp 8–9 ensemble-state ratios and isotropic-NPT implementation scope. Rendered p5 inspected. | Actual§3.1 text1262–1327 singlepoints/rigidgeometry and§3.7 text2501–2567 LJcutoff/LRC; model-engine setting scope."
         }
       ],
       "additional_public_source_urls": [
@@ -3751,11 +3925,6 @@
           "public_source_urls": [
             "https://doi.org/10.33011/livecoms.1.1.5067"
           ]
-        },
-        {
-          "public_source_urls": [
-            "https://doi.org/10.33011/livecoms.1.1.5067"
-          ]
         }
       ],
       "additional_public_source_urls": [
@@ -3780,7 +3949,7 @@
             "https://schuler.bioc.uzh.ch/wp-content/uploads/2026/03/ghafouri26monzon_complete.pdf",
             "https://doi.org/10.1007/978-1-0716-0270-6_15"
           ],
-          "locator": "ChemRev5c00700 §§3.1/3.2.3 lines1293–1312/1497–1512; path-CV2201–2268 physical symmetry/force regularity and training support. | Ghafouri2026 AAM PDFpp8–9 text574–620 and640–652 distributions/local-global/independent tests/data-removal/errors and proposed benchmark; page-anchor qualification retained. | Original chapter15 §2 Eqs1–8 prior/likelihood/objective; §4.1 effective entropy fraction; §4.2 inputs/CV/SAXS nuisance pp230–236; §5Notes1–2 biasedpriors/nonlinear observables/unsupportedkinetics. Parent shared equation images and pinned-code function checks."
+          "locator": "ChemRev5c00700 §§3.1/3.2.3 lines 1293–1312/1497–1512; path-CV2201–2268 physical symmetry/force regularity and training support. | Ghafouri2026 AAM PDFpp8–9 text574–620 and 640–652 distributions/local-global/independent tests/data-removal/errors and proposed benchmark; page-anchor qualification retained. | Original chapter 15 §2 Eqs1–8 prior/likelihood/objective; §4.1 effective entropy fraction; §4.2 inputs/CV/SAXS nuisance pp 230–236; §5Notes1–2 biasedpriors/nonlinear observables/unsupportedkinetics. Parent shared equation images and pinned-code function checks."
         }
       ],
       "additional_public_source_urls": [
@@ -3825,7 +3994,7 @@
             "https://lipyphilic.readthedocs.io/en/latest/reference/analysis/memb_thickness.html",
             "https://manual.gromacs.org/documentation/2025.1/reference-manual/file-formats.html"
           ],
-          "locator": "PMC9534443 preparation/equilibration586–613; §3.4.4 lines698–749 APL/undulation/mixtures; direct-scattering and diffusion880–931. | v0.13.0.dev0 AssignLeaflets input/output andplanarzmidpoint/localbins/midplanedefinition; latestnot pinnedruntime. | v0.13.0.dev0 chosenheadgroups/discreteintrinsicsurfaces/meanZseparation, n_bins and leafletmembership semantics. | GRO663–698 3/9vectororder,nmcoords,nm/psvel and precision;CPT613–615 fullstate;TPR497–502."
+          "locator": "PMC9534443 preparation/equilibration586–613; §3.4.4 lines 698–749 APL/undulation/mixtures; direct-scattering and diffusion880–931. | v0.13.0.dev0 AssignLeaflets input/output andplanarzmidpoint/localbins/midplanedefinition; latestnot pinnedruntime. | v0.13.0.dev0 chosenheadgroups/discreteintrinsicsurfaces/meanZseparation, n_bins and leafletmembership semantics. | GRO663–698 3/9vectororder,nmcoords,nm/psvel and precision;CPT613–615 fullstate;TPR497–502."
         },
         {
           "public_source_urls": [
@@ -3973,7 +4142,7 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§19.2.1 pp370–372 ion_ids/add_bonded_pairs/lgmodel_chg/lgmodel_spin/cut_off"
+          "locator": "§19.2.1 pp 370–372 ion_ids/add_bonded_pairs/lgmodel_chg/lgmodel_spin/cut_off"
         },
         {
           "public_source_urls": [
@@ -4047,7 +4216,7 @@
           "public_source_urls": [
             "https://arxiv.org/pdf/math-ph/0005032"
           ],
-          "locator": "Chapter2§2.3–2.4 PDFpp16–17;§2.10 p19;§6.1 p25; web498–579,754–806,1113–1169"
+          "locator": "Chapter 2§2.3–2.4 PDFpp16–17;§2.10 p19;§6.1 p25; web498–579,754–806,1113–1169"
         },
         {
           "public_source_urls": [
@@ -4059,7 +4228,7 @@
           "public_source_urls": [
             "https://docs.e3nn.org/en/latest/guide/irreps.html"
           ],
-          "locator": "lines182–213,265–278,338–353"
+          "locator": "lines 182–213,265–278,338–353"
         },
         {
           "public_source_urls": [
@@ -4073,6 +4242,22 @@
         "https://proceedings.mlr.press/v139/satorras21a/satorras21a.pdf",
         "https://docs.e3nn.org/en/latest/guide/irreps.html",
         "https://www.rdkit.org/docs/source/rdkit.Chem.rdMolAlign.html"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "msa-generation-mmseqs2-colabfold",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/s41592-022-01488-1"
+          ],
+          "locator": "MMseqs2 local MSA generation, pairing modes and ColabFoldDB search architecture."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1038/s41592-022-01488-1"
       ],
       "shared_source_references": []
     },
@@ -4106,7 +4291,7 @@
           "public_source_urls": [
             "https://github.com/Biohub/esm-archive/tree/2b369911bb5b4b0dda914521b9475cad1656b2ac"
           ],
-          "locator": "release notes July2021 and model table lines91,105"
+          "locator": "release notes July2021 and model table lines 91,105"
         },
         {
           "public_source_urls": [
@@ -4130,7 +4315,7 @@
           "public_source_urls": [
             "https://scikit-learn.org/stable/common_pitfalls.html"
           ],
-          "locator": "§12.2 lines120–141"
+          "locator": "§12.2 lines 120–141"
         }
       ],
       "additional_public_source_urls": [
@@ -4146,13 +4331,13 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node12.html"
           ],
-          "locator": "Input files lines150–195"
+          "locator": "Input files lines 150–195"
         },
         {
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Training/Tutorials/namd/namd-tutorial-files/1-3-box/ubq_wb_eq.conf"
           ],
-          "locator": "lines10–83 and93–97"
+          "locator": "lines 10–83 and 93–97"
         },
         {
           "public_source_urls": [
@@ -4182,13 +4367,13 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Training/Tutorials/namd/namd-tutorial-files/1-3-box/ubq_wb_eq.conf"
           ],
-          "locator": "lines93–97"
+          "locator": "lines 93–97"
         },
         {
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node12.html"
           ],
-          "locator": "Input files lines78–143; parameter load-order behavior"
+          "locator": "Input files lines 78–143; parameter load-order behavior"
         },
         {
           "public_source_urls": [
@@ -4219,7 +4404,7 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node12.html"
           ],
-          "locator": "lines341–410 DCD;lines499–547 standard-output averaging"
+          "locator": "lines 341–410 DCD;lines 499–547 standard-output averaging"
         },
         {
           "public_source_urls": [
@@ -4243,7 +4428,7 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node12.html"
           ],
-          "locator": "Input lines150–195"
+          "locator": "Input lines 150–195"
         },
         {
           "public_source_urls": [
@@ -4255,13 +4440,13 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node12.html"
           ],
-          "locator": "binaryoutput/binaryrestart and atom-count endian detection lines255–333"
+          "locator": "binaryoutput/binaryrestart and atom-count endian detection lines 255–333"
         },
         {
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node11.html"
           ],
-          "locator": "NAMD binary files lines89–92 actualHTMLtitle3.0.3"
+          "locator": "NAMD binary files lines 89–92 actualHTMLtitle3.0.3"
         }
       ],
       "additional_public_source_urls": [
@@ -4279,13 +4464,13 @@
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node15.html"
           ],
-          "locator": "Capabilities lines49–150"
+          "locator": "Capabilities lines 49–150"
         },
         {
           "public_source_urls": [
             "https://www.ks.uiuc.edu/Research/namd/3.0.2/ug/node18.html"
           ],
-          "locator": "web lines83–105"
+          "locator": "web lines 83–105"
         },
         {
           "public_source_urls": [
@@ -4344,7 +4529,7 @@
           "public_source_urls": [
             "https://arxiv.org/abs/2106.09685"
           ],
-          "locator": "§4.1 lines200–228"
+          "locator": "§4.1 lines 200–228"
         }
       ],
       "additional_public_source_urls": [
@@ -4372,7 +4557,7 @@
           "public_source_urls": [
             "https://bmrbpub.pdbj.org/"
           ],
-          "locator": "BMRBj format/object documentation9–26 and47–65"
+          "locator": "BMRBj format/object documentation9–26 and 47–65"
         },
         {
           "public_source_urls": [
@@ -4504,30 +4689,46 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§§3.3.1–3.3.2 pp41–42"
+          "locator": "§§3.3.1–3.3.2 pp 41–42"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "pp35–36 two new-residue scenarios"
+          "locator": "pp 35–36 two new-residue scenarios"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "§3.4 pp43–44;§14.7 pp279–281;§15.1.6 p293"
+          "locator": "§3.4 pp 43–44;§14.7 pp 279–281;§15.1.6 p293"
         },
         {
           "public_source_urls": [
             "https://ambermd.org/tutorials/basic/tutorial5/index.php"
           ],
-          "locator": "Introduction and §3 lines119–159"
+          "locator": "Introduction and §3 lines 119–159"
         }
       ],
       "additional_public_source_urls": [
         "https://ambermd.org/doc12/Amber26.pdf",
         "https://ambermd.org/tutorials/basic/tutorial5/index.php"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "numerical-reproducibility-and-failure-triage",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1371/journal.pcbi.1003285"
+          ],
+          "locator": "Preserving failed runs, software/environment isolation, RNG seeding and deterministic reproduction."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1371/journal.pcbi.1003285"
       ],
       "shared_source_references": []
     },
@@ -4543,6 +4744,52 @@
       "method_status": "source-verified-retained",
       "source_references": [],
       "additional_public_source_urls": [],
+      "shared_source_references": []
+    },
+    {
+      "id": "openmm-minimization-equilibration",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1021/acs.jpcb.3c06662"
+          ],
+          "locator": "LangevinMiddleIntegrator, MonteCarloBarostat, CustomExternalForce periodicdistance and Context reinitialization."
+        },
+        {
+          "public_source_urls": [
+            "https://docs.openmm.org/latest/userguide/"
+          ],
+          "locator": "Minimization, NVT/NPT equilibration and barostat reinitialize(preserveState=True) contract."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1021/acs.jpcb.3c06662",
+        "https://docs.openmm.org/latest/userguide/"
+      ],
+      "shared_source_references": []
+    },
+    {
+      "id": "openmm-production",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1021/acs.jpcb.3c06662"
+          ],
+          "locator": "CUDA/OpenCL/CPU Platform selection, mixed precision and trajectory/checkpoint reporting."
+        },
+        {
+          "public_source_urls": [
+            "https://docs.openmm.org/latest/userguide/"
+          ],
+          "locator": "CheckpointReporter vs saveState portability and StateDataReporter energy/density tracking."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1021/acs.jpcb.3c06662",
+        "https://docs.openmm.org/latest/userguide/"
+      ],
       "shared_source_references": []
     },
     {
@@ -4571,6 +4818,29 @@
       "shared_source_references": []
     },
     {
+      "id": "openmm-system-preparation",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1021/acs.jpcb.3c06662"
+          ],
+          "locator": "OpenMM 8 System construction, ForceField XML, Modeller solvation and PME contracts."
+        },
+        {
+          "public_source_urls": [
+            "https://github.com/openmm/pdbfixer"
+          ],
+          "locator": "Missing residue/atom repair, removeHeterogens and addMissingHydrogens(pH) behavior."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1021/acs.jpcb.3c06662",
+        "https://github.com/openmm/pdbfixer"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "orthology-aware-function-transfer",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -4590,7 +4860,7 @@
           "public_source_urls": [
             "https://geneontology.org/docs/guide-go-evidence-codes/"
           ],
-          "locator": "Experimental section264–330; computationalISS/ISO/ISM348–357;IEA403–408"
+          "locator": "Experimental section 264–330; computationalISS/ISO/ISM348–357;IEA403–408"
         },
         {
           "public_source_urls": [
@@ -4621,7 +4891,7 @@
           "public_source_urls": [
             "https://files.pythonhosted.org/packages/17/ea/30d51c7fd0edccf4c5e860a6e88f1f6f4d3bd141180a8caf7a57450c3c21/decoupler-1.8.0-py3-none-any.whl"
           ],
-          "locator": "Archived decoupler1.8.0 method_ulm.py17–60 and65–126: centered covariance/std, t statistic, df=features−2, two-sided gene-fit p and API"
+          "locator": "Archived decoupler1.8.0 method_ulm.py17–60 and 65–126: centered covariance/std, t statistic, df=features−2, two-sided gene-fit p and API"
         },
         {
           "public_source_urls": [
@@ -4646,7 +4916,7 @@
           "public_source_urls": [
             "https://www.open-systems-pharmacology.org/OSPSuite-R/articles/unit-conversion.html"
           ],
-          "locator": "Dimensions andUnits lines39–78,92–125, page13.0.1"
+          "locator": "Dimensions andUnits lines 39–78,92–125, page 13.0.1"
         }
       ],
       "additional_public_source_urls": [
@@ -4728,7 +4998,7 @@
           "public_source_urls": [
             "https://arxiv.org/abs/2106.09685"
           ],
-          "locator": "§4.1 lines200–228"
+          "locator": "§4.1 lines 200–228"
         }
       ],
       "additional_public_source_urls": [
@@ -4744,7 +5014,7 @@
           "public_source_urls": [
             "https://arxiv.org/abs/2106.09685"
           ],
-          "locator": "§4.1 lines200–228; derivation dL/dA proportional to B^T"
+          "locator": "§4.1 lines 200–228; derivation dL/dA proportional to B^T"
         },
         {
           "public_source_urls": [
@@ -4767,7 +5037,7 @@
           "public_source_urls": [
             "https://papers.nips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf"
           ],
-          "locator": "§3.1–3.3 and Eq1"
+          "locator": "§3.1–3.3 and Eq 1"
         }
       ],
       "additional_public_source_urls": [
@@ -4829,7 +5099,7 @@
           "public_source_urls": [
             "https://scikit-learn.org/stable/common_pitfalls.html"
           ],
-          "locator": "§12.2 lines120–141"
+          "locator": "§12.2 lines 120–141"
         }
       ],
       "additional_public_source_urls": [
@@ -4845,7 +5115,7 @@
           "public_source_urls": [
             "https://scikit-learn.org/stable/common_pitfalls.html"
           ],
-          "locator": "§12.1–12.2 lines76–141"
+          "locator": "§12.1–12.2 lines 76–141"
         }
       ],
       "additional_public_source_urls": [
@@ -4867,14 +5137,14 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused."
+          "locator": "Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -4882,7 +5152,7 @@
             "https://github.com/choderalab/pymbar/blob/4.0.3/pymbar/other_estimators.py",
             "https://arxiv.org/pdf/cond-mat/9901352"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines 100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq 3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq 8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
         },
         {
           "public_source_urls": [
@@ -4890,19 +5160,14 @@
             "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp 16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://github.com/choderalab/pymbar/tree/4.0.3",
             "https://github.com/choderalab/pymbar/releases"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
-        },
-        {
-          "public_source_urls": [
-            "https://doi.org/10.33011/livecoms.1.1.5067"
-          ]
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
         },
         {
           "public_source_urls": [
@@ -4913,7 +5178,7 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -4921,7 +5186,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -4947,26 +5212,20 @@
             "https://docs.openfe.org/en/latest/guide/results/simulation_health.html",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631"
           ],
-          "locator": "OpenFE simulation-health diagnostics275–312 and427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
+          "locator": "OpenFE simulation-health diagnostics275–312 and 427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
         },
         {
           "public_source_urls": [
             "https://github.com/sboresch/abfe_restraints",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "Author notebook export entire6KB, §II r² andsin Jacobians/finite torsion andRRHO, §III −RTln(8π²V0/Z) and1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
-        },
-        {
-          "public_source_urls": [
-            "https://github.com/sboresch/abfe_restraints",
-            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
-          ]
+          "locator": "Author notebook export entire 6 KB, §II r² and sin Jacobians/finite torsion and RRHO, §III −RTln(8π²V0/Z) and 1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -4974,14 +5233,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
-        },
-        {
-          "public_source_urls": [
-            "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
-            "https://doi.org/10.1021/acs.jcim.0c00900",
-            "https://www.lehman.edu/faculty/tkurtzman/pdfs/simulating_water.pdf"
-          ]
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -5001,7 +5253,7 @@
             "https://github.com/choderalab/pymbar/blob/4.0.3/pymbar/other_estimators.py",
             "https://arxiv.org/pdf/cond-mat/9901352"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines 100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq 3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq 8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
         },
         {
           "public_source_urls": [
@@ -5009,20 +5261,20 @@
             "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp 16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://github.com/choderalab/pymbar/tree/4.0.3",
             "https://github.com/choderalab/pymbar/releases"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -5030,14 +5282,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
-        },
-        {
-          "public_source_urls": [
-            "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
-            "https://doi.org/10.1021/acs.jcim.0c00900",
-            "https://www.lehman.edu/faculty/tkurtzman/pdfs/simulating_water.pdf"
-          ]
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         }
       ],
       "additional_public_source_urls": [
@@ -5067,7 +5312,7 @@
           "public_source_urls": [
             "https://papers.nips.cc/paper_files/paper/2021/file/f51338d736f95dd42427296047067694-Paper.pdf"
           ],
-          "locator": "§3 main method, PDFp4 Eq1 and single-site specialization"
+          "locator": "§3 main method, PDFp4 Eq 1 and single-site specialization"
         }
       ],
       "additional_public_source_urls": [
@@ -5083,7 +5328,7 @@
           "public_source_urls": [
             "https://scikit-learn.org/stable/common_pitfalls.html"
           ],
-          "locator": "§12.2 lines120–141"
+          "locator": "§12.2 lines 120–141"
         },
         {
           "public_source_urls": [
@@ -5106,7 +5351,7 @@
           "public_source_urls": [
             "https://doi.org/10.1101/2024.07.01.600583"
           ],
-          "locator": "mainmethods308–340;AppendixA.6 lines2918–2944"
+          "locator": "mainmethods308–340;AppendixA.6 lines 2918–2944"
         }
       ],
       "additional_public_source_urls": [
@@ -5122,7 +5367,7 @@
           "public_source_urls": [
             "https://arxiv.org/abs/2106.09685"
           ],
-          "locator": "§4.1 lines200–228"
+          "locator": "§4.1 lines 200–228"
         }
       ],
       "additional_public_source_urls": [
@@ -5182,7 +5427,7 @@
           "public_source_urls": [
             "https://github.com/huggingface/transformers/blob/v5.19.0/MIGRATION_GUIDE_V5.md"
           ],
-          "locator": "v5.19 MIGRATION_GUIDE lines341–355,365–394"
+          "locator": "v5.19 MIGRATION_GUIDE lines 341–355,365–394"
         }
       ],
       "additional_public_source_urls": [
@@ -5218,6 +5463,29 @@
       "method_status": "source-verified-retained",
       "source_references": [],
       "additional_public_source_urls": [],
+      "shared_source_references": []
+    },
+    {
+      "id": "plumed-collective-variable-audit",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/s41592-019-0506-8"
+          ],
+          "locator": "PLUMED-NEST reproducibility standards for CV definitions, units and convergence checks."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1016/j.cpc.2013.09.018"
+          ],
+          "locator": "PLUMED 2 WHOLEMOLECULES PBC wrapping, METAD syntax and default nm/ps/kJ/mol units."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1038/s41592-019-0506-8",
+        "https://doi.org/10.1016/j.cpc.2013.09.018"
+      ],
       "shared_source_references": []
     },
     {
@@ -5448,7 +5716,7 @@
           "public_source_urls": [
             "https://arxiv.org/pdf/2107.07511"
           ],
-          "locator": "§1.1 PDFp4 web86–105;AppendixD pp50–51 web2553–2603"
+          "locator": "§1.1 PDFp4 web86–105;AppendixD pp 50–51 web2553–2603"
         },
         {
           "public_source_urls": [
@@ -5500,13 +5768,13 @@
           "public_source_urls": [
             "https://arxiv.org/html/2006.11239v2"
           ],
-          "locator": "§2 equations2–4, web lines66–79"
+          "locator": "§2 equations2–4, web lines 66–79"
         },
         {
           "public_source_urls": [
             "https://arxiv.org/html/2210.01776v2"
           ],
-          "locator": "§§4.1–4.4 web lines116–170"
+          "locator": "§§4.1–4.4 web lines 116–170"
         }
       ],
       "additional_public_source_urls": [
@@ -5562,11 +5830,6 @@
           "public_source_urls": [
             "https://github.com/prody/ProDy/blob/v2.6.1/prody/dynamics/anm.py"
           ]
-        },
-        {
-          "public_source_urls": [
-            "https://github.com/prody/ProDy/blob/v2.6.1/prody/dynamics/anm.py"
-          ]
         }
       ],
       "additional_public_source_urls": [
@@ -5598,7 +5861,7 @@
           "public_source_urls": [
             "https://doi.org/10.1038/s41586-023-06328-6"
           ],
-          "locator": "Methods: The cDNA display proteolysis method; Analysis of Bayesian confidence intervals; Data quality; Fig6 and epistasis text"
+          "locator": "Methods: The cDNA display proteolysis method; Analysis of Bayesian confidence intervals; Data quality; Fig 6 and epistasis text"
         },
         {
           "public_source_urls": [
@@ -5646,13 +5909,13 @@
           "public_source_urls": [
             "https://www.mdpi.com/2076-3417/10/17/5918"
           ],
-          "locator": "Sadat/Joye2020 actual Introduction176–194, MaterialsMethods2.2–2.5 lines202–221: matched aqueous samples, ATR versus FT-Raman, excitation/power/resolution, normalization, baseline and model assignments"
+          "locator": "Sadat/Joye2020 actual Introduction176–194, MaterialsMethods2.2–2.5 lines 202–221: matched aqueous samples, ATR versus FT-Raman, excitation/power/resolution, normalization, baseline and model assignments"
         },
         {
           "public_source_urls": [
             "https://www.mdpi.com/2076-3417/10/17/5918"
           ],
-          "locator": "Sadat/Joye2020 actual Introduction176–194, MaterialsMethods2.2–2.5 lines202–221: matched aqueous samples, ATR versus FT-Raman, excitation/power/resolution, normalization, baseline and model assignments"
+          "locator": "Sadat/Joye2020 actual Introduction176–194, MaterialsMethods2.2–2.5 lines 202–221: matched aqueous samples, ATR versus FT-Raman, excitation/power/resolution, normalization, baseline and model assignments"
         }
       ],
       "additional_public_source_urls": [
@@ -5690,6 +5953,29 @@
       "method_status": "source-verified-retained",
       "source_references": [],
       "additional_public_source_urls": [],
+      "shared_source_references": []
+    },
+    {
+      "id": "protein-mutation-ddg-curation-and-evaluation",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1093/bioinformatics/bty348"
+          ],
+          "locator": "Direct-reverse antisymmetry metrics r_d-r and bias <delta> for mutation ddG predictors."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1093/nar/gkaa981"
+          ],
+          "locator": "Experimental ddG sign conventions, pH/temperature conditions and duplicate curation."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1093/bioinformatics/bty348",
+        "https://doi.org/10.1093/nar/gkaa981"
+      ],
       "shared_source_references": []
     },
     {
@@ -5755,7 +6041,7 @@
           "public_source_urls": [
             "https://livecomsjournal.org/index.php/livecoms/article/download/v4i1e1497/1399/5059"
           ],
-          "locator": "published2022 v1.0 §5.1.1, pp14–16, lines1058–1159"
+          "locator": "published2022 v1.0 §5.1.1, pp 14–16, lines 1058–1159"
         }
       ],
       "additional_public_source_urls": [
@@ -5822,7 +6108,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/schrodinger/pymol-open-source/master/modules/pymol/invocation.py"
           ],
-          "locator": "helptext1 lines40,56,69"
+          "locator": "helptext1 lines 40,56,69"
         }
       ],
       "additional_public_source_urls": [
@@ -5838,7 +6124,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/RosettaCommons/PyRosetta.notebooks/master/notebooks/02.02-Working-with-Pose-Residues.ipynb"
           ],
-          "locator": "Working with Pose residues cells init,Pose counts,§Exercise2/PDBInfo,web lines23–35,64–94,180–271"
+          "locator": "Working with Pose residues cells init,Pose counts,§Exercise2/PDBInfo,web lines 23–35,64–94,180–271"
         },
         {
           "public_source_urls": [
@@ -5887,7 +6173,7 @@
           "public_source_urls": [
             "https://nakatamaho.riken.jp/pubchemqc.riken.jp/b3lyp_pm6_datasets.html"
           ],
-          "locator": "Official B3LYP//PM6 dataset page9–22,35–44,104–112: releases/subsets and unconvergedSCF1.0.0→1.0.1 removal"
+          "locator": "Official B3LYP//PM6 dataset page 9–22,35–44,104–112: releases/subsets and unconvergedSCF1.0.0→1.0.1 removal"
         },
         {
           "public_source_urls": [
@@ -5961,7 +6247,7 @@
             "https://www.faccts.de/docs/orca/6.1/manual/contents/structurereactivity/irc.html",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631"
           ],
-          "locator": "Hu/Yang2008 primaryAAM text1184–1224 reactionfreeenergy/rate;1321–1341 paths/coordinates/NEB/IRC;1471–1532 QM/MM-FE PES alternatingminimization;1567–1642 sequentialQM/MM-MFEP environmentensembleMD/optimization. TextoriginalSHA70bf320438af6d7e480a6caf75a4efca1f7bbc41055800f42485e9210d922602. | §4.3.1/4.3.2 lines184–205/225–235/304–308: firstordersaddle/one negative Hessianmode, confirm relevantimaginarymode; constrainedscanisinitialguessnotTSproof. | §4.4 lines181–184 IRCconnectivity and§4.4.1 lines245–251 samemethod/basis and forward/backwardpaths. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
+          "locator": "Hu/Yang2008 primaryAAM text1184–1224 reactionfreeenergy/rate;1321–1341 paths/coordinates/NEB/IRC;1471–1532 QM/MM-FE PES alternatingminimization;1567–1642 sequentialQM/MM-MFEP environmentensembleMD/optimization. TextoriginalSHA70bf320438af6d7e480a6caf75a4efca1f7bbc41055800f42485e9210d922602. | §4.3.1/4.3.2 lines 184–205/225–235/304–308: firstordersaddle/one negative Hessianmode, confirm relevantimaginarymode; constrainedscanisinitialguessnotTSproof. | §4.4 lines 181–184 IRCconnectivity and§4.4.1 lines 245–251 samemethod/basis and forward/backwardpaths. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
         },
         {
           "public_source_urls": [
@@ -6236,7 +6522,7 @@
           "public_source_urls": [
             "https://files.pythonhosted.org/packages/17/ea/30d51c7fd0edccf4c5e860a6e88f1f6f4d3bd141180a8caf7a57450c3c21/decoupler-1.8.0-py3-none-any.whl"
           ],
-          "locator": "Archived decoupler1.8.0 method_ulm.py17–60 and65–126: centered covariance/std, t statistic, df=features−2, two-sided gene-fit p and API"
+          "locator": "Archived decoupler1.8.0 method_ulm.py17–60 and 65–126: centered covariance/std, t statistic, df=features−2, two-sided gene-fit p and API"
         },
         {
           "public_source_urls": [
@@ -6319,31 +6605,31 @@
           "public_source_urls": [
             "https://journals.iucr.org/d/issues/2017/09/00/jc5010/index.html"
           ],
-          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq4 and error/residual/CorMap202–235; Table5 adjustable parameters358–362"
+          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq 4 and error/residual/CorMap202–235; Table 5 adjustable parameters358–362"
         },
         {
           "public_source_urls": [
             "https://journals.iucr.org/d/issues/2017/09/00/jc5010/index.html"
           ],
-          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq4 and error/residual/CorMap202–235; Table5 adjustable parameters358–362"
+          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq 4 and error/residual/CorMap202–235; Table 5 adjustable parameters358–362"
         },
         {
           "public_source_urls": [
             "https://journals.iucr.org/d/issues/2017/09/00/jc5010/index.html"
           ],
-          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq4 and error/residual/CorMap202–235; Table5 adjustable parameters358–362"
+          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq 4 and error/residual/CorMap202–235; Table 5 adjustable parameters358–362"
         },
         {
           "public_source_urls": [
             "https://journals.iucr.org/d/issues/2017/09/00/jc5010/index.html"
           ],
-          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq4 and error/residual/CorMap202–235; Table5 adjustable parameters358–362"
+          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq 4 and error/residual/CorMap202–235; Table 5 adjustable parameters358–362"
         },
         {
           "public_source_urls": [
             "https://journals.iucr.org/d/issues/2017/09/00/jc5010/index.html"
           ],
-          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq4 and error/residual/CorMap202–235; Table5 adjustable parameters358–362"
+          "locator": "2017 guidelines §§2.1–2.4: sample/background/acquisition; Guinier/P(r)119–128; structure ambiguity/mixtures180–201; Eq 4 and error/residual/CorMap202–235; Table 5 adjustable parameters358–362"
         },
         {
           "public_source_urls": [
@@ -6394,7 +6680,7 @@
           "public_source_urls": [
             "https://numpy.org/doc/2.0/numpy_2_0_migration_guide.html"
           ],
-          "locator": "Migration35–64 and239–250"
+          "locator": "Migration35–64 and 239–250"
         }
       ],
       "additional_public_source_urls": [
@@ -6408,6 +6694,29 @@
       "method_status": "source-verified-retained",
       "source_references": [],
       "additional_public_source_urls": [],
+      "shared_source_references": []
+    },
+    {
+      "id": "scientific-dataset-curation-and-provenance",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/sdata.2016.18"
+          ],
+          "locator": "Provenance tracking, persistent identifiers and machine-actionable dataset metadata."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1371/journal.pcbi.1008984"
+          ],
+          "locator": "Spreadsheet auto-conversion of gene symbols and string-first parsing safeguards."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1038/sdata.2016.18",
+        "https://doi.org/10.1371/journal.pcbi.1008984"
+      ],
       "shared_source_references": []
     },
     {
@@ -6471,25 +6780,25 @@
           "public_source_urls": [
             "https://cmi.hms.harvard.edu/sites/g/files/omnuum4016/files/2025-03/CMI%20SEC-MALS%20Getting%20Started%20Guide.pdf"
           ],
-          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp1–2 physical readouts/Rg limits; pp6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
+          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp 1–2 physical readouts/Rg limits; pp 6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
         },
         {
           "public_source_urls": [
             "https://www.nist.gov/system/files/documents/2023/08/31/SEC_Protocol_26082023.pdf"
           ],
-          "locator": "NIST2023 SEC protocol PDFpp1–3 scope/blank/standard/UVarea/Mw and pp5–6 MALS normalization/alignment/broadening/baselines and drift"
+          "locator": "NIST2023 SEC protocol PDFpp1–3 scope/blank/standard/UVarea/Mw and pp 5–6 MALS normalization/alignment/broadening/baselines and drift"
         },
         {
           "public_source_urls": [
             "https://cmi.hms.harvard.edu/sites/g/files/omnuum4016/files/2025-03/CMI%20SEC-MALS%20Getting%20Started%20Guide.pdf"
           ],
-          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp1–2 physical readouts/Rg limits; pp6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
+          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp 1–2 physical readouts/Rg limits; pp 6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
         },
         {
           "public_source_urls": [
             "https://cmi.hms.harvard.edu/sites/g/files/omnuum4016/files/2025-03/CMI%20SEC-MALS%20Getting%20Started%20Guide.pdf"
           ],
-          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp1–2 physical readouts/Rg limits; pp6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
+          "locator": "Harvard CMI SEC-MALS Getting Started Guide pp 1–2 physical readouts/Rg limits; pp 6–9 concentration/dn/dc/extinction, sample/control sequence, detector/baseline/peak review and control-only calibration"
         }
       ],
       "additional_public_source_urls": [
@@ -6531,14 +6840,14 @@
           "public_source_urls": [
             "https://ambermd.org/doc12/Amber26.pdf"
           ],
-          "locator": "Amber26 ch6 pp90–93 PB dielectric/radii/grid; ch27 pp555–559 icfe/clambda/logdvdl; ch40 pp952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp434–438 restart/dynamics reused."
+          "locator": "Amber26 ch 6 pp 90–93 PB dielectric/radii/grid; ch 27 pp 555–559 icfe/clambda/logdvdl; ch 40 pp 952–963 MMPBSA settings/protocol/entropy/decomposition. First-batch pp 434–438 restart/dynamics reused."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -6546,7 +6855,7 @@
             "https://github.com/choderalab/pymbar/blob/4.0.3/pymbar/other_estimators.py",
             "https://arxiv.org/pdf/cond-mat/9901352"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines 100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq 3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq 8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
         },
         {
           "public_source_urls": [
@@ -6554,19 +6863,14 @@
             "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp 16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://github.com/choderalab/pymbar/tree/4.0.3",
             "https://github.com/choderalab/pymbar/releases"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
-        },
-        {
-          "public_source_urls": [
-            "https://doi.org/10.33011/livecoms.1.1.5067"
-          ]
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
         },
         {
           "public_source_urls": [
@@ -6577,7 +6881,7 @@
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -6585,7 +6889,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -6611,26 +6915,20 @@
             "https://docs.openfe.org/en/latest/guide/results/simulation_health.html",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631"
           ],
-          "locator": "OpenFE simulation-health diagnostics275–312 and427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
+          "locator": "OpenFE simulation-health diagnostics275–312 and 427–470; overlapping/independent-repeat/structural checks, threshold heuristics. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods."
         },
         {
           "public_source_urls": [
             "https://github.com/sboresch/abfe_restraints",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "Author notebook export entire6KB, §II r² andsin Jacobians/finite torsion andRRHO, §III −RTln(8π²V0/Z) and1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
-        },
-        {
-          "public_source_urls": [
-            "https://github.com/sboresch/abfe_restraints",
-            "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
-          ]
+          "locator": "Author notebook export entire 6 KB, §II r² and sin Jacobians/finite torsion and RRHO, §III −RTln(8π²V0/Z) and 1660Å³; coefficient k corresponds to K/2. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -6638,14 +6936,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
-        },
-        {
-          "public_source_urls": [
-            "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
-            "https://doi.org/10.1021/acs.jcim.0c00900",
-            "https://www.lehman.edu/faculty/tkurtzman/pdfs/simulating_water.pdf"
-          ]
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         },
         {
           "public_source_urls": [
@@ -6665,7 +6956,7 @@
             "https://github.com/choderalab/pymbar/blob/4.0.3/pymbar/other_estimators.py",
             "https://arxiv.org/pdf/cond-mat/9901352"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | bar_zero count-correction and nativework signs lines 100–141; APIother_estimators.bar resultdictionary and work/vector lengths. | ActualPDFpp1–2 Introduction and§II Eq 3/5: endpoint equilibriumstarts, time-reversed protocols and microscopically reversible dynamics, constant-temperaturework relation.; additionally actual Crooks §II Eq 8 NPT bath/work accounting and §III Eqs9–11 equilibrium endpoint/start ensembles and finite-time work relation (arXiv PDFpp3–4)."
         },
         {
           "public_source_urls": [
@@ -6673,20 +6964,20 @@
             "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | DOI7b00564 PDFpp14–15 Estimating Sampling Errors/Analysis and Convergence, pp 16–17 assay Ki/IC50 limits; text855–934,978–1013. | PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
             "https://github.com/choderalab/pymbar/tree/4.0.3",
             "https://github.com/choderalab/pymbar/releases"
           ],
-          "locator": "Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
+          "locator": "Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read. | 4.1.0 bugfix bullets subsample_correlated_data/index and bootstrap deterministic;4.2.0 PYMBAR_DISABLE_JAX runtime option."
         },
         {
           "public_source_urls": [
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388617"
           ],
-          "locator": "PMC8388617 §§6–7 lines1989–2048 chemistry/water; restraint/standard-state lines2320–2427; charge/path lines2430–2499; §8.5 overlap lines4316–4407."
+          "locator": "PMC8388617 §§6–7 lines 1989–2048 chemistry/water; restraint/standard-state lines 2320–2427; charge/path lines 2430–2499; §8.5 overlap lines 4316–4407."
         },
         {
           "public_source_urls": [
@@ -6694,14 +6985,7 @@
             "https://pmc.ncbi.nlm.nih.gov/articles/PMC4420631",
             "https://github.com/choderalab/pymbar/tree/4.0.3"
           ],
-          "locator": "DOI00022 §3.3 lines1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
-        },
-        {
-          "public_source_urls": [
-            "https://pubs.acs.org/doi/10.1021/acs.jcim.7b00564",
-            "https://doi.org/10.1021/acs.jcim.0c00900",
-            "https://www.lehman.edu/faculty/tkurtzman/pdfs/simulating_water.pdf"
-          ]
+          "locator": "DOI00022 §3.3 lines 1251–1297 early-bridge/overlap failure and unresolved conformational convergence. | PMC4420631 §§2.3–3.3 lines 1433–1588 estimator/quadrature/correlation/cumulative/overlap methods. | Constructor u_kn/N_k lines 114–180/229–263; origin-stratified bootstrap416–434; official4.0.3API Delta_f and timeseries returns read."
         }
       ],
       "additional_public_source_urls": [
@@ -6912,7 +7196,7 @@
           "public_source_urls": [
             "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/20737/Mitchell_2020_ADMET_Three_CC.pdf"
           ],
-          "locator": "Data preparation physical webline44; model selection line142, original article pp217–220"
+          "locator": "Data preparation physical webline44; model selection line 142, original article pp 217–220"
         }
       ],
       "additional_public_source_urls": [
@@ -6928,13 +7212,13 @@
           "public_source_urls": [
             "https://www.sasbdb.org/help/"
           ],
-          "locator": "Official SASBDB Help lines12–85: units, sample search, residuals, models and downloaded error columns"
+          "locator": "Official SASBDB Help lines 12–85: units, sample search, residuals, models and downloaded error columns"
         },
         {
           "public_source_urls": [
             "https://academic.oup.com/nar/advance-article/doi/10.1093/nar/gkag1048/9002499"
           ],
-          "locator": "PED2027 publication header858–880, Introduction895–913, experimental vs predicted collections915–927 and937–942, controlled vocabulary952–979"
+          "locator": "PED2027 publication header858–880, Introduction895–913, experimental vs predicted collections915–927 and 937–942, controlled vocabulary952–979"
         },
         {
           "public_source_urls": [
@@ -6958,7 +7242,7 @@
           "public_source_urls": [
             "https://doi.org/10.1038/s41597-026-07984-9"
           ],
-          "locator": "OriginalpublisherPDFpp2–4 Methodsannealing/ssbias/removal/50ns/last30ns100frames, descriptorsprobe/atomSASA and6chloroformpeptideNOE/RMSDvalidation; p3NOEformulaandselectiveSASAvisuallychecked."
+          "locator": "OriginalpublisherPDFpp2–4 Methodsannealing/ssbias/removal/50 ns/last30ns100 frames, descriptorsprobe/atomSASA and 6chloroformpeptideNOE/RMSDvalidation; p3NOEformulaandselectiveSASAvisuallychecked."
         },
         {
           "public_source_urls": [
@@ -6996,7 +7280,7 @@
           "public_source_urls": [
             "https://doi.org/10.1016/j.drudis.2017.07.016"
           ],
-          "locator": "Folmer2018 counterpoint PDFpp1–2 rate/affinity definitions; p5 lines286–327 protein turnover, on-rate/PK and rebinding limitations"
+          "locator": "Folmer2018 counterpoint PDFpp1–2 rate/affinity definitions; p5 lines 286–327 protein turnover, on-rate/PK and rebinding limitations"
         },
         {
           "public_source_urls": [
@@ -7008,7 +7292,7 @@
           "public_source_urls": [
             "https://doi.org/10.1038/nrd.2015.18"
           ],
-          "locator": "Copeland2016 retrospective PDFp8 lines508–524: broader occupancy/PK model needs and applicability, not universally calibrated efficacy"
+          "locator": "Copeland2016 retrospective PDFp8 lines 508–524: broader occupancy/PK model needs and applicability, not universally calibrated efficacy"
         }
       ],
       "additional_public_source_urls": [
@@ -7049,6 +7333,29 @@
       "shared_source_references": []
     },
     {
+      "id": "structure-quality-molprobity-audit",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1002/pro.3330"
+          ],
+          "locator": "All-atom Clashscore, MolProbity score, Ramachandran, rotamer and C-beta deviation thresholds."
+        },
+        {
+          "public_source_urls": [
+            "https://doi.org/10.1038/s41592-022-01585-1"
+          ],
+          "locator": "Universal TM-score normalization and RMSD structural comparison conventions."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://doi.org/10.1002/pro.3330",
+        "https://doi.org/10.1038/s41592-022-01585-1"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "structure-selection-provenance-audit",
       "method_status": "source-verified-retained",
       "source_references": [],
@@ -7070,7 +7377,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/MolecularAI/aizynthfinder/v4.4.1/aizynthfinder/analysis/tree_analysis.py"
           ],
-          "locator": "tree statistics lines216–228,267–295;_collect_top_items300–322;_top_ranked_join373–377"
+          "locator": "tree statistics lines 216–228,267–295;_collect_top_items300–322;_top_ranked_join373–377"
         }
       ],
       "additional_public_source_urls": [
@@ -7121,7 +7428,7 @@
           "public_source_urls": [
             "https://manual.gromacs.org/documentation/2025.1/reference-manual/algorithms/replica-exchange.html"
           ],
-          "locator": "Replica exchange Eq132 and following velocity/pair paragraphs"
+          "locator": "Replica exchange Eq 132 and following velocity/pair paragraphs"
         },
         {
           "public_source_urls": [
@@ -7145,7 +7452,7 @@
           "public_source_urls": [
             "https://github.com/choderalab/openmmtools/releases/tag/0.27.1"
           ],
-          "locator": "Release lines145–151"
+          "locator": "Release lines 145–151"
         }
       ],
       "additional_public_source_urls": [
@@ -7474,6 +7781,22 @@
       "shared_source_references": []
     },
     {
+      "id": "txgemma-therapeutic-property-triage",
+      "method_status": "source-verified-retained",
+      "source_references": [
+        {
+          "public_source_urls": [
+            "https://arxiv.org/abs/2504.06196"
+          ],
+          "locator": "TxGemma 2B/9B/27B Predict and Chat variants, TDC prompt formatting and HAI-DEF weight terms."
+        }
+      ],
+      "additional_public_source_urls": [
+        "https://arxiv.org/abs/2504.06196"
+      ],
+      "shared_source_references": []
+    },
+    {
       "id": "typed-interaction-complex-networks",
       "method_status": "source-verified-retained",
       "source_references": [
@@ -7493,7 +7816,7 @@
           "public_source_urls": [
             "https://doi.org/10.1093/nar/gkae1085"
           ],
-          "locator": "Previously actually read ComplexPortal2025 source53/119–169/179–197/233 and Table3; original2022a3b151...205–219/259–265/333–342 composition/stoichiometry/mixedspecies/ComplexTab"
+          "locator": "Previously actually read ComplexPortal2025 source53/119–169/179–197/233 and Table 3; original2022a3b151...205–219/259–265/333–342 composition/stoichiometry/mixedspecies/ComplexTab"
         },
         {
           "public_source_urls": [
@@ -7558,19 +7881,19 @@
           "public_source_urls": [
             "https://proceedings.neurips.cc/paper_files/paper/2023/file/cac723e5ff29f65e3fcbb0739ae91bee-Paper-Datasets_and_Benchmarks.pdf"
           ],
-          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp28–30 AppendixA2/A3; §3.1 indels PDFp5; hash a3b08cc4..."
+          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp 28–30 AppendixA2/A 3; §3.1 indels PDFp5; hash a 3b08cc4..."
         },
         {
           "public_source_urls": [
             "https://proceedings.neurips.cc/paper_files/paper/2023/file/cac723e5ff29f65e3fcbb0739ae91bee-Paper-Datasets_and_Benchmarks.pdf"
           ],
-          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp28–30 AppendixA2/A3; §3.1 indels PDFp5; hash a3b08cc4..."
+          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp 28–30 AppendixA2/A 3; §3.1 indels PDFp5; hash a 3b08cc4..."
         },
         {
           "public_source_urls": [
             "https://proceedings.neurips.cc/paper_files/paper/2023/file/cac723e5ff29f65e3fcbb0739ae91bee-Paper-Datasets_and_Benchmarks.pdf"
           ],
-          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp28–30 AppendixA2/A3; §3.1 indels PDFp5; hash a3b08cc4..."
+          "locator": "Actual served49pp; PDFpp5–7 §§3.2–4; pp 28–30 AppendixA2/A 3; §3.1 indels PDFp5; hash a 3b08cc4..."
         }
       ],
       "additional_public_source_urls": [
@@ -7592,7 +7915,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/forlilab/Meeko/develop/docs/source/export_usage.rst"
           ],
-          "locator": "Exporting docking results lines3–28; CLI34–62; Python68–97"
+          "locator": "Exporting docking results lines 3–28; CLI34–62; Python68–97"
         }
       ],
       "additional_public_source_urls": [
@@ -7608,7 +7931,7 @@
           "public_source_urls": [
             "https://raw.githubusercontent.com/forlilab/Meeko/develop/docs/source/export_usage.rst"
           ],
-          "locator": "Exporting docking results lines3–28; CLI34–62; Python68–97"
+          "locator": "Exporting docking results lines 3–28; CLI34–62; Python68–97"
         }
       ],
       "additional_public_source_urls": [
@@ -7639,7 +7962,7 @@
             "https://doi.org/10.1021/acs.jctc.1c01154",
             "https://westpa.readthedocs.io/en/stable/users_guide/west/analysis.html"
           ],
-          "locator": "Russo2022primaryauthorPDF§2 lines97–133 weightconservation/recycling;§4.1 lines494–504 trialuncertainty;§4.3 lines616–624 stationaryHillrelation; featurecounts notindependentsamples. | Official2022.16analysis241–258 assignments/colorhistory,325–375 nativeflux/cumulativeconvergence pipeline; no new WESTPArun."
+          "locator": "Russo2022primaryauthorPDF§2 lines 97–133 weightconservation/recycling;§4.1 lines 494–504 trialuncertainty;§4.3 lines 616–624 stationaryHillrelation; featurecounts notindependentsamples. | Official2022.16analysis241–258 assignments/colorhistory,325–375 nativeflux/cumulativeconvergence pipeline; no new WESTPArun."
         },
         {
           "public_source_urls": [

@@ -70,6 +70,15 @@
       ]
     },
     {
+      "skill_id": "afdb-alphamissense-api-lookup",
+      "source_ids": [
+        "ref-d9370520f68f569e6a5d",
+        "ref-fde6a159f83b8fd8cebe"
+      ],
+      "citation_file": "citations/by-skill/afdb-alphamissense-api-lookup.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "afdb-confidence-review",
       "source_ids": [
         "ref-910c1c33493e3a0a02a3"
@@ -177,6 +186,14 @@
           "role": "background/implementation-reference"
         }
       ]
+    },
+    {
+      "skill_id": "alphagenome-regulatory-variant-review",
+      "source_ids": [
+        "ref-01cdafccc794deed0d48"
+      ],
+      "citation_file": "citations/by-skill/alphagenome-regulatory-variant-review.md",
+      "citation_status": "references_assigned"
     },
     {
       "skill_id": "amber-constant-ph-validation",
@@ -508,6 +525,15 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "biophysics-database-api-lookup",
+      "source_ids": [
+        "ref-9177eca180e0e403c9e2",
+        "ref-501176f3ad8b19a79393"
+      ],
+      "citation_file": "citations/by-skill/biophysics-database-api-lookup.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "biopython-fasta-mapping",
       "source_ids": [
         "ref-0ad22c400661906045f0",
@@ -698,6 +724,14 @@
           "role": "background/implementation-reference"
         }
       ]
+    },
+    {
+      "skill_id": "cellgemma-single-cell-perturbation",
+      "source_ids": [
+        "ref-ce12d6ce94ea0b1fcd82"
+      ],
+      "citation_file": "citations/by-skill/cellgemma-single-cell-perturbation.md",
+      "citation_status": "references_assigned"
     },
     {
       "skill_id": "cellular-drug-response-evidence",
@@ -948,6 +982,16 @@
         "ref-8cac68bc2da8b5cba80d"
       ],
       "citation_file": "citations/by-skill/continuum-electrostatics-energy-review.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "continuum-pka-propka-delphi-review",
+      "source_ids": [
+        "ref-fc3dd8bd5873caeebe7f",
+        "ref-cc3bec30333775dea550",
+        "ref-78775031dd73582a17ea"
+      ],
+      "citation_file": "citations/by-skill/continuum-pka-propka-delphi-review.md",
       "citation_status": "references_assigned"
     },
     {
@@ -1442,6 +1486,15 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "experimental-and-statistical-rigor-audit",
+      "source_ids": [
+        "ref-37d07689c3232db567f1",
+        "ref-cfc6874f399e1634bb2b"
+      ],
+      "citation_file": "citations/by-skill/experimental-and-statistical-rigor-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "experimental-ensemble-backcalculation",
       "source_ids": [
         "ref-9d1492fcf05101bdbf2a",
@@ -1507,6 +1560,14 @@
       "source_ids": [],
       "citation_file": "citations/by-skill/fluorescence-anisotropy-binding.md",
       "citation_status": "citationcoverageincomplete"
+    },
+    {
+      "skill_id": "foldseek-structural-homology-search",
+      "source_ids": [
+        "ref-33ce3249940d2762e799"
+      ],
+      "citation_file": "citations/by-skill/foldseek-structural-homology-search.md",
+      "citation_status": "references_assigned"
     },
     {
       "skill_id": "force-energy-gradient-validation",
@@ -1594,6 +1655,14 @@
         "ref-9289789a1cf3631d796c"
       ],
       "citation_file": "citations/by-skill/glycan-connectivity-curation.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "gnina-ml-docking-vs-physics-audit",
+      "source_ids": [
+        "ref-f5afba64f741fef6eed5"
+      ],
+      "citation_file": "citations/by-skill/gnina-ml-docking-vs-physics-audit.md",
       "citation_status": "references_assigned"
     },
     {
@@ -1937,6 +2006,15 @@
       ]
     },
     {
+      "skill_id": "literature-and-citation-verification",
+      "source_ids": [
+        "ref-0b4d2d42f1d5540ce58c",
+        "ref-d0f5de2a1647debee000"
+      ],
+      "citation_file": "citations/by-skill/literature-and-citation-verification.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "markov-state-kinetic-validation",
       "source_ids": [
         "ref-5413650070b7118613df",
@@ -2200,6 +2278,14 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "msa-generation-mmseqs2-colabfold",
+      "source_ids": [
+        "ref-c377f2a21fc103ad7bcd"
+      ],
+      "citation_file": "citations/by-skill/msa-generation-mmseqs2-colabfold.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "msa-query-provenance",
       "source_ids": [
         "ref-14cc6dec9bdcee72e7ab",
@@ -2380,6 +2466,14 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "numerical-reproducibility-and-failure-triage",
+      "source_ids": [
+        "ref-77afe90240c976a703c5"
+      ],
+      "citation_file": "citations/by-skill/numerical-reproducibility-and-failure-triage.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "openfold-prediction-workflow",
       "source_ids": [
         "ref-523f87e4bea200e5bcf0"
@@ -2403,6 +2497,24 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "openmm-minimization-equilibration",
+      "source_ids": [
+        "ref-ed95b224afc40db33c45",
+        "ref-7433ab6233e8c674f0e0"
+      ],
+      "citation_file": "citations/by-skill/openmm-minimization-equilibration.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "openmm-production",
+      "source_ids": [
+        "ref-ed95b224afc40db33c45",
+        "ref-7433ab6233e8c674f0e0"
+      ],
+      "citation_file": "citations/by-skill/openmm-production.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "openmm-restart",
       "source_ids": [
         "ref-d311bb3090faeb4b83b5"
@@ -2416,6 +2528,15 @@
           "role": "background/implementation-reference"
         }
       ]
+    },
+    {
+      "skill_id": "openmm-system-preparation",
+      "source_ids": [
+        "ref-ed95b224afc40db33c45",
+        "ref-fa0c3738986fd2a45040"
+      ],
+      "citation_file": "citations/by-skill/openmm-system-preparation.md",
+      "citation_status": "references_assigned"
     },
     {
       "skill_id": "orthology-aware-function-transfer",
@@ -2860,6 +2981,15 @@
       ]
     },
     {
+      "skill_id": "plumed-collective-variable-audit",
+      "source_ids": [
+        "ref-8399f48dee99aa05d5d5",
+        "ref-63f157b638ccd2e55f70"
+      ],
+      "citation_file": "citations/by-skill/plumed-collective-variable-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "pocket-cavity-geometry",
       "source_ids": [],
       "citation_file": "citations/by-skill/pocket-cavity-geometry.md",
@@ -3185,6 +3315,15 @@
         "ref-d5fe27321ed43133ae0b"
       ],
       "citation_file": "citations/by-skill/protein-model-selection.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "protein-mutation-ddg-curation-and-evaluation",
+      "source_ids": [
+        "ref-33ca91c91965951306ab",
+        "ref-8e33bfd0604b7a14176f"
+      ],
+      "citation_file": "citations/by-skill/protein-mutation-ddg-curation-and-evaluation.md",
       "citation_status": "references_assigned"
     },
     {
@@ -3770,6 +3909,15 @@
       "citation_status": "bibliography_not_required"
     },
     {
+      "skill_id": "scientific-dataset-curation-and-provenance",
+      "source_ids": [
+        "ref-cb987100420ac0dcf527",
+        "ref-81dc3ce45750e29c5e23"
+      ],
+      "citation_file": "citations/by-skill/scientific-dataset-curation-and-provenance.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "scientific-fit-identifiability",
       "source_ids": [
         "ref-07106bad501a2944dea4",
@@ -4173,6 +4321,15 @@
       "citation_status": "references_assigned"
     },
     {
+      "skill_id": "structure-quality-molprobity-audit",
+      "source_ids": [
+        "ref-fd84b0ed0075a6c5aa2a",
+        "ref-cf0d4ebd72eaffc34e7f"
+      ],
+      "citation_file": "citations/by-skill/structure-quality-molprobity-audit.md",
+      "citation_status": "references_assigned"
+    },
+    {
       "skill_id": "structure-selection-provenance-audit",
       "source_ids": [],
       "citation_file": "citations/by-skill/structure-selection-provenance-audit.md",
@@ -4398,6 +4555,14 @@
         "ref-ed1107fb1c26b84f598e"
       ],
       "citation_file": "citations/by-skill/tranception-model-basics.md",
+      "citation_status": "references_assigned"
+    },
+    {
+      "skill_id": "txgemma-therapeutic-property-triage",
+      "source_ids": [
+        "ref-ddff06918d44bcbd0283"
+      ],
+      "citation_file": "citations/by-skill/txgemma-therapeutic-property-triage.md",
       "citation_status": "references_assigned"
     },
     {

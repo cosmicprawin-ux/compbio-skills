@@ -14,10 +14,8 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 ## Additional decision checks
 
-- For coordinate/energy interoperability beyond a vacuum ligand, read [public source metadata](../../../../citations/by-skill/force-energy-gradient-validation.md). At identical coordinates match nonbonded conventions, exclusions, 1-4 scaling, constraints, periodic settings and precision before comparing engines.
+- For coordinate/energy interoperability beyond a vacuum ligand: At identical coordinates match nonbonded conventions, exclusions, 1-4 scaling, constraints, periodic settings and precision before comparing engines.
 
 These checks preserve the original native/evidence scope.
-
-Source materials and tools retain their own rights.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/force-energy-gradient-validation.md)

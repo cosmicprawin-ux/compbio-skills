@@ -9,7 +9,9 @@ Use when integrating physical interactions, directed signaling, TF regulation, l
 
 ## Required inputs
 
-Each node needs a nonblank stable identifier, identifier namespace, organism and entity kind. Each edge needs source/target identifiers, relation type, direction semantics, sign when meaningful, evidence source and original experimental/citation lineage, version, condition and whether the edge is observed, curated, predicted or inferred. Keep isoform and PTM resolution explicit. A complex requires its own identity, member list, membership provenance and stoichiometry when known. Unknown stoichiometry remains unknown rather than becoming one.
+Each node needs a nonblank stable identifier, identifier namespace, organism and entity kind. Each edge needs source/target identifiers, relation type, direction semantics, sign when meaningful, evidence source and original experimental/citation lineage, version, condition and whether the edge is observed, curated, predicted or inferred. Keep isoform and PTM resolution explicit.
+
+A complex requires its own identity, member list, membership provenance and stoichiometry when known. Unknown stoichiometry remains unknown rather than becoming one.
 
 ## Workflow
 
@@ -31,12 +33,7 @@ OmniPath and regulon collections integrate heterogeneous priors with resource-sp
 
 ## Saved references
 
-- [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md).
-- [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md).
-- [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md).
-- [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md).
-
-Source-derived claims and exact passage locators are in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md). Implementation interpretation is separated in [public source metadata](../../../../citations/by-skill/typed-interaction-complex-networks.md). The [execution profile](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/cellular-system-controls/SKILL.md) documents the limited checks.
+Source-derived claims and exact passage locators are in Implementation interpretation is separated in The [execution profile](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/cellular-system-controls/SKILL.md) documents the limited checks.
 
 Return both the evidence-preserving graph and any explicitly derived view, retaining contradictory signs and unknown stoichiometry. Native NetworkX checks establish graph representation and roundtrip mechanics; duplicate database citations do not add independent experiments and centrality/path algorithms do not establish causal biology.
 

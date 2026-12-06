@@ -29,10 +29,12 @@ Check whether context explains a transferable effect or identifies laboratories/
 
 Return a measurement audit, conversions/censoring ledger, concentration/equilibration qualification, split ledger and bounded model comparison. The earlier scalar contract checked metadata/numeric validity, not buffer chemistry, biological validity, active fraction or model accuracy.
 
-Use the separate execution package for reproducible artifact handling. [public source metadata](../../../../citations/by-skill/assay-aware-affinity-modeling.md) remain available; their limited smoke checks do not validate a new scientific prediction.
+Use the separate execution package for reproducible artifact handling.
 
 ## Portable execution
 
-Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence. These execution skills do not establish the scientific assumptions above.
+Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence.
+
+These execution skills do not establish the scientific assumptions above.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/assay-aware-affinity-modeling.md)

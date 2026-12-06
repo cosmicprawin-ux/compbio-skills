@@ -1,13 +1,13 @@
 # Molecular dynamics skills by task
 
-Choose among the 74 scientific MD skills by task. For general execution and optional Palmetto profiles, use the [Agent MD workflow map](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/MD_TASK_INDEX.md).
+Choose among the 78 scientific MD skills by task. For general execution and optional Palmetto profiles, use the [Agent MD workflow map](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/MD_TASK_INDEX.md).
 
 ## Prepare a system
 
 | Task | Scientific skills |
 | --- | --- |
 | Identify the engine and stage from existing files | [MD stage intake][md-stage-intake] |
-| Build an engine-specific system | [Amber system preparation][amber-system-preparation], [GROMACS system preparation][gromacs-system-preparation], or [NAMD system preparation][namd-system-preparation] |
+| Build an engine-specific system | [Amber system preparation][amber-system-preparation], [GROMACS system preparation][gromacs-system-preparation], or [NAMD system preparation][namd-system-preparation], or [OpenMM system preparation][openmm-system-preparation] |
 | Prepare a complete solvated complex with a ligand, cofactor, metal, or nonstandard residue | [Complete-complex parameter compatibility][complete-complex-parameter-compatibility] and [native preparation handoff][complex-preparation-native-handoff]. Add [metal-site intake][metal-site-parameterization-intake], [nonstandard residue parameters][nonstandard-residue-parameterization], or [covalent adduct topology][covalent-adduct-topology-handoff] as needed. |
 | Orient a membrane protein, build its bilayer, or assess initial relaxation | [Membrane orientation][membrane-protein-orientation-intake], [bilayer construction][membrane-protein-bilayer-construction], and [membrane relaxation][membrane-relaxation-equilibration-review] for their respective stages |
 | Build a coarse-grained system or check elastic network modes | [Martini preparation][martini-protein-preparation] for a mapped molecular system, or [elastic network modes][protein-elastic-network-modes] for the normal-mode task |
@@ -20,6 +20,7 @@ Choose among the 74 scientific MD skills by task. For general execution and opti
 | Minimize, equilibrate, or run production with Amber | [Minimization][amber-minimization], [equilibration][amber-equilibration], [production][amber-production] |
 | Minimize, equilibrate, or run production with GROMACS | [Minimization][gromacs-minimization], [equilibration][gromacs-equilibration], [production][gromacs-production] |
 | Minimize, equilibrate, or run production with NAMD | [Minimization][namd-minimization], [equilibration][namd-equilibration], [production][namd-production] |
+| Minimize, equilibrate, or run production with OpenMM | [Minimization and equilibration][openmm-minimization-equilibration], [production][openmm-production] |
 | Resume a run or add time | [MD stage intake][md-stage-intake] if the engine is unclear. Otherwise choose [Amber restart][amber-restart], [GROMACS continuation][gromacs-continuation], [NAMD restart][namd-restart], or [OpenMM restart][openmm-restart]. |
 | Run or continue an enhanced sampling or pulling protocol | [Constant-force SMD][constant-force-smd], [constant-velocity SMD][constant-velocity-smd], [temperature replica exchange][temperature-replica-exchange], [well-tempered metadynamics][well-tempered-metadynamics], or [GaMD staging and restart][gamd-staging-and-restart] |
 
@@ -39,7 +40,7 @@ Choose among the 74 scientific MD skills by task. For general execution and opti
 | --- | --- |
 | Set up or audit an alchemical binding cycle | [Alchemical setup][alchemical-free-energy-setup], [absolute-binding restraint checks][absolute-binding-restraint-validation], or [relative-binding cycle checks][relative-binding-cycle-validation] |
 | Audit BAR/MBAR, TI, solvation, or nonequilibrium work | [BAR/MBAR audit][free-energy-bar-audit], [Amber TI readback][amber-ti-output-review], [equilibrium solvation review][equilibrium-solvation-free-energy-review], or [nonequilibrium work audit][nonequilibrium-work-batch-audit] |
-| Analyze a PMF or infer membrane permeability | [Umbrella overlap and reweighting][umbrella-overlap-reweighting] for umbrella windows, [well-tempered metadynamics][well-tempered-metadynamics] for its bias history, or [membrane permeation PMF][membrane-permeation-pmf-interpretation] for conditional permeability |
+| Analyze a PMF or infer membrane permeability | [Umbrella overlap and reweighting][umbrella-overlap-reweighting] for umbrella windows, [well-tempered metadynamics][well-tempered-metadynamics] or [PLUMED collective-variable audit][plumed-collective-variable-audit] for bias history and convergence, or [membrane permeation PMF][membrane-permeation-pmf-interpretation] for conditional permeability |
 | Estimate endpoint binding energy or review PB/GB energies | [MM/PBSA and MM/GBSA review][endpoint-mmpbsa-mmgbsa-review] for endpoint binding, or [continuum electrostatics review][continuum-electrostatics-energy-review] for partner energies and grids |
 | Infer kinetics from trajectories, milestones, or weighted ensembles | [Trajectory kinetics checks][trajectory-kinetics-validation] and [Markov state model validation][markov-state-kinetic-validation] for lagged state data. Choose [milestoning][milestoning-kinetic-inference] for milestone statistics or [weighted-ensemble rates][weighted-ensemble-rate-analysis] for weighted flux and lineage. |
 | Review a QM/MM reaction path, reaction free energy, or rate | [Reaction QM/MM free-energy validation][reaction-qmmm-free-energy-validation], with [QM/MM region preparation][amber-qmmm-region-preparation] when auditing the underlying Amber region |
@@ -142,3 +143,7 @@ Choose among the 74 scientific MD skills by task. For general execution and opti
 [umbrella-overlap-reweighting]: skills/molecular-dynamics/04-estimate-thermodynamics-or-kinetics/umbrella-overlap-reweighting/SKILL.md
 [weighted-ensemble-rate-analysis]: skills/molecular-dynamics/04-estimate-thermodynamics-or-kinetics/weighted-ensemble-rate-analysis/SKILL.md
 [well-tempered-metadynamics]: skills/molecular-dynamics/02-run-or-resume/well-tempered-metadynamics/SKILL.md
+[openmm-minimization-equilibration]: skills/molecular-dynamics/02-run-or-resume/openmm-minimization-equilibration/SKILL.md
+[openmm-production]: skills/molecular-dynamics/02-run-or-resume/openmm-production/SKILL.md
+[openmm-system-preparation]: skills/molecular-dynamics/01-prepare-system/openmm-system-preparation/SKILL.md
+[plumed-collective-variable-audit]: skills/molecular-dynamics/04-estimate-thermodynamics-or-kinetics/plumed-collective-variable-audit/SKILL.md

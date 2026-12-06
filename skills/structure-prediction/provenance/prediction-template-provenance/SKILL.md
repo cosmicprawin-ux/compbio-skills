@@ -13,8 +13,8 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Practical contract and result
 
-The retained four embedded single-chain templates covered 528–530 of 557 query positions and rejected mismatched, duplicate and out-of-range index maps. Those counts are illustrative case-specific, not acceptance thresholds. Return template bytes/accession/model/chain, independent polymer sequence and coordinate coverage, paired query-template map with backend index convention, and the source/date evidence actually checked. A derived mmCIF revision date cannot silently replace the database-release date required by a cutoff policy.
+The retained four embedded single-chain templates covered 528–530 of 557 query positions and rejected mismatched, duplicate and out-of-range index maps. Those counts are illustrative case-specific, not acceptance thresholds.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/prediction-template-provenance.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return template bytes/accession/model/chain, independent polymer sequence and coordinate coverage, paired query-template map with backend index convention, and the source/date evidence actually checked. A derived mmCIF revision date cannot silently replace the database-release date required by a cutoff policy.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/prediction-template-provenance.md)

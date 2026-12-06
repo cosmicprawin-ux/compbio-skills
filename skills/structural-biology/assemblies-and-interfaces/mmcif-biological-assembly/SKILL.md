@@ -12,7 +12,9 @@ description: "Select, reconstruct, and verify a declared PDBx/mmCIF biological a
 
 ## Applicable decision details
 
-Resolve each generator's exact source subchains and operator grammar, and inspect the installed library's matrix/vector representation rather than assuming a NumPy conversion. Verify nonidentity rotation/translation against independently calculated coordinates and repeat-copy mapping. Retain both evidence scopes: the earlier 4BW7 exports used identity operators; the later native nonidentity assembly/export check exercised its recorded four operators. Neither alone certifies every composed operator grammar or biological assembly assignment.
+Resolve each generator's exact source subchains and operator grammar, and inspect the installed library's matrix/vector representation rather than assuming a NumPy conversion. Verify nonidentity rotation/translation against independently calculated coordinates and repeat-copy mapping.
+
+Retain both evidence scopes: the earlier 4BW7 exports used identity operators; the later native nonidentity assembly/export check exercised its recorded four operators. Neither alone certifies every composed operator grammar or biological assembly assignment.
 
 Gemmi0.6.5 4BW7 identity-operator alternatives plus later recorded nonidentity four-operator/export readback; not all operator grammars or biological assignment certainty.
 

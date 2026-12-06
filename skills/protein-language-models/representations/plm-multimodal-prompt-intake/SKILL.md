@@ -17,14 +17,14 @@ Read the [model guide](../../../../references/guide-57e12f75ff7309b6.md) to choo
 
 ## Additional decision checks
 
-- For esm3 multimodal generation and input-dependent scope, read [public source metadata](../../../../citations/by-skill/plm-multimodal-prompt-intake.md). Declare supplied/masked tracks, atom convention and fixed-site constraints for an ESM3 prompt.
+- For esm3 multimodal generation and input-dependent scope: Declare supplied/masked tracks, atom convention and fixed-site constraints for an ESM3 prompt.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-A prompt receipt identifies supplied and masked sequence/structure/function tracks, output track, checkpoint, chain-aware residue and atom map, absent coordinates and fixed-site expectations. Sequence logits, structure tokens and decoded coordinates are distinct artifacts. For a sequence-only request, return that permitted artifact and its tested scope; coordinate-generation claims additionally require actual supported decoding/export and structural checks. Finite structure logits cannot substitute for a coordinate file.
+A prompt receipt identifies supplied and masked sequence/structure/function tracks, output track, checkpoint, chain-aware residue and atom map, absent coordinates and fixed-site expectations. Sequence logits, structure tokens and decoded coordinates are distinct artifacts.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/plm-multimodal-prompt-intake.md) records changes and actual inspected sources; the public citation page supplies source context.
+For a sequence-only request, return that permitted artifact and its tested scope; coordinate-generation claims additionally require actual supported decoding/export and structural checks. Finite structure logits cannot substitute for a coordinate file.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-multimodal-prompt-intake.md)

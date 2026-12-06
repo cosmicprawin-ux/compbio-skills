@@ -21,18 +21,20 @@ Primary repository and original inverse-folding paper were archived; ESM-IF1 exe
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/esm-if1-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-The released esm_if1_gvp4_t16_142M_UR50 checkpoint is approximately 142M parameters. Its conditioning uses backbone N/CA/C coordinates, missing-atom masks and chain context with an optional target sequence. Pin the coordinate converter/decoder and atom order rather than feeding a generic coordinate array. Return the residue/chain/atom mapping, masked positions, checkpoint, temperature and conditional score or sequence output; sequence recovery and likelihood remain separate from fold/function evidence.
+The released esm_if1_gvp4_t16_142M_UR50 checkpoint is approximately 142M parameters. Its conditioning uses backbone N/CA/C coordinates, missing-atom masks and chain context with an optional target sequence. Pin the coordinate converter/decoder and atom order rather than feeding a generic coordinate array.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/esm-if1-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return the residue/chain/atom mapping, masked positions, checkpoint, temperature and conditional score or sequence output; sequence recovery and likelihood remain separate from fold/function evidence.
 
 ## Version and backend boundary
 
-The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs. [Official legacy repository](https://github.com/facebookresearch/esm).
+The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs.
+
+[Official legacy repository](https://github.com/facebookresearch/esm).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/esm-if1-model-basics.md)

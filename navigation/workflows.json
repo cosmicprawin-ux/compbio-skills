@@ -10,7 +10,17 @@
       "scientific_skill_ids": [
         "scientific-citation-lookup",
         "citation-relevance",
-        "database-evidence-integration"
+        "database-evidence-integration",
+        "citation-retrieval-evaluation",
+        "scientific-reference-memory",
+        "md-archive-discovery",
+        "md-protocol-evidence",
+        "frozen-artifact-evaluation",
+        "experimental-structure-evidence",
+        "predicted-structure-evidence",
+        "quantum-label-evidence",
+        "literature-and-citation-verification",
+        "biophysics-database-api-lookup"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -26,6 +36,16 @@
           "when": "Reconcile observations across existing records",
           "skill_ids": [
             "database-evidence-integration"
+          ]
+        },
+        {
+          "when": "Audit archived simulation, structure, quantum, or frozen artifact provenance",
+          "skill_ids": [
+            "md-archive-discovery",
+            "md-protocol-evidence",
+            "frozen-artifact-evaluation",
+            "experimental-structure-evidence",
+            "predicted-structure-evidence"
           ]
         }
       ],
@@ -44,7 +64,9 @@
         "md-stage-intake",
         "gromacs-continuation",
         "amber-restart",
-        "namd-restart"
+        "namd-restart",
+        "openmm-restart",
+        "gamd-staging-and-restart"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -66,6 +88,12 @@
           "skill_ids": [
             "namd-restart"
           ]
+        },
+        {
+          "when": "OpenMM checkpoint or XML state continuation",
+          "skill_ids": [
+            "openmm-restart"
+          ]
         }
       ],
       "handoff_evidence": [
@@ -83,7 +111,17 @@
         "complete-complex-parameter-compatibility",
         "complex-preparation-native-handoff",
         "membrane-protein-orientation-intake",
-        "membrane-protein-bilayer-construction"
+        "membrane-protein-bilayer-construction",
+        "amber-system-preparation",
+        "gromacs-system-preparation",
+        "namd-system-preparation",
+        "openmm-system-preparation",
+        "metal-site-parameterization-intake",
+        "nonstandard-residue-parameterization",
+        "covalent-adduct-topology-handoff",
+        "membrane-relaxation-equilibration-review",
+        "martini-protein-preparation",
+        "amber-qmmm-region-preparation"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -100,6 +138,25 @@
           "skill_ids": [
             "membrane-protein-orientation-intake",
             "membrane-protein-bilayer-construction"
+          ]
+        },
+        {
+          "when": "Engine-specific soluble system preparation (Amber, GROMACS, NAMD, OpenMM)",
+          "skill_ids": [
+            "amber-system-preparation",
+            "gromacs-system-preparation",
+            "namd-system-preparation",
+            "openmm-system-preparation"
+          ]
+        },
+        {
+          "when": "Metal sites, nonstandard residues, covalent adducts, coarse-grained or QM/MM regions",
+          "skill_ids": [
+            "metal-site-parameterization-intake",
+            "nonstandard-residue-parameterization",
+            "covalent-adduct-topology-handoff",
+            "martini-protein-preparation",
+            "amber-qmmm-region-preparation"
           ]
         }
       ],
@@ -118,7 +175,20 @@
         "trajectory-analysis",
         "md-replica-uncertainty",
         "residue-network-construction",
-        "allosteric-network-comparison"
+        "allosteric-network-comparison",
+        "trajectory-segment-stitching",
+        "trajectory-contact-occupancy",
+        "trajectory-hydrogen-bonds-water-bridges",
+        "trajectory-secondary-structure",
+        "trajectory-solvent-rdf",
+        "hydration-grid-analysis",
+        "hydration-shell-observable-review",
+        "membrane-lipid-trajectory-analysis",
+        "trajectory-pca",
+        "trajectory-msd-diffusion-review",
+        "allosteric-mechanism-evidence",
+        "md-sampling-review",
+        "protein-elastic-network-modes"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -135,6 +205,27 @@
           "skill_ids": [
             "residue-network-construction",
             "allosteric-network-comparison"
+          ]
+        },
+        {
+          "when": "Contacts, H-bonds, hydration, lipids, PCA, diffusion, or convergence checks",
+          "skill_ids": [
+            "trajectory-segment-stitching",
+            "trajectory-contact-occupancy",
+            "trajectory-hydrogen-bonds-water-bridges",
+            "trajectory-secondary-structure",
+            "hydration-grid-analysis",
+            "membrane-lipid-trajectory-analysis",
+            "trajectory-pca",
+            "trajectory-msd-diffusion-review",
+            "md-sampling-review"
+          ]
+        },
+        {
+          "when": "Evaluate allosteric mechanism claims from residue networks",
+          "skill_ids": [
+            "allosteric-mechanism-evidence",
+            "protein-elastic-network-modes"
           ]
         }
       ],
@@ -153,7 +244,22 @@
         "alchemical-free-energy-setup",
         "free-energy-bar-audit",
         "relative-binding-cycle-validation",
-        "endpoint-mmpbsa-mmgbsa-review"
+        "endpoint-mmpbsa-mmgbsa-review",
+        "absolute-binding-restraint-validation",
+        "amber-ti-output-review",
+        "equilibrium-solvation-free-energy-review",
+        "nonequilibrium-work-batch-audit",
+        "umbrella-overlap-reweighting",
+        "plumed-collective-variable-audit",
+        "well-tempered-metadynamics",
+        "membrane-permeation-pmf-interpretation",
+        "continuum-electrostatics-energy-review",
+        "experiment-matched-free-energy-benchmarking",
+        "reaction-qmmm-free-energy-validation",
+        "trajectory-kinetics-validation",
+        "markov-state-kinetic-validation",
+        "milestoning-kinetic-inference",
+        "weighted-ensemble-rate-analysis"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -175,6 +281,35 @@
           "when": "The requested operation is an MM/PBSA or MM/GBSA endpoint calculation/review",
           "skill_ids": [
             "endpoint-mmpbsa-mmgbsa-review"
+          ]
+        },
+        {
+          "when": "ABFE restraints, TI, solvation, nonequilibrium work, or experimental benchmarking",
+          "skill_ids": [
+            "absolute-binding-restraint-validation",
+            "amber-ti-output-review",
+            "equilibrium-solvation-free-energy-review",
+            "nonequilibrium-work-batch-audit",
+            "experiment-matched-free-energy-benchmarking"
+          ]
+        },
+        {
+          "when": "PMF, umbrella sampling, PLUMED collective variables, metadynamics, or membrane permeation",
+          "skill_ids": [
+            "umbrella-overlap-reweighting",
+            "plumed-collective-variable-audit",
+            "well-tempered-metadynamics",
+            "membrane-permeation-pmf-interpretation"
+          ]
+        },
+        {
+          "when": "Kinetic rates, Markov state models, milestoning, weighted ensembles, or QM/MM reactions",
+          "skill_ids": [
+            "trajectory-kinetics-validation",
+            "markov-state-kinetic-validation",
+            "milestoning-kinetic-inference",
+            "weighted-ensemble-rate-analysis",
+            "reaction-qmmm-free-energy-validation"
           ]
         }
       ],
@@ -266,7 +401,17 @@
         "backbone-sequence-design-handoff",
         "rfdiffusion-backbone-design",
         "ligandmpnn-sequence-design",
-        "backbone-sequence-constraint-validation"
+        "backbone-sequence-constraint-validation",
+        "rfdiffusion2-active-site-design",
+        "rfdiffusion-aa-ligand-design",
+        "proteinmpnn-model-basics",
+        "conditional-protein-generation-audit",
+        "joint-sequence-structure-contracts",
+        "protein-diffusion-flow-contracts",
+        "rosetta-pose-preparation",
+        "rosetta-relax-and-scoring",
+        "rosetta-flexpepdock-workflow",
+        "pyrosetta-structure-scripting"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -289,6 +434,17 @@
             "backbone-sequence-design-handoff",
             "backbone-sequence-constraint-validation"
           ]
+        },
+        {
+          "when": "Active-site, ligand-conditioned, or Rosetta/PyRosetta design protocols",
+          "skill_ids": [
+            "rfdiffusion2-active-site-design",
+            "rfdiffusion-aa-ligand-design",
+            "proteinmpnn-model-basics",
+            "rosetta-pose-preparation",
+            "rosetta-relax-and-scoring",
+            "pyrosetta-structure-scripting"
+          ]
         }
       ],
       "handoff_evidence": [
@@ -306,7 +462,14 @@
         "docking-evidence-review",
         "vina-receptor-intake",
         "small-molecule-pose-qa",
-        "virtual-screening-benchmark"
+        "virtual-screening-benchmark",
+        "vina-ligand-curation",
+        "diffdock-ligand-docking",
+        "docking-pose-frame-readback",
+        "protein-peptide-docking-intake",
+        "protein-protein-docking-intake",
+        "pocket-cavity-geometry",
+        "gnina-ml-docking-vs-physics-audit"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -327,6 +490,17 @@
           "when": "A labeled screening comparison is actually requested",
           "skill_ids": [
             "virtual-screening-benchmark"
+          ]
+        },
+        {
+          "when": "Ligand PDBQT curation, DiffDock, protein-peptide/protein docking, or pocket geometry",
+          "skill_ids": [
+            "vina-ligand-curation",
+            "diffdock-ligand-docking",
+            "docking-pose-frame-readback",
+            "protein-peptide-docking-intake",
+            "protein-protein-docking-intake",
+            "pocket-cavity-geometry"
           ]
         }
       ],
@@ -481,7 +655,14 @@
         "bulk-rnaseq-identity-model-intake",
         "bulk-rnaseq-reference-compatibility",
         "bulk-rnaseq-transcript-aware-import",
-        "bulk-rnaseq-differential-expression"
+        "bulk-rnaseq-differential-expression",
+        "bulk-rnaseq-fastq-qc",
+        "bulk-rnaseq-count-intake",
+        "bulk-rnaseq-design-replication",
+        "bulk-rnaseq-quantification-handoff",
+        "bulk-rnaseq-expression-evidence",
+        "bulk-rnaseq-study-archive-lineage",
+        "rnaseq-experimental-read-quantification"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -504,6 +685,16 @@
             "bulk-rnaseq-identity-model-intake",
             "bulk-rnaseq-differential-expression"
           ]
+        },
+        {
+          "when": "Raw FASTQ QC, quantification handoff, design replication, or archive lineage",
+          "skill_ids": [
+            "bulk-rnaseq-fastq-qc",
+            "bulk-rnaseq-count-intake",
+            "bulk-rnaseq-design-replication",
+            "bulk-rnaseq-quantification-handoff",
+            "bulk-rnaseq-study-archive-lineage"
+          ]
         }
       ],
       "handoff_evidence": [
@@ -522,7 +713,16 @@
         "single-cell-cell-calling-qc",
         "single-cell-soupx-ambient-correction",
         "single-cell-normalization-clustering",
-        "single-cell-real-batch-integration"
+        "single-cell-real-batch-integration",
+        "single-cell-raw-read-count-handoff",
+        "single-cell-doublets-ambient-rna",
+        "single-cell-integration-validation",
+        "single-cell-reference-annotation",
+        "single-cell-celltypist-external-annotation",
+        "single-cell-spatial-communication",
+        "single-cell-perturbation-evaluation",
+        "single-cell-differential-abundance",
+        "cellgemma-single-cell-perturbation"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -545,6 +745,17 @@
           "when": "Batch integration is justified",
           "skill_ids": [
             "single-cell-real-batch-integration"
+          ]
+        },
+        {
+          "when": "Doublets, integration validation, cell-type annotation, spatial communication, or perturbation benchmarks",
+          "skill_ids": [
+            "single-cell-doublets-ambient-rna",
+            "single-cell-integration-validation",
+            "single-cell-reference-annotation",
+            "single-cell-celltypist-external-annotation",
+            "single-cell-spatial-communication",
+            "single-cell-perturbation-evaluation"
           ]
         }
       ],
@@ -596,7 +807,9 @@
         "rna-omics-file-interoperability",
         "rna-structural-format-curation",
         "rna-secondary-structure-ensemble-computation",
-        "rnafm-sequence-embeddings"
+        "rnafm-sequence-embeddings",
+        "rna-pairwise-alignment-coordinate-maps",
+        "rna-sequence-annotation-curation"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -618,6 +831,13 @@
           "when": "Export RNA-FM features",
           "skill_ids": [
             "rnafm-sequence-embeddings"
+          ]
+        },
+        {
+          "when": "Align RNA coordinates or curate RNA sequence annotations",
+          "skill_ids": [
+            "rna-pairwise-alignment-coordinate-maps",
+            "rna-sequence-annotation-curation"
           ]
         }
       ],
@@ -710,7 +930,9 @@
       "scientific_skill_ids": [
         "database-evidence-integration",
         "compound-identity-crosswalk",
-        "disease-variant-assertion-curation"
+        "disease-variant-assertion-curation",
+        "biophysics-database-api-lookup",
+        "literature-and-citation-verification"
       ],
       "execution_skill_ids": [],
       "palmetto_skill_ids": [],
@@ -740,6 +962,939 @@
       ],
       "scope": "Documentation/few-record collection is not database mirroring. The optional Palmetto profile is documentation collection only; it does not broaden provider or user permissions.",
       "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md#collect-bounded-source-records"
+    },
+    {
+      "id": "run-openmm-or-engine-md-lifecycle",
+      "title": "Run OpenMM, GROMACS, Amber, or NAMD minimization through production",
+      "when_to_use": "A prepared molecular system must move through minimization, NVT/NPT equilibration, production, enhanced sampling, or engine validation.",
+      "scientific_skill_ids": [
+        "openmm-system-preparation",
+        "openmm-minimization-equilibration",
+        "openmm-production",
+        "openmm-restart",
+        "gromacs-minimization",
+        "gromacs-equilibration",
+        "gromacs-production",
+        "amber-minimization",
+        "amber-equilibration",
+        "amber-production",
+        "amber-constant-ph-validation",
+        "namd-minimization",
+        "namd-equilibration",
+        "namd-production",
+        "constant-force-smd",
+        "constant-velocity-smd",
+        "temperature-replica-exchange",
+        "cross-engine-static-energy-comparison",
+        "force-energy-gradient-validation",
+        "md-backend-qualification-review",
+        "md-accelerator-profiling"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "OpenMM full simulation lifecycle (preparation -> minimization/equilibration -> production -> restart)",
+          "skill_ids": [
+            "openmm-system-preparation",
+            "openmm-minimization-equilibration",
+            "openmm-production",
+            "openmm-restart"
+          ]
+        },
+        {
+          "when": "GROMACS, Amber, or NAMD minimization, equilibration, and production",
+          "skill_ids": [
+            "gromacs-minimization",
+            "gromacs-equilibration",
+            "gromacs-production",
+            "amber-minimization",
+            "amber-equilibration",
+            "amber-production",
+            "namd-minimization",
+            "namd-equilibration",
+            "namd-production"
+          ]
+        },
+        {
+          "when": "Steered MD, replica exchange, constant-pH, or backend/energy-gradient validation",
+          "skill_ids": [
+            "constant-force-smd",
+            "constant-velocity-smd",
+            "temperature-replica-exchange",
+            "amber-constant-ph-validation",
+            "cross-engine-static-energy-comparison",
+            "force-energy-gradient-validation",
+            "md-backend-qualification-review",
+            "md-accelerator-profiling"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Prepared topology/System, force-field/water XMLs, platform/precision, and restraint release schedule",
+        "Verified energy drop, NVT/NPT thermodynamic stationarity, checkpoint digests, and non-NaN production traces"
+      ],
+      "scope": "Scientific method route for OpenMM, GROMACS, Amber, and NAMD dynamics; pair with CompBio Agent execution/site skills before launching compute jobs.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "curate-and-validate-structures",
+      "title": "Curate, prepare, and validate experimental or predicted protein structures",
+      "when_to_use": "A PDB or mmCIF structure requires chain/assembly curation, chemical preparation, stereochemical QC, or structural comparison before modeling.",
+      "scientific_skill_ids": [
+        "apo-holo-structure-review",
+        "backbone-torsion-validation",
+        "buried-solvent-accessible-area",
+        "cdk2-apo-holo-review",
+        "continuum-pka-propka-delphi-review",
+        "cryoem-map-validation",
+        "crystal-packing-contact-review",
+        "crystallographic-rfree-audit",
+        "disulfide-bond-audit",
+        "experimental-structure-validation",
+        "glycan-connectivity-curation",
+        "integrative-structure-model-review",
+        "metal-coordination-audit",
+        "mmcif-biological-assembly",
+        "molecular-file-review",
+        "pdb-mmcif-curation",
+        "protein-protonation-state-assessment",
+        "protein-sidechain-repair",
+        "structure-quality-molprobity-audit",
+        "structure-superposition",
+        "xray-electron-density-validation"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Inspect and export PDB/mmCIF coordinates, biological assemblies, and buried interfaces",
+          "skill_ids": [
+            "pdb-mmcif-curation",
+            "molecular-file-review",
+            "mmcif-biological-assembly",
+            "buried-solvent-accessible-area",
+            "crystal-packing-contact-review"
+          ]
+        },
+        {
+          "when": "Assign protonation/pKa, repair sidechains, disulfides, glycans, and metal coordination",
+          "skill_ids": [
+            "protein-protonation-state-assessment",
+            "continuum-pka-propka-delphi-review",
+            "protein-sidechain-repair",
+            "disulfide-bond-audit",
+            "glycan-connectivity-curation",
+            "metal-coordination-audit"
+          ]
+        },
+        {
+          "when": "Audit MolProbity geometry, Ramachandran torsions, X-ray density/R-free, cryo-EM maps, or structural superposition",
+          "skill_ids": [
+            "structure-quality-molprobity-audit",
+            "experimental-structure-validation",
+            "backbone-torsion-validation",
+            "crystallographic-rfree-audit",
+            "xray-electron-density-validation",
+            "cryoem-map-validation",
+            "integrative-structure-model-review",
+            "structure-superposition",
+            "apo-holo-structure-review"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Unchanged source PDB/mmCIF digest, resolved author/label chain & altLoc map, and protonation/cofactor decisions",
+        "MolProbity/Clashscore/Ramachandran audit and experimental density/map or superposition metrics"
+      ],
+      "scope": "Scientific structural-biology curation and quality-control route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "audit-mutation-ddg-and-electrostatics",
+      "title": "Audit protein mutation ΔΔG stability, electrostatics, and continuum pKa",
+      "when_to_use": "The task evaluates mutation stability/binding ΔΔG datasets or predictors, continuum pKa/electrostatics, or zero-shot variant scoring.",
+      "scientific_skill_ids": [
+        "protein-mutation-ddg-curation-and-evaluation",
+        "protein-folding-stability-evidence",
+        "mutation-prediction-cohort-replay",
+        "plm-masked-variant-scoring",
+        "protein-benchmark-split-audit",
+        "continuum-pka-propka-delphi-review",
+        "protein-protonation-state-assessment",
+        "continuum-electrostatics-energy-review",
+        "electrostatic-potential-grid-validation",
+        "afdb-alphamissense-api-lookup",
+        "alphagenome-regulatory-variant-review"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Curate experimental ΔΔG datasets or audit predictor antisymmetry and homology-clustered splits",
+          "skill_ids": [
+            "protein-mutation-ddg-curation-and-evaluation",
+            "protein-folding-stability-evidence",
+            "mutation-prediction-cohort-replay",
+            "plm-masked-variant-scoring",
+            "protein-benchmark-split-audit"
+          ]
+        },
+        {
+          "when": "Evaluate PROPKA/DelPhi/APBS pKa shifts, protonation states, and continuum electrostatic grids",
+          "skill_ids": [
+            "continuum-pka-propka-delphi-review",
+            "protein-protonation-state-assessment",
+            "continuum-electrostatics-energy-review",
+            "electrostatic-potential-grid-validation"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Explicit ΔΔG sign convention, units, homology-cluster split bounds, and direct/reverse antisymmetry metrics",
+        "pKa solver settings (internal dielectric, ionic strength, radii) and shifted/borderline residue table"
+      ],
+      "scope": "Scientific biophysics route for mutation thermostability/affinity ΔΔG and biomolecular electrostatics.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "prepare-and-parameterize-small-molecules",
+      "title": "Curate, protonate, generate conformers, and parameterize small molecules",
+      "when_to_use": "Small-molecule or cyclic-peptide structures need chemical standardization, protonation/tautomer enumeration, 3D conformers, QM torsions, or MD force-field parameters.",
+      "scientific_skill_ids": [
+        "cyclic-peptide-chemical-model-contract",
+        "gaff2-ligand-parameterization",
+        "ligand-chemical-identity",
+        "ligand-design-proposal-review",
+        "ligand-forcefield-coverage",
+        "ligand-md-parameter-handoff",
+        "ligand-physicochemical-descriptors",
+        "ligand-protonation-and-tautomers",
+        "ligand-qm-torsion-scan",
+        "ligand-similarity-and-scaffolds",
+        "resp-charge-provenance",
+        "small-molecule-analytical-evidence",
+        "small-molecule-conformer-qc",
+        "solubility-and-physical-state-review",
+        "vina-ligand-curation"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Standardize identity, enumerate pH protonation/tautomers, and generate 3D conformers",
+          "skill_ids": [
+            "ligand-chemical-identity",
+            "ligand-protonation-and-tautomers",
+            "small-molecule-conformer-qc",
+            "ligand-physicochemical-descriptors",
+            "ligand-similarity-and-scaffolds",
+            "vina-ligand-curation"
+          ]
+        },
+        {
+          "when": "Parameterize ligands with GAFF2/RESP/QM torsion scans and verify MD force-field coverage",
+          "skill_ids": [
+            "ligand-forcefield-coverage",
+            "gaff2-ligand-parameterization",
+            "resp-charge-provenance",
+            "ligand-qm-torsion-scan",
+            "ligand-md-parameter-handoff"
+          ]
+        },
+        {
+          "when": "Audit cyclic peptides, solubility/physical state, analytical evidence, or ligand design proposals",
+          "skill_ids": [
+            "cyclic-peptide-chemical-model-contract",
+            "solubility-and-physical-state-review",
+            "small-molecule-analytical-evidence",
+            "ligand-design-proposal-review"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Verified isomeric SMILES/InChIKey, formal charge, pH/tautomer provenance, and 3D stereo-checked SDF",
+        "Force-field parameter versions, charge/torsion provenance, and atom-map readback"
+      ],
+      "scope": "Scientific cheminformatics and ligand-parameterization route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "curate-sequences-and-search-homologs",
+      "title": "Curate protein sequences, search sequence/structural homologs, and map residues",
+      "when_to_use": "Protein sequences require FASTA curation, sequence or Foldseek 3Di structural homology search, orthology, domain annotation, or residue coordinate mapping.",
+      "scientific_skill_ids": [
+        "biopython-fasta-mapping",
+        "foldseek-structural-homology-search",
+        "orthology-aware-function-transfer",
+        "protease-digest-peptide-mapping",
+        "protein-charge-extinction-review",
+        "protein-disorder-annotation",
+        "protein-domain-profile-annotation",
+        "protein-fasta-batch-curation",
+        "protein-homology-search",
+        "query-anchored-conservation",
+        "sequence-variant-modification-mapping",
+        "sifts-uniprot-feature-projection",
+        "uniref-sequence-provenance"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Curate FASTA files, resolve database IDs, and map residues to reference structures",
+          "skill_ids": [
+            "biopython-fasta-mapping",
+            "protein-fasta-batch-curation",
+            "sequence-variant-modification-mapping",
+            "uniref-sequence-provenance"
+          ]
+        },
+        {
+          "when": "Run sequence homology, Foldseek structural homology, orthology, or domain profile annotation",
+          "skill_ids": [
+            "foldseek-structural-homology-search",
+            "orthology-aware-function-transfer",
+            "protein-domain-profile-annotation",
+            "protein-homology-search"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Sequence digests, accession/isoform mapping, and explicit 1-based sequence-to-structure residue map",
+        "Search database release, alignment thresholds (E-value, TM-score, coverage), and pLDDT/coiled-coil sanity checks"
+      ],
+      "scope": "Scientific sequence and structural homology bioinformatics route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "calibrate-uncertainty-and-select-candidates",
+      "title": "Audit data contracts, fit identifiability, conformal uncertainty, and ML potentials",
+      "when_to_use": "Quantitative models, protein active-learning loops, or learned interatomic potentials require array/table contracts, fit checks, calibrated uncertainty, or domain validation.",
+      "scientific_skill_ids": [
+        "constrained-protein-candidate-selection",
+        "molecular-symmetry-parity-audit",
+        "protein-batch-active-learning",
+        "protein-candidate-uncertainty-calibration",
+        "quantum-ml-potential-domain-validation",
+        "scientific-array-artifacts",
+        "scientific-fit-identifiability",
+        "scientific-large-file-intake",
+        "scientific-tabular-contracts",
+        "sequential-protein-learning-replay",
+        "experimental-and-statistical-rigor-audit",
+        "scientific-dataset-curation-and-provenance",
+        "numerical-reproducibility-and-failure-triage"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Enforce array/tabular/large-file contracts, molecular symmetry, and statistical fit identifiability",
+          "skill_ids": [
+            "scientific-array-artifacts",
+            "scientific-tabular-contracts",
+            "scientific-large-file-intake",
+            "scientific-fit-identifiability",
+            "molecular-symmetry-parity-audit"
+          ]
+        },
+        {
+          "when": "Calibrate split-conformal uncertainty and evaluate active-learning candidate selection",
+          "skill_ids": [
+            "protein-candidate-uncertainty-calibration",
+            "protein-batch-active-learning",
+            "constrained-protein-candidate-selection",
+            "sequential-protein-learning-replay"
+          ]
+        },
+        {
+          "when": "Validate learned interatomic potentials (MACE/UMA/ANI/OpenMM-ML) before simulation",
+          "skill_ids": [
+            "quantum-ml-potential-domain-validation"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Schema/unit/finiteness receipts, split isolation, and finite-sample calibration quantile (n_cal, alpha, k, q_hat)",
+        "Conservative force-gradient check, domain/reference matrix, and fixed-budget selection baselines"
+      ],
+      "scope": "Scientific computing, uncertainty quantification, and ML-potential validation route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "render-reproducible-molecular-figures",
+      "title": "Produce reproducible headless molecular structure and trajectory figures",
+      "when_to_use": "Publication figures of structures, trajectories, or electrostatic potential surfaces must be scripted, rendered headlessly, and verified.",
+      "scientific_skill_ids": [
+        "chimerax-headless-render",
+        "electrostatic-potential-grid-validation",
+        "pymol-headless-render",
+        "structure-figure-provenance",
+        "trajectory-figure-provenance",
+        "vmd-headless-render"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Audit figure provenance and electrostatic potential grids before rendering",
+          "skill_ids": [
+            "structure-figure-provenance",
+            "trajectory-figure-provenance",
+            "electrostatic-potential-grid-validation"
+          ]
+        },
+        {
+          "when": "Render deterministically in headless PyMOL, ChimeraX, or VMD",
+          "skill_ids": [
+            "pymol-headless-render",
+            "chimerax-headless-render",
+            "vmd-headless-render"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Source coordinate/grid digests, pinned rendering script (.pml/.cxc/.tcl), and camera matrix",
+        "Decoded PNG resolution, non-blank foreground verification, and rendering log audit"
+      ],
+      "scope": "Scientific visualization and figure-reproducibility route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "infer-pathway-tf-and-network-activity",
+      "title": "Infer pathway/TF activities and audit typed biological interaction networks",
+      "when_to_use": "Differential expression profiles or molecular interaction lists must be interpreted through versioned pathway/TF regulons or typed complex networks.",
+      "scientific_skill_ids": [
+        "pathway-transcription-factor-activity",
+        "rnaseq-native-pathway-tf-activity",
+        "typed-interaction-complex-networks"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Score pathway and transcription-factor activities from transcriptomic contrasts",
+          "skill_ids": [
+            "pathway-transcription-factor-activity",
+            "rnaseq-native-pathway-tf-activity"
+          ]
+        },
+        {
+          "when": "Audit versioned protein interaction and macromolecular complex networks",
+          "skill_ids": [
+            "typed-interaction-complex-networks"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Versioned regulon/pathway resource, gene-ID universe mapping, and direction/sign assumptions",
+        "Typed interaction edge provenance, evidence polarity, and network-artifact digests"
+      ],
+      "scope": "Scientific systems-biology pathway and network interpretation route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "compare-structure-predictors-and-ensembles",
+      "title": "Select, run, and compare biomolecular structure predictors and generative ensembles",
+      "when_to_use": "A structure prediction task compares AlphaFold2/3, Boltz-2, Chai-1, ColabFold, ESMFold, OpenFold, Protenix, RoseTTAFold-AA, or BioEmu conformational ensembles.",
+      "scientific_skill_ids": [
+        "afdb-confidence-review",
+        "alphafold2-prediction-workflow",
+        "alphafold3-input-review",
+        "alphafold3-prediction-workflow",
+        "bioemu-ensemble-generation",
+        "bioemu2-structure-ensemble-intake",
+        "boltz2-input-review",
+        "boltz2-prediction-workflow",
+        "chai1-input-review",
+        "chai1-prediction-workflow",
+        "colabfold-prediction-workflow",
+        "esmfold-prediction-workflow",
+        "esmfold2-prediction-workflow",
+        "msa-query-provenance",
+        "openfold-prediction-workflow",
+        "openfold3-prediction-workflow",
+        "prediction-output-review",
+        "prediction-template-cutoff-audit",
+        "prediction-template-provenance",
+        "protenix-prediction-workflow",
+        "rosettafold-all-atom-prediction",
+        "structure-confidence-pairing",
+        "structure-generation-task-intake",
+        "structure-selection-provenance-audit",
+        "generative-ensemble-validation",
+        "solvent-dependent-peptide-ensemble-validation",
+        "msa-generation-mmseqs2-colabfold",
+        "afdb-alphamissense-api-lookup"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Audit inputs, MSAs, templates, and AFDB confidence before running or selecting models",
+          "skill_ids": [
+            "afdb-confidence-review",
+            "alphafold3-input-review",
+            "bioemu2-structure-ensemble-intake",
+            "boltz2-input-review",
+            "chai1-input-review",
+            "msa-query-provenance",
+            "prediction-output-review",
+            "prediction-template-cutoff-audit",
+            "prediction-template-provenance",
+            "structure-confidence-pairing",
+            "structure-generation-task-intake",
+            "structure-selection-provenance-audit"
+          ]
+        },
+        {
+          "when": "Run versioned complex/monomer predictors (AF2, AF3, Boltz-2, Chai-1, ColabFold, ESMFold, OpenFold, Protenix, RFAA)",
+          "skill_ids": [
+            "alphafold2-prediction-workflow",
+            "alphafold3-prediction-workflow",
+            "boltz2-prediction-workflow",
+            "chai1-prediction-workflow",
+            "colabfold-prediction-workflow",
+            "esmfold-prediction-workflow",
+            "esmfold2-prediction-workflow",
+            "openfold-prediction-workflow",
+            "openfold3-prediction-workflow",
+            "protenix-prediction-workflow",
+            "rosettafold-all-atom-prediction"
+          ]
+        },
+        {
+          "when": "Generate or validate conformational ensembles (BioEmu/BioEmu2 and peptide ensembles)",
+          "skill_ids": [
+            "bioemu-ensemble-generation",
+            "bioemu2-structure-ensemble-intake",
+            "generative-ensemble-validation",
+            "solvent-dependent-peptide-ensemble-validation"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Pinned predictor version, checkpoint variant, MSA/template provenance, and identical construct stoichiometry",
+        "Same-sample mmCIF/confidence/PAE pairing and explicit separation of structure confidence from binding affinity"
+      ],
+      "scope": "Scientific structure-prediction and generative-ensemble comparison route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "choose-and-benchmark-plm-models",
+      "title": "Choose protein language model families, extract embeddings, and benchmark downstream heads",
+      "when_to_use": "A workflow selects among PLM families (ESM-2, ESM-3, ESMC, ProtT5, SaProt, PoET, ProGen2, etc.), extracts pooled features, or audits fine-tuning and downstream evaluation.",
+      "scientific_skill_ids": [
+        "ankh-model-basics",
+        "carp-model-basics",
+        "enzyme-substrate-prediction-benchmark",
+        "esm-if1-model-basics",
+        "esm-token-pooling",
+        "esm1v-model-basics",
+        "esm2-model-basics",
+        "esm2-residue-embeddings",
+        "esm3-model-basics",
+        "esmc-model-basics",
+        "esmc-offline-embeddings",
+        "msa-transformer-model-basics",
+        "mutation-prediction-cohort-replay",
+        "native-plm-training-resume",
+        "plm-adaptation-design",
+        "plm-adapter-identity-cache",
+        "plm-architecture-and-objectives",
+        "plm-downstream-evaluation",
+        "plm-embedding-analysis",
+        "plm-evaluation-and-ensembles",
+        "plm-feature-fusion",
+        "plm-likelihood-interpretation",
+        "plm-masked-variant-scoring",
+        "plm-multimodal-fusion",
+        "plm-multimodal-prompt-intake",
+        "plm-parameter-efficient-tuning",
+        "plm-representation-contracts",
+        "plm-supervised-task-heads",
+        "plm-task-head-checkpoint-resume",
+        "plm-tokenizer-input-contracts",
+        "plm-training-data-and-checkpoint-audit",
+        "plm-training-input-runtime",
+        "plm-window-cache-audit",
+        "poet-model-basics",
+        "poet2-model-basics",
+        "progen2-model-basics",
+        "protbert-model-basics",
+        "protein-benchmark-split-audit",
+        "protein-model-selection",
+        "protein-mutation-ddg-curation-and-evaluation",
+        "proteinbert-model-basics",
+        "proteinmpnn-model-basics",
+        "prott5-model-basics",
+        "prott5-offline-embeddings",
+        "real-label-grouped-audit",
+        "residue-embedding-handoff",
+        "saprot-model-basics",
+        "tranception-model-basics"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Select and verify specific PLM checkpoint contracts (ESM-2/3/C/1v/IF1, ProtT5, SaProt, PoET, ProGen2, Ankh, CARP, Tranception)",
+          "skill_ids": [
+            "ankh-model-basics",
+            "carp-model-basics",
+            "esm-if1-model-basics",
+            "esm1v-model-basics",
+            "esm2-model-basics",
+            "esm3-model-basics",
+            "esmc-model-basics",
+            "msa-transformer-model-basics",
+            "poet-model-basics",
+            "poet2-model-basics",
+            "progen2-model-basics",
+            "protbert-model-basics",
+            "protein-model-selection",
+            "proteinbert-model-basics",
+            "proteinmpnn-model-basics",
+            "prott5-model-basics",
+            "saprot-model-basics",
+            "tranception-model-basics"
+          ]
+        },
+        {
+          "when": "Extract residue/pooled embeddings, multimodal features, or masked variant scores",
+          "skill_ids": [
+            "esm-token-pooling",
+            "esm2-residue-embeddings",
+            "esmc-offline-embeddings",
+            "plm-embedding-analysis",
+            "plm-feature-fusion",
+            "plm-masked-variant-scoring",
+            "plm-multimodal-fusion",
+            "plm-multimodal-prompt-intake",
+            "plm-representation-contracts",
+            "prott5-offline-embeddings",
+            "residue-embedding-handoff"
+          ]
+        },
+        {
+          "when": "Train adapters/task heads and audit benchmark splits, ΔΔG antisymmetry, and ensembles",
+          "skill_ids": [
+            "enzyme-substrate-prediction-benchmark",
+            "mutation-prediction-cohort-replay",
+            "native-plm-training-resume",
+            "plm-adaptation-design",
+            "plm-adapter-identity-cache",
+            "plm-downstream-evaluation",
+            "plm-evaluation-and-ensembles",
+            "plm-parameter-efficient-tuning",
+            "plm-supervised-task-heads",
+            "plm-task-head-checkpoint-resume",
+            "plm-training-data-and-checkpoint-audit",
+            "plm-training-input-runtime",
+            "plm-window-cache-audit",
+            "protein-benchmark-split-audit",
+            "protein-mutation-ddg-curation-and-evaluation",
+            "real-label-grouped-audit"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Pinned package/checkpoint/tokenizer identity, exact layer index, and BOS/EOS/PAD exclusion verification",
+        "Leakage-free homology splits, seed/checkpoint resume state, and stratified evaluation metrics"
+      ],
+      "scope": "Scientific protein language model selection, representation, adaptation, and evaluation route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "audit-biophysical-binding-and-spectrometry",
+      "title": "Audit biophysical binding, spectroscopy, scattering, and structural mass spectrometry",
+      "when_to_use": "Experimental ITC, SPR/BLI, fluorescence, CD/FTIR/Raman, NMR, SAXS, thermal stability, chromatography, or native/cross-linking/HDX MS datasets require quantitative review.",
+      "scientific_skill_ids": [
+        "circular-dichroism-spectrum-qc",
+        "competitive-chemoproteomics-analysis",
+        "cross-linking-ms-review",
+        "enzyme-kinetics-review",
+        "enzymeml-model-interoperability",
+        "experimental-ensemble-backcalculation",
+        "fluorescence-anisotropy-binding",
+        "fret-distance-analysis",
+        "hdx-ms-peptide-uptake-review",
+        "itc-binding-isotherm-review",
+        "kinetic-parameter-inference-identifiability",
+        "native-ms-charge-envelope-review",
+        "nmr-chemical-shift-mapping",
+        "nmr-ensemble-restraint-review",
+        "protein-ftir-raman-review",
+        "saxs-fit-review",
+        "sec-mals-profile-review",
+        "spr-bli-binding-kinetics",
+        "thermal-proteome-target-engagement",
+        "thermal-shift-assay-review"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Binding isotherms and kinetics (ITC, SPR/BLI, fluorescence anisotropy, enzyme kinetics)",
+          "skill_ids": [
+            "itc-binding-isotherm-review",
+            "spr-bli-binding-kinetics",
+            "fluorescence-anisotropy-binding",
+            "enzyme-kinetics-review",
+            "kinetic-parameter-inference-identifiability"
+          ]
+        },
+        {
+          "when": "Spectroscopy, scattering, NMR, chromatography, and thermal stability",
+          "skill_ids": [
+            "circular-dichroism-spectrum-qc",
+            "nmr-chemical-shift-mapping",
+            "nmr-ensemble-restraint-review",
+            "protein-ftir-raman-review",
+            "saxs-fit-review",
+            "sec-mals-profile-review",
+            "thermal-proteome-target-engagement",
+            "thermal-shift-assay-review"
+          ]
+        },
+        {
+          "when": "Structural mass spectrometry and target engagement (native MS, XL-MS, HDX-MS, TPP, chemoproteomics)",
+          "skill_ids": [
+            "competitive-chemoproteomics-analysis",
+            "cross-linking-ms-review",
+            "hdx-ms-peptide-uptake-review",
+            "native-ms-charge-envelope-review",
+            "thermal-proteome-target-engagement"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Sample/blank/buffer/temperature provenance, exact units, and control-matched baseline handling",
+        "Identifiability checks (Wiseman c-value, dissociation decay, Guinier q*Rg) and fit residual diagnostics"
+      ],
+      "scope": "Scientific experimental-biophysics quantitative review route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "evaluate-drug-discovery-sar-and-safety",
+      "title": "Audit drug-discovery SAR, QSAR splits, kinetics, ADME/PK, and translational target evidence",
+      "when_to_use": "Compound series require assay interference triage, SAR/MMP analysis, QSAR scaffold-split validation, PK/PBPK exposure review, or genetic/clinical target evidence.",
+      "scientific_skill_ids": [
+        "adme-endpoint-context-curation",
+        "adme-pk-exposure-validation",
+        "admet-lead-optimization-review",
+        "assay-aware-affinity-modeling",
+        "assay-interference-review",
+        "binding-engagement-response-reconciliation",
+        "bioactivity-record-curation",
+        "concentration-response-fit",
+        "covalent-inhibitor-kinetics-review",
+        "drug-combination-response-review",
+        "drug-target-evidence-review",
+        "genetic-target-evidence",
+        "growth-rate-cellular-drug-response",
+        "induced-proximity-evidence-review",
+        "lead-series-prioritization",
+        "metabolism-and-safety-triage",
+        "pbpk-qsp-exposure-interpretation",
+        "pharmacophore-fragment-screening",
+        "protein-ligand-multimodal-training",
+        "qsar-applicability-calibration-review",
+        "reaction-retrosynthesis-checks",
+        "sar-matched-molecular-pairs",
+        "scaffold-split-qsar-validation",
+        "selectivity-panel-review",
+        "synthesis-and-sourcing-review",
+        "variant-aware-drug-response",
+        "txgemma-therapeutic-property-triage"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Assay curation, interference triage, covalent/combination kinetics, and selectivity",
+          "skill_ids": [
+            "assay-aware-affinity-modeling",
+            "assay-interference-review",
+            "bioactivity-record-curation",
+            "concentration-response-fit",
+            "covalent-inhibitor-kinetics-review",
+            "drug-combination-response-review",
+            "pharmacophore-fragment-screening",
+            "selectivity-panel-review"
+          ]
+        },
+        {
+          "when": "SAR/MMP, QSAR calibration/scaffold splits, synthesis, and lead prioritization",
+          "skill_ids": [
+            "admet-lead-optimization-review",
+            "assay-aware-affinity-modeling",
+            "lead-series-prioritization",
+            "qsar-applicability-calibration-review",
+            "reaction-retrosynthesis-checks",
+            "sar-matched-molecular-pairs",
+            "scaffold-split-qsar-validation",
+            "synthesis-and-sourcing-review"
+          ]
+        },
+        {
+          "when": "ADME/PK/PBPK exposure, permeability, induced proximity, genetic/variant target evidence",
+          "skill_ids": [
+            "adme-endpoint-context-curation",
+            "adme-pk-exposure-validation",
+            "admet-lead-optimization-review",
+            "drug-target-evidence-review",
+            "genetic-target-evidence",
+            "induced-proximity-evidence-review",
+            "metabolism-and-safety-triage",
+            "pbpk-qsp-exposure-interpretation",
+            "variant-aware-drug-response"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Standardized compound identities, matched assay conditions, and scaffold/temporal split boundaries",
+        "Missingness/conflict tables, exposure units, and explicit separation of potency, selectivity, and safety evidence"
+      ],
+      "scope": "Scientific drug-discovery SAR, QSAR, ADME/PK, and translational-evidence route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "audit-statistical-rigor-curation-and-reproducibility",
+      "title": "Audit statistical rigor, dataset curation, citations, and numerical reproducibility",
+      "when_to_use": "A scientific study, benchmark, supplementary dataset, bibliography, or crashed/diverged run requires cross-cutting methodological rigor and triage.",
+      "scientific_skill_ids": [
+        "experimental-and-statistical-rigor-audit",
+        "scientific-dataset-curation-and-provenance",
+        "literature-and-citation-verification",
+        "numerical-reproducibility-and-failure-triage",
+        "scientific-tabular-contracts",
+        "scientific-fit-identifiability"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Audit benchmark splits, data leakage, multiplicity, controls, and statistical power",
+          "skill_ids": [
+            "experimental-and-statistical-rigor-audit",
+            "scientific-fit-identifiability"
+          ]
+        },
+        {
+          "when": "Extract and normalize supplementary/assay tables with row-level provenance",
+          "skill_ids": [
+            "scientific-dataset-curation-and-provenance",
+            "scientific-tabular-contracts"
+          ]
+        },
+        {
+          "when": "Verify DOIs/PMIDs/retractions and claim-to-source entailment",
+          "skill_ids": [
+            "literature-and-citation-verification"
+          ]
+        },
+        {
+          "when": "Triage NaN/OOM/SIGILL/CUDA/library crashes and seed determinism before rerunning",
+          "skill_ids": [
+            "numerical-reproducibility-and-failure-triage"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Split-clustering & multiplicity receipts, raw-file SHA-256 dataset curation funnel, and per-citation entailment table",
+        "Preserved failed-run log/accounting diagnosis and minimal isolated reproducer receipt"
+      ],
+      "scope": "Cross-cutting general scientific-execution rigor, provenance, and failure-triage route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "query-public-databases-and-open-google-science-models",
+      "title": "Query public biophysics APIs and open Google/DeepMind science models",
+      "when_to_use": "A workflow combines live free public database lookups (AFDB/AlphaMissense, PDB, UniProt, PubChem, ChEMBL, ClinVar, gnomAD) with open Google DeepMind research tools (AlphaGenome, TxGemma, CellGemma).",
+      "scientific_skill_ids": [
+        "biophysics-database-api-lookup",
+        "afdb-alphamissense-api-lookup",
+        "alphagenome-regulatory-variant-review",
+        "txgemma-therapeutic-property-triage",
+        "cellgemma-single-cell-perturbation",
+        "predicted-structure-evidence",
+        "database-evidence-integration"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Fetch and reconcile RCSB PDB, UniProt/SIFTS, PubChem, ChEMBL, ClinVar, gnomAD, STRING, Reactome",
+          "skill_ids": [
+            "biophysics-database-api-lookup",
+            "database-evidence-integration"
+          ]
+        },
+        {
+          "when": "Query AFDB structures/PAE and AlphaMissense or AlphaGenome variant predictions",
+          "skill_ids": [
+            "afdb-alphamissense-api-lookup",
+            "alphagenome-regulatory-variant-review",
+            "predicted-structure-evidence"
+          ]
+        },
+        {
+          "when": "Run open-weight TxGemma (ADMET triage) or CellGemma (single-cell perturbations)",
+          "skill_ids": [
+            "txgemma-therapeutic-property-triage",
+            "cellgemma-single-cell-perturbation"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Retrieval UTC date, canonical accession crosswalk (UniProt/SIFTS, InChIKey, GRCh38), and license/ToS compliance notes",
+        "Domain-applicability and baseline checks (delta-from-control, Tanimoto applicability, non-clinical disclaimers)"
+      ],
+      "scope": "Free public biophysics API and open-science model bridge route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
+    },
+    {
+      "id": "run-msa-and-ml-vs-physics-docking-triage",
+      "title": "Stage local MSAs and audit ML-scored versus physics-based ligand docking",
+      "when_to_use": "A pipeline generates local MMseqs2/ColabFold MSAs for complex predictors or compares GNINA/DiffDock ML docking against AutoDock Vina physics scoring and pose QA.",
+      "scientific_skill_ids": [
+        "msa-generation-mmseqs2-colabfold",
+        "colabfold-prediction-workflow",
+        "gnina-ml-docking-vs-physics-audit",
+        "small-molecule-pose-qa",
+        "vina-receptor-intake",
+        "vina-ligand-curation",
+        "diffdock-ligand-docking"
+      ],
+      "execution_skill_ids": [],
+      "palmetto_skill_ids": [],
+      "branches": [
+        {
+          "when": "Stage CPU local MMseqs2/ColabFold MSAs and audit Neff depth and pairing",
+          "skill_ids": [
+            "msa-generation-mmseqs2-colabfold",
+            "colabfold-prediction-workflow"
+          ]
+        },
+        {
+          "when": "Compare GNINA CNNscore/CNNaffinity and DiffDock against Vina physics and pose QA",
+          "skill_ids": [
+            "gnina-ml-docking-vs-physics-audit",
+            "small-molecule-pose-qa",
+            "vina-receptor-intake",
+            "vina-ligand-curation",
+            "diffdock-ligand-docking"
+          ]
+        }
+      ],
+      "handoff_evidence": [
+        "Local MSA database snapshot, row-0 sequence match, Neff depth, and pairing mode",
+        "Symmetry-corrected RMSD, stereo/clash checks, and side-by-side Vina vs CNNscore/CNNaffinity table"
+      ],
+      "scope": "Open-source MSA staging and ML-vs-physics docking validation route.",
+      "agent_workflow": "https://github.com/cosmicprawin-ux/compbio-agent/blob/main/WORKFLOWS.md"
     }
   ]
 }

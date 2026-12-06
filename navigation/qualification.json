@@ -3,7 +3,7 @@
   "scope": "Per-skill source and evidence qualifications.",
   "source_documents": {
     "qualification": "QUALIFICATION.md",
-    "validation": "VALIDATION.md",
+    "validation": "docs/VALIDATION.md",
     "public_source_index": "citations/refinement-review.json"
   },
   "entries": [
@@ -100,6 +100,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/admet-lead-optimization-review.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "afdb-alphamissense-api-lookup",
+      "path": "skills/structure-prediction/confidence/afdb-alphamissense-api-lookup/SKILL.md",
+      "layer": "scientific",
+      "subject": "structure-prediction",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/afdb-alphamissense-api-lookup.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -233,6 +252,25 @@
         "material_source_review": "source-verified-revised"
       },
       "public_references": "citations/by-skill/alphafold3-prediction-workflow.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "alphagenome-regulatory-variant-review",
+      "path": "skills/scientific-evidence/variants-and-disease/alphagenome-regulatory-variant-review/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-evidence",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/alphagenome-regulatory-variant-review.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -730,6 +768,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "biophysics-database-api-lookup",
+      "path": "skills/scientific-evidence/database-integration/biophysics-database-api-lookup/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-evidence",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/biophysics-database-api-lookup.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "biopython-fasta-mapping",
       "path": "skills/sequence-bioinformatics/residue-mapping/biopython-fasta-mapping/SKILL.md",
       "layer": "scientific",
@@ -1031,6 +1088,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/cdk2-apo-holo-review.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "cellgemma-single-cell-perturbation",
+      "path": "skills/transcriptomics/single-cell/cellgemma-single-cell-perturbation/SKILL.md",
+      "layer": "scientific",
+      "subject": "transcriptomics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/cellgemma-single-cell-perturbation.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -1430,6 +1506,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/continuum-electrostatics-energy-review.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "continuum-pka-propka-delphi-review",
+      "path": "skills/structural-biology/chemical-preparation/continuum-pka-propka-delphi-review/SKILL.md",
+      "layer": "scientific",
+      "subject": "structural-biology",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/continuum-pka-propka-delphi-review.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -2136,6 +2231,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "experimental-and-statistical-rigor-audit",
+      "path": "skills/scientific-computing/fitting/experimental-and-statistical-rigor-audit/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-computing",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/experimental-and-statistical-rigor-audit.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "experimental-ensemble-backcalculation",
       "path": "skills/experimental-biophysics/ensembles/experimental-ensemble-backcalculation/SKILL.md",
       "layer": "scientific",
@@ -2228,6 +2342,25 @@
         "material_source_review": "source-verified-revised"
       },
       "public_references": "citations/by-skill/fluorescence-anisotropy-binding.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "foldseek-structural-homology-search",
+      "path": "skills/sequence-bioinformatics/search/foldseek-structural-homology-search/SKILL.md",
+      "layer": "scientific",
+      "subject": "sequence-bioinformatics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/foldseek-structural-homology-search.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -2399,6 +2532,25 @@
         "material_source_review": "source-verified-revised"
       },
       "public_references": "citations/by-skill/glycan-connectivity-curation.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "gnina-ml-docking-vs-physics-audit",
+      "path": "skills/docking-and-screening/ligand-docking/gnina-ml-docking-vs-physics-audit/SKILL.md",
+      "layer": "scientific",
+      "subject": "docking-and-screening",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/gnina-ml-docking-vs-physics-audit.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -2896,6 +3048,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "literature-and-citation-verification",
+      "path": "skills/scientific-evidence/citations-and-memory/literature-and-citation-verification/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-evidence",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/literature-and-citation-verification.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "markov-state-kinetic-validation",
       "path": "skills/molecular-dynamics/04-estimate-thermodynamics-or-kinetics/markov-state-kinetic-validation/SKILL.md",
       "layer": "scientific",
@@ -3295,6 +3466,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "msa-generation-mmseqs2-colabfold",
+      "path": "skills/structure-prediction/inputs/msa-generation-mmseqs2-colabfold/SKILL.md",
+      "layer": "scientific",
+      "subject": "structure-prediction",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/msa-generation-mmseqs2-colabfold.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "msa-query-provenance",
       "path": "skills/structure-prediction/provenance/msa-query-provenance/SKILL.md",
       "layer": "scientific",
@@ -3580,6 +3770,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "numerical-reproducibility-and-failure-triage",
+      "path": "skills/scientific-computing/data/numerical-reproducibility-and-failure-triage/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-computing",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/numerical-reproducibility-and-failure-triage.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "openfold-prediction-workflow",
       "path": "skills/structure-prediction/predictors/openfold-prediction-workflow/SKILL.md",
       "layer": "scientific",
@@ -3618,6 +3827,44 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "openmm-minimization-equilibration",
+      "path": "skills/molecular-dynamics/02-run-or-resume/openmm-minimization-equilibration/SKILL.md",
+      "layer": "scientific",
+      "subject": "molecular-dynamics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/openmm-minimization-equilibration.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "openmm-production",
+      "path": "skills/molecular-dynamics/02-run-or-resume/openmm-production/SKILL.md",
+      "layer": "scientific",
+      "subject": "molecular-dynamics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/openmm-production.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "openmm-restart",
       "path": "skills/molecular-dynamics/02-run-or-resume/openmm-restart/SKILL.md",
       "layer": "scientific",
@@ -3634,6 +3881,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/openmm-restart.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "openmm-system-preparation",
+      "path": "skills/molecular-dynamics/01-prepare-system/openmm-system-preparation/SKILL.md",
+      "layer": "scientific",
+      "subject": "molecular-dynamics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/openmm-system-preparation.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -4109,6 +4375,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/plm-window-cache-audit.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "plumed-collective-variable-audit",
+      "path": "skills/molecular-dynamics/04-estimate-thermodynamics-or-kinetics/plumed-collective-variable-audit/SKILL.md",
+      "layer": "scientific",
+      "subject": "molecular-dynamics",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/plumed-collective-variable-audit.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -4603,6 +4888,25 @@
         "material_source_review": "source-verified-retained"
       },
       "public_references": "citations/by-skill/protein-model-selection.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "protein-mutation-ddg-curation-and-evaluation",
+      "path": "skills/protein-language-models/evaluation/protein-mutation-ddg-curation-and-evaluation/SKILL.md",
+      "layer": "scientific",
+      "subject": "protein-language-models",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/protein-mutation-ddg-curation-and-evaluation.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
@@ -5461,6 +5765,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "scientific-dataset-curation-and-provenance",
+      "path": "skills/scientific-computing/data/scientific-dataset-curation-and-provenance/SKILL.md",
+      "layer": "scientific",
+      "subject": "scientific-computing",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/scientific-dataset-curation-and-provenance.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "scientific-fit-identifiability",
       "path": "skills/scientific-computing/fitting/scientific-fit-identifiability/SKILL.md",
       "layer": "scientific",
@@ -6126,6 +6449,25 @@
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {
+      "id": "structure-quality-molprobity-audit",
+      "path": "skills/structural-biology/experimental-validation/structure-quality-molprobity-audit/SKILL.md",
+      "layer": "scientific",
+      "subject": "structural-biology",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/structure-quality-molprobity-audit.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
       "id": "structure-selection-provenance-audit",
       "path": "skills/structure-prediction/selection/structure-selection-provenance-audit/SKILL.md",
       "layer": "scientific",
@@ -6484,6 +6826,25 @@
         "material_source_review": "source-verified-revised"
       },
       "public_references": "citations/by-skill/tranception-model-basics.md",
+      "material_claim_ledger": "citations/refinement-review.json"
+    },
+    {
+      "id": "txgemma-therapeutic-property-triage",
+      "path": "skills/drug-discovery/predictive-models/txgemma-therapeutic-property-triage/SKILL.md",
+      "layer": "scientific",
+      "subject": "drug-discovery",
+      "recorded_catalog_qualification": {
+        "scope": "instructional_procedure_only",
+        "bundled_executable_helpers": false,
+        "native_validation": "not_established_by_this_public_package",
+        "scientific_or_agent_benefit": "not_established_by_packaging",
+        "currency_review": {
+          "cutoff": "2026-12-05",
+          "version_sensitive_update_retained": true
+        },
+        "material_source_review": "source-verified-retained"
+      },
+      "public_references": "citations/by-skill/txgemma-therapeutic-property-triage.md",
       "material_claim_ledger": "citations/refinement-review.json"
     },
     {

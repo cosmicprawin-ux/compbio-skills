@@ -14,10 +14,12 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For renderer/platform portability, read [public source metadata](../../../../citations/by-skill/vmd-headless-render.md). Select a renderer profile for the actual operating system, graphics backend and version.
+- For renderer/platform portability: Select a renderer profile for the actual operating system, graphics backend and version.
 
 These checks preserve the original native/evidence scope.
 
-For a separately installed compatible VMD build, bind molecule/model/chain/atom selection and rendering settings to the source. Reopen selected coordinate identities before rendering, select a supported renderer and inspect the actual image content at its intended size. A successful process, file signature or nonblank image is not semantic content or scientific validation; no Tcl/renderer helper or prior image is bundled.
+For a separately installed compatible VMD build, bind molecule/model/chain/atom selection and rendering settings to the source. Reopen selected coordinate identities before rendering, select a supported renderer and inspect the actual image content at its intended size.
+
+A successful process, file signature or nonblank image is not semantic content or scientific validation; no Tcl/renderer helper or prior image is bundled.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/vmd-headless-render.md)

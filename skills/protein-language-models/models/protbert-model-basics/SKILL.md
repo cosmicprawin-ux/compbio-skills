@@ -21,14 +21,14 @@ Public model cards and ProtTrans documentation were collected; new runtime valid
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/protbert-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-For the named ProtBERT release use uppercase, space-separated residues with the documented rare-residue normalization and BERT special-token positions. Pin UniRef100 versus BFD checkpoint/tokenizer together and read exact vocabulary/position/layer widths from that config. Return original/normalized sequence mapping, tokenizer offsets, model/layer/pooling and residue or pooled output shape. Training context length, a runtime truncation policy and a window aggregation policy are separate facts.
+For the named ProtBERT release use uppercase, space-separated residues with the documented rare-residue normalization and BERT special-token positions. Pin UniRef100 versus BFD checkpoint/tokenizer together and read exact vocabulary/position/layer widths from that config. Return original/normalized sequence mapping, tokenizer offsets, model/layer/pooling and residue or pooled output shape.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/protbert-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Training context length, a runtime truncation policy and a window aggregation policy are separate facts.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protbert-model-basics.md)

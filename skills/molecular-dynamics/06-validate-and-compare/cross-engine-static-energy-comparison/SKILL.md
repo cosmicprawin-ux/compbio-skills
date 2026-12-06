@@ -14,11 +14,9 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 ## Additional decision checks
 
-- For endpoint mm/pbsa and mm/gbsa interpretation, read [public source metadata](../../../../citations/by-skill/cross-engine-static-energy-comparison.md). Bind endpoint calculations to a matched complex/receptor/ligand topology policy and snapshot selection.
-- For coordinate/energy interoperability beyond a vacuum ligand, read [public source metadata](../../../../citations/by-skill/cross-engine-static-energy-comparison.md). At identical coordinates match nonbonded conventions, exclusions, 1-4 scaling, constraints, periodic settings and precision before comparing engines.
+- For endpoint mm/pbsa and mm/gbsa interpretation: Bind endpoint calculations to a matched complex/receptor/ligand topology policy and snapshot selection.
+- For coordinate/energy interoperability beyond a vacuum ligand: At identical coordinates match nonbonded conventions, exclusions, 1-4 scaling, constraints, periodic settings and precision before comparing engines.
 
 These checks preserve the original native/evidence scope.
-
-Source materials and tools retain their own rights.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/cross-engine-static-energy-comparison.md)

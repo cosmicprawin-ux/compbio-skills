@@ -12,7 +12,9 @@ description: "Reconcile declared protein disulfide connectivity with explicit su
 
 ## Applicable decision details
 
-Choose alternate partners as one coherent conformer and apply any crystallographic symmetry before interpreting a connection distance; do not combine exclusive alternate sulfur coordinates. Report unresolved symmetry/annotation separately while retaining any supported partial audit. Zero cysteine/zero deposited bonds, as in the ubiquitin control, is a valid negative result. An unassigned short sulfur contact remains a candidate, not a proven new disulfide or redox-state assignment.
+Choose alternate partners as one coherent conformer and apply any crystallographic symmetry before interpreting a connection distance; do not combine exclusive alternate sulfur coordinates. Report unresolved symmetry/annotation separately while retaining any supported partial audit. Zero cysteine/zero deposited bonds, as in the ubiquitin control, is a valid negative result.
+
+An unassigned short sulfur contact remains a candidate, not a proven new disulfide or redox-state assignment.
 
 Three deposited pairs each in1CRN/1EJG plus zero-cysteine1UBQ and missing/ambiguous/crystal-mate negatives; unsupported symmetry remains unresolved, not resolved by close geometry.
 

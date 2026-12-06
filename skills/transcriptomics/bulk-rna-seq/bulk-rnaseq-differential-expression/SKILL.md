@@ -3,22 +3,51 @@ name: bulk-rnaseq-differential-expression
 description: "Fit and review bulk RNA-seq differential-expression models with explicit contrasts, biological units, tested genes and uncertainty."
 ---
 
-# Models contrasts effects and FDR
-Start from a count-intake and study-design audit. Define the biological estimand, numerator/denominator, population, covariates, independent units and exclusion policy before looking at significant genes.
+# Bulk RNA-seq Differential Expression Modeling
 
-1. Construct and inspect the design matrix, named factor levels and explicit contrast. Require finite values, full column rank, estimable contrast and residual degrees of freedom. A donor term belongs only to verified repeated samples; batch adjustment cannot separate perfectly aliased biology and technical factors. Do not invent independence or pairing to repair a design.
-2. Pick a version-compatible workflow. The tested reference here is edgeR 4.6.3 / limma 3.64.3: DGEList, design-aware filterByExpr, recomputed library sizes, TMM factors, robust dispersion/QL fitting, then glmQLFTest with an explicit contrast. Record exact arguments; newer manual defaults can differ. TMM adjusts effective library sizes under composition assumptions; inspect sample composition, library size and sample structure rather than assuming normalization repairs the experiment. Relative library normalization cannot establish absolute global RNA output per cell: a widespread same-direction shift can require an independent scaling reference such as appropriately designed spike-ins.
-3. limma-voom is a documented alternative using mean–variance observation weights on log-counts, followed by linear modeling. DESeq2 is documented here but not installed or natively tested; use its supported count/tximport route, design, contrasts and shrinkage procedure only in a compatible environment. These choices are alternatives, not methods to cherry-pick until a preferred result appears.
-4. Preserve the complete tested table, filtering mask, normalization, model object, contrast and session. State log2 fold-change direction, uncertainty/statistic and method-specific interpretation. Do not present QL F as a confidence interval. Missing P/adjusted P values remain missing with a method-specific reason; never replace them with zero.
-5. Report effect size with multiplicity-adjusted evidence and tested-universe size. BH FDR is not a per-gene probability of truth or biological importance. A significance test against zero plus an ad hoc fold-change cutoff does not test a nonzero effect threshold; use a documented threshold-testing procedure such as glmTreat when that is the actual question.
-6. Check contrast reversal (logFC changes sign, two-sided P values unchanged), BH adjustment arithmetic and key-based sample ordering. Assess low counts, influential/outlier samples and model diagnostics. These checks establish implementation consistency, not biological accuracy, guaranteed FDR control or causal target validation.
+Fit and audit bulk RNA-seq count models (`edgeR`, `limma-voom`, or `DESeq2`) with full-rank design matrices, explicit contrasts, preserved tested universes, and disciplined FDR/effect-size interpretation.
 
-Bind the actual biological units, sample design, baseline/contrast direction, model rank and residual degrees of freedom. A small worked fit cannot establish study power or equivalence to a different published analysis.
+## Decision Procedure & Commands
 
-Return the complete tested result table, filtering mask, native model/session, contrast and diagnostics. An empty discovery set remains a valid result with its tested universe; native fit completion and BH arithmetic do not establish causal genes or adequate biological power.
+1. **Freeze biological estimand and design matrix before inspecting genes:** Define numerator/denominator contrast, independent biological replicates (add a donor term ONLY for verified repeated measures; batch adjustment cannot rescue perfectly aliased batch/condition), covariates, and filtering policy. Verify full column rank and residual degrees of freedom (`df > 0`).
+2. **Choose ONE version-pinned count workflow** (do not cherry-pick across `edgeR`, `limma-voom`, and `DESeq2` until preferred genes appear):
 
-## Count-model version boundary
+```r
+# edgeR quasi-likelihood (pin version; note edgeR 4.8/4.10/5.0 dispersion & voomLmFit changes):
+library(edgeR)
+y <- DGEList(counts = raw_counts, samples = meta)
+keep <- filterByExpr(y, design = design)
+y <- calcNormFactors(y[keep, , keep.lib.sizes = FALSE], method = "TMM")
+y <- estimateDisp(y, design, robust = TRUE)
+fit <- glmQLFit(y, design, robust = TRUE)
+res <- topTags(glmQLFTest(fit, contrast = contrast_vec), n = Inf, sort.by = "none")$table
+# DESeq2 alternative (with shrinkage):
+# dds <- DESeq(DESeqDataSetFromMatrix(raw_counts, meta, design = ~ batch + condition))
+# res <- lfcShrink(dds, coef = "condition_treated_vs_ctrl", type = "apeglm")
+```
 
-Keep the edgeR4.6.3/limma3.64.3 result tied to its original arguments. Before adopting newer edgeR, inspect version-matched dispersion and smoothing behavior: 4.10.0 NEWS (2026-04-28) changes preset-dispersion capping and reuse of trended dispersions for glmQLFit(legacy=FALSE), while4.8 changed smoothing defaults. The5.0.0 NEWS entry (2026-11-25) moves voomLmFit from edgeR to limma and changes catch-family import/offset options. Record explicit settings and compare fitted dispersions and the keyed effect table; a new NEWS entry does not qualify a rerun. DESeq2 remains a supported alternative with its own count/import/design contract. [Official edgeR NEWS](https://bioconductor.org/packages/release/bioc/news/edgeR/NEWS).
+3. **Run algebraic and diagnostic controls:** Confirm contrast reversal flips `log2FC` sign with identical two-sided `P`-values, verify sample-column key alignment against metadata, check MDS/PCA/BCV/dispersion plots for outliers, and keep missing `P`/`padj` values as `NA` (never replace `NA` with `0`).
+4. **Check version boundaries (through 2026-11-29):** Record exact R/Bioconductor versions ([edgeR NEWS](https://bioconductor.org/packages/release/bioc/news/edgeR/NEWS): `edgeR 4.8/4.10` updated dispersion capping/smoothing defaults for `glmQLFit(legacy=FALSE)`; `edgeR 5.0.0` moved `voomLmFit` to `limma`).
+
+## Sanity Ranges & Worked Checks
+
+| Check / Concept | Expected Contract | Common Pitfall |
+| --- | --- | --- |
+| Raw count input | Unnormalized integer counts (or `tximport` length offsets) | Passing TPM/FPKM/log-CPM into `DESeq2` or `edgeR` invalidates NB variance |
+| Design matrix rank | `qr(design)$rank == ncol(design)` and `ncol(counts) > ncol(design)` | Confounded batch/condition drops columns silently |
+| Contrast reversal | `logFC(B vs A) == -logFC(A vs B)`, identical `PValue` | Sign mismatch flips up- vs down-regulated biology |
+| Threshold testing (`|logFC| > δ`) | Use `glmTreat(fit, lfc=δ)` or `DESeq2::results(lfcThreshold=δ)` | Post-hoc `|logFC| > 1 & FDR < 0.05` does NOT test a nonzero null |
+| BH `FDR` / `padj` | Expected false-discovery proportion across tested set | NOT a per-gene posterior probability of truth or biological importance |
+| Global RNA shift | Relative normalization (TMM/median-of-ratios) assumes most genes unchanged | Widespread unidirectional transcription shift requires spike-in scaling |
+
+## Stop / Reject Conditions
+
+- **Reject** feeding TPM/FPKM or pre-normalized matrices into negative-binomial count models (`edgeR`/`DESeq2`).
+- **Reject** replacing `NA` adjusted p-values (from independent filtering or outlier flags) with `0` or omitting the total tested-gene denominator (`nrow(res)`).
+- **Stop** if batch and condition are completely confounded or if technical lanes were treated as independent biological replicates (`pseudoreplication`).
+
+## Acceptance Output
+
+Return R/Bioconductor `sessionInfo()`, design formula/rank/df, explicit contrast direction, filtering mask (`n_input -> n_tested`), normalization method, complete keyed result table (preserving `NA`s), contrast-reversal check, and power/causal limits (an empty discovery set is a valid outcome).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/bulk-rnaseq-differential-expression.md)

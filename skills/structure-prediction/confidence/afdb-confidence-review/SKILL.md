@@ -16,6 +16,4 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 Report accession/fragment/release/coverage with separate metadata, coordinates and PAE availability. Preserve actual access failures and unsupported readbacks. A global reported confidence mean cannot be fabricated into per-residue confidence or a native PAE map.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/afdb-confidence-review.md) records changes and actual inspected sources; the public citation page supplies source context.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/afdb-confidence-review.md)

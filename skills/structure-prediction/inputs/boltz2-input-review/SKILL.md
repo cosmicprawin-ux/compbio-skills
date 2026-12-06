@@ -15,12 +15,14 @@ description: "Check a Boltz-2 YAML input against the intended protein sequence, 
 
 ## Additional decision checks
 
-- For broader input chemistry/stoichiometry and output pairing, read [public source metadata](../../../../citations/by-skill/boltz2-input-review.md). Bind input constructs, copies, ligand states and ions to actual output components using tool-specific chain/token/atom mappings.
+- For broader input chemistry/stoichiometry and output pairing: Bind input constructs, copies, ligand states and ions to actual output components using tool-specific chain/token/atom mappings.
 
 Return YAML digest and per-state component inventory with multiplicities, chemical identity and declared MSA mode. Verify required ions/cofactors and state changes explicitly. Empty-MSA or single-seed settings define information supplied, not universal accuracy.
 
 ## Release-sensitive decision checks
 
-For contact/pocket conditioning, record whether it is a soft input or an enforced potential, the native residue/atom indexing and the actual code release. The v2.2.0 notes (2025-07-15) report repairs to contact/pocket conditioning; a successfully parsed older YAML is insufficient evidence that its requested conditioning acted. Preserve that older result and check condition satisfaction before reusing it as a constrained result.
+For contact/pocket conditioning, record whether it is a soft input or an enforced potential, the native residue/atom indexing and the actual code release. The v2.2.0 notes (2025-07-15) report repairs to contact/pocket conditioning; a successfully parsed older YAML is insufficient evidence that its requested conditioning acted.
+
+Preserve that older result and check condition satisfaction before reusing it as a constrained result.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/boltz2-input-review.md)

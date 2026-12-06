@@ -16,7 +16,7 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For ms uncertainty and assignment ambiguity, read [public source metadata](../../../../citations/by-skill/native-ms-charge-envelope-review.md). Keep MS identification/assignment levels, charge/adduct conventions, peptide/protein mapping and replicate dependencies explicit.
+- For ms uncertainty and assignment ambiguity: Keep MS identification/assignment levels, charge/adduct conventions, peptide/protein mapping and replicate dependencies explicit.
 
 These checks preserve the original native/evidence scope.
 

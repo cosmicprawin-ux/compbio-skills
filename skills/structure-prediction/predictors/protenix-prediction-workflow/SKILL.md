@@ -14,17 +14,15 @@ Protenix JSON schema, selected named checkpoint, chemical components, optional p
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/protenix-prediction-workflow.md) for architecture, release differences, examples and the tested boundary.
-
-No separate runtime or forward pass established in this wave.
-
 The pinned public README explicitly restricts Protenix-v2 weight redistribution. This collection contains public documents, not v2 weights or an accepted license. No Protenix execution is established here.
 
 ## Additional decision checks
 
-- For operational depth of documented predictors, read [public source metadata](../../../../citations/by-skill/protenix-prediction-workflow.md). Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
+- For operational depth of documented predictors: Distinguish installed/importable assets, successful model load, native forward, export/readback and default-quality inference.
 
-For the pinned JSON, preserve the top-level list, entity copies and explicit IDs. Covalent entity/copy/residue positions are one-based, while numeric atom indices for SMILES/FILE ligands start at zero. The schema can accept polymer–polymer links that the model does not reliably realize; the documented cyclic-peptide head-to-tail and cysteine disulfide exceptions do not qualify arbitrary crosslinks. Contact/pocket constraints are soft guidance and need an output geometry check.
+For the pinned JSON, preserve the top-level list, entity copies and explicit IDs. Covalent entity/copy/residue positions are one-based, while numeric atom indices for SMILES/FILE ligands start at zero. The schema can accept polymer–polymer links that the model does not reliably realize; the documented cyclic-peptide head-to-tail and cysteine disulfide exceptions do not qualify arbitrary crosslinks.
+
+Contact/pocket constraints are soft guidance and need an output geometry check.
 
 Return the selected release/checkpoint, reviewed schema/features and seed/sample confidence mapping. The documented v1 default 2021-09-30 and applied 2025-06-30 training cutoffs belong to different named checkpoints; retain the corresponding records rather than collapsing them into one date.
 

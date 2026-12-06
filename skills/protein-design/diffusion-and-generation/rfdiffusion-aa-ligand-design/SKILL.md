@@ -14,15 +14,11 @@ Mapped input PDB ligand residue/atoms, selected protein motif, contig/length set
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/rfdiffusion-aa-ligand-design.md) for architecture, release differences, examples and the tested boundary.
-
-No separate runtime or forward pass established in this wave.
-
 The README explicitly says generated sequence identities outside the supplied motif are not meaningful. Do not use them directly as designed FASTA. No RFdiffusionAA model was executed.
 
 ## Additional decision checks
 
-- For ligand/atom-conditioned design modes, read [public source metadata](../../../../citations/by-skill/rfdiffusion-aa-ligand-design.md). Match ligand/atom-conditioned design mode to its released checkpoint and supported chemical selectors.
+- For ligand/atom-conditioned design modes: Match ligand/atom-conditioned design mode to its released checkpoint and supported chemical selectors.
 
 Return generated backbone plus ligand/fixed-atom/motif identity maps and a separate sequence-design input. Generated nonmotif residue identities are placeholders rather than ready designed FASTA.
 

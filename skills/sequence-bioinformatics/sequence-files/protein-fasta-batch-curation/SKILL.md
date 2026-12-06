@@ -11,9 +11,11 @@ description: "Build a provenance-preserving protein FASTA batch and detect missi
 
 ## Additional decision checks
 
-- For large and heterogeneous fasta collections, read [public source metadata](../../../../citations/by-skill/protein-fasta-batch-curation.md). Stream input records with stable source IDs and raw hashes; declare how duplicate IDs, duplicate sequences, gaps and ambiguous symbols are handled for the target tool.
-- For scientific python data contracts, read [public source metadata](../../../../citations/by-skill/protein-fasta-batch-curation.md). Define column/array schemas, stable keys, numeric types, missing-value markers and units before transformations.
+- For large and heterogeneous fasta collections: Stream input records with stable source IDs and raw hashes; declare how duplicate IDs, duplicate sequences, gaps and ambiguous symbols are handled for the target tool.
+- For scientific python data contracts: Define column/array schemas, stable keys, numeric types, missing-value markers and units before transformations.
 
-Stream heterogeneous collections when needed while preserving source order, original/rejected records and the declared policy for gaps or ambiguous symbols. A duplicate sequence may have a distinct biological identity; duplicate record IDs and sequence deduplication are different decisions. Return the curated FASTA, source-to-record manifest and readback facts without extending the three canonical public-record illustrative case into a universal alphabet restriction.
+Stream heterogeneous collections when needed while preserving source order, original/rejected records and the declared policy for gaps or ambiguous symbols. A duplicate sequence may have a distinct biological identity; duplicate record IDs and sequence deduplication are different decisions.
+
+Return the curated FASTA, source-to-record manifest and readback facts without extending the three canonical public-record illustrative case into a universal alphabet restriction.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-fasta-batch-curation.md)

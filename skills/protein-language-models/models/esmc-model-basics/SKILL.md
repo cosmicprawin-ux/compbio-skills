@@ -21,6 +21,8 @@ The inspected 600M configuration has 36 layers, width 1152 and 18 attention head
 
 ## SDK and checkpoint version boundary
 
-Keep SDK release, named model/checkpoint and training cutoff separate. Biohub esm3.4.3 (2026-11-09) raises its Transformers requirement to>=5.16; this is a requirement of that newly selected SDK stack, not a retrospective change to the retained historical backend. Pin a compatible SDK/Transformers/model-card combination and recheck only the requested mode before migration. ESMFold2 releases or fast/big modes do not constitute a new ESM3/ESMC checkpoint. [Official releases](https://github.com/evolutionaryscale/esm/releases).
+Keep SDK release, named model/checkpoint and training cutoff separate. Biohub esm3.4.3 (2026-11-09) raises its Transformers requirement to>=5.16; this is a requirement of that newly selected SDK stack, not a retrospective change to the retained historical backend. Pin a compatible SDK/Transformers/model-card combination and recheck only the requested mode before migration.
+
+ESMFold2 releases or fast/big modes do not constitute a new ESM3/ESMC checkpoint. [Official releases](https://github.com/evolutionaryscale/esm/releases).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/esmc-model-basics.md)

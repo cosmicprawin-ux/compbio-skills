@@ -15,17 +15,21 @@ Declare resource selection and target-support policies before intersecting measu
 
 Preserve original count provenance, keyed sample order and the exact transformed expression matrix. A declared regularized logCPM representation is not automatically TMM normalization. If across-gene centering is used for numerical conditioning, inspect the model's intercept and invariance assumptions instead of treating preprocessing names as interchangeable.
 
-For decoupler1.8.0 ULM, inspect aligned weights/expression, zero weights for unlinked measured genes, numerical precision and the actual gene-regression t-statistic definition. Gene-fit p-values are not donor-condition p-values. Validate precision-sensitive scores/tails before selecting a tolerance; independent donor-level inference requires its own design and contrast. A double-precision reference and native float32 accumulation can differ without establishing biological accuracy.
+For decoupler1.8.0 ULM, inspect aligned weights/expression, zero weights for unlinked measured genes, numerical precision and the actual gene-regression t-statistic definition. Gene-fit p-values are not donor-condition p-values. Validate precision-sensitive scores/tails before selecting a tolerance; independent donor-level inference requires its own design and contrast.
+
+A double-precision reference and native float32 accumulation can differ without establishing biological accuracy.
 
 For condition comparisons, convert stored native scores to float64 BEFORE paired differences, means and null calculations. Eight pairs give256 exact sign patterns. Include the observed and mirrored arrangements; a nonzero two-sided exact test cannot have p<2/256 in this setup. Adjust across the prespecified tested regulator family, and state exchangeability/sampling assumptions. More cells do not add donors.
 
 This qualifies native mechanics on one processed experimental case, not pathway causality, drug response, target engagement or experimental protein activity.
 
-Read [public source metadata](../../../../citations/by-skill/rnaseq-native-pathway-tf-activity.md) and the [portable execution skill](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-rnaseq-native-pathway-tf-activity/SKILL.md) when running the method.
+See the [portable execution skill](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/transcriptomics/execute-rnaseq-native-pathway-tf-activity/SKILL.md) when running the method.
 
 ## Practical result and retained limits
 
-Preserve score-input precision and cast to float64 before differences, means and null calculations. Keep ULM gene-fit statistics distinct from donor-condition inference and measured protein activity. For an exact paired sign-flip test, enumerate all2^n declared sign patterns including observed/mirrored states under the stated two-sided statistic; report its discrete p-value resolution and retain ties. An altered comparison does not refit upstream ULM or validate high-precision tails; independently check numerical formulas, variance and BH scope.
+Preserve score-input precision and cast to float64 before differences, means and null calculations. Keep ULM gene-fit statistics distinct from donor-condition inference and measured protein activity. For an exact paired sign-flip test, enumerate all2^n declared sign patterns including observed/mirrored states under the stated two-sided statistic; report its discrete p-value resolution and retain ties.
+
+An altered comparison does not refit upstream ULM or validate high-precision tails; independently check numerical formulas, variance and BH scope.
 
 ## Regulatory-sign provenance
 

@@ -17,18 +17,24 @@ Export reference/query positions, alignment-column positions, orientation, gap/n
 
 For reverse orientation, align a declared reverse complement and explicitly transform oriented indices back to the original query. The controlled76nt reverse-complement example checks j→L−1−j and complementary symbols, not a new natural homolog.
 
-For genomic transcripts, use compatible contig/build/exon/strand metadata. Order positive-strand exons ascending; order negative-strand blocks in transcript direction and reverse-complement their bases. Build an explicit transcript↔genome map; intronic positions have no transcript coordinate. One real positive- and one negative-strand yeast transcript are reconstructed from the prior matched public exon/reference illustrative case, separate from1EHZ. Do not infer1EHZ's locus from an unrelated reference.
+For genomic transcripts, use compatible contig/build/exon/strand metadata. Order positive-strand exons ascending; order negative-strand blocks in transcript direction and reverse-complement their bases. Build an explicit transcript↔genome map; intronic positions have no transcript coordinate.
 
-The primary public RNA is a canonical76nt tRNA with14 source modification annotations kept separately. Its edited query and reverse complement are controlled cases; edited molecules have no measured modification pattern or functional label.
+One real positive- and one negative-strand yeast transcript are reconstructed from the prior matched public exon/reference illustrative case, separate from 1EHZ. Do not infer1EHZ's locus from an unrelated reference.
 
-Read [public source metadata](../../../../citations/by-skill/rna-pairwise-alignment-coordinate-maps.md), [portable execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/rna-computation/execute-rna-alignment-coordinate-maps/SKILL.md) and the track results before reusing the method.
+The primary public RNA is a canonical 76 nt tRNA with14 source modification annotations kept separately. Its edited query and reverse complement are controlled cases; edited molecules have no measured modification pattern or functional label.
 
-> Current classified reference edition. [Selected source](SKILL.md) · [public source metadata](../../../../citations/by-skill/rna-pairwise-alignment-coordinate-maps.md) · [public source metadata](../../../../citations/by-skill/rna-pairwise-alignment-coordinate-maps.md). Follow the source workflow’s documented environment and working directory.
+See [portable execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/rna-computation/execute-rna-alignment-coordinate-maps/SKILL.md) before reusing the method.
+
+> Current classified reference edition. Follow the source workflow’s documented environment and working directory.
 
 ## Bounded revision
 
-Coordinate verification depends on mode. For global full-sequence export, account for every residue once; for a local alignment, account for every residue in each aligned interval once and retain the omitted flanks as explicitly unmapped source intervals. Do not pad local flanks into homology gaps or reject a valid local motif because the full input is absent. Gapped FASTA roundtrips only the represented aligned slice; full input identity needs the original sequence and interval sidecar.
+Coordinate verification depends on mode. For global full-sequence export, account for every residue once; for a local alignment, account for every residue in each aligned interval once and retain the omitted flanks as explicitly unmapped source intervals. Do not pad local flanks into homology gaps or reject a valid local motif because the full input is absent.
 
-Distinguish per-residue indices from interval boundaries. PairwiseAligner coordinates describe blocks with Python slice semantics. For an explicitly reverse-complemented query of lengthL, oriented residue j maps to L−1−j (zero-based); an oriented half-open interval [a,b) maps to [L−b,L−a) in the original query. Preserve interval length and the reversed residue order; interval boundaries use a different formula from residue indices.
+Gapped FASTA roundtrips only the represented aligned slice; full input identity needs the original sequence and interval sidecar.
+
+Distinguish per-residue indices from interval boundaries. PairwiseAligner coordinates describe blocks with Python slice semantics. For an explicitly reverse-complemented query of lengthL, oriented residue j maps to L−1−j (zero-based); an oriented half-open interval [a,b) maps to [L−b,L−a) in the original query.
+
+Preserve interval length and the reversed residue order; interval boundaries use a different formula from residue indices.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/rna-pairwise-alignment-coordinate-maps.md)

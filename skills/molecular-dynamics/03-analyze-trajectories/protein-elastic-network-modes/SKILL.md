@@ -12,8 +12,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 3. For a free three-dimensional anisotropic network, test the translation and rotation vectors against the Hessian and verify the expected six rigid-body modes for a mechanically rigid model. Check symmetry, nonnegative spectrum within numerical tolerance, orthonormal eigenvectors and eigenpair residuals.
 4. Compare spectra after rigid translation and rotation. Track cutoff sensitivity and uncertain nodes before interpreting low-frequency deformations. Eigenvalues of a uniform-spring model use model units. Calibrated physical frequencies or timescales require the corresponding mass, force and dynamical assumptions.
 
-## Execution and evidence
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-elastic-network-modes.md)

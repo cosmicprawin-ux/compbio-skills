@@ -14,8 +14,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 [MDAnalysis Einstein MSD](https://docs.mdanalysis.org/stable/documentation_pages/analysis/msd.html), [GROMACS MSD dimensionality](https://manual.gromacs.org/documentation/2025.1/reference-manual/analysis/mean-square-displacement.html)
 
-## Execution and evidence
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/trajectory-msd-diffusion-review.md)

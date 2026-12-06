@@ -14,10 +14,10 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 [RDKit Morgan fingerprints](https://www.rdkit.org/docs/source/rdkit.Chem.rdFingerprintGenerator.html), [RDKit Murcko scaffolds](https://www.rdkit.org/docs/source/rdkit.Chem.Scaffolds.MurckoScaffold.html)
 
-## Execution and evidence
-
 ## Release-sensitive decision checks
 
-Preserve molecular graphs, atom maps and fingerprint/scaffold settings across RDKit upgrades. The 2026.09.1 release changes the default symmetrized-ring algorithm and ring ordering; it also changes a MolToSmiles combination involving canonical=False and ignoreAtomMapNumbers=True. A changed ring list or serialization is not by itself a changed compound, and identical hashes from differently defined preparation policies do not establish identity. Recheck affected mapping/grouping illustrative case before merging versions; retain prior IDs and their producing version.
+Preserve molecular graphs, atom maps and fingerprint/scaffold settings across RDKit upgrades. The 2026.09.1 release changes the default symmetrized-ring algorithm and ring ordering; it also changes a MolToSmiles combination involving canonical=False and ignoreAtomMapNumbers=True.
+
+A changed ring list or serialization is not by itself a changed compound, and identical hashes from differently defined preparation policies do not establish identity. Recheck affected mapping/grouping illustrative case before merging versions; retain prior IDs and their producing version.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/ligand-similarity-and-scaffolds.md)

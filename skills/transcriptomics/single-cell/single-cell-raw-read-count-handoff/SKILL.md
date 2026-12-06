@@ -15,10 +15,6 @@ Keep raw and filtered outputs distinct. CellRanger2.2 knee-style filtering with 
 
 Export feature IDs, barcodes, counts, reference provenance and native logs together. Store unnormalized UMI counts and preserve their sparse values and keys through H5AD reload. Features-by-barcodes in MatrixMarket becomes cells-by-features in AnnData.
 
-Hand off donor/condition metadata separately to existing pseudobulk skills. Cells and corrected barcodes are not biological replicates. UMI gene counts from3prime assays do not acquire a full-transcript length offset merely because the bulk-import skill also exists.
-
-Read [public source metadata](../../../../citations/by-skill/single-cell-raw-read-count-handoff.md) for the qualified illustrative case, accepted outputs and citation passages.
-
-## Practical result and retained limits
+Hand off donor/condition metadata separately to existing pseudobulk skills. Cells and corrected barcodes are not biological replicates. UMI gene counts from 3-prime assays do not acquire a full-transcript length offset merely because the bulk-import skill also exists.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/single-cell-raw-read-count-handoff.md)

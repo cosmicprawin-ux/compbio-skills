@@ -14,12 +14,14 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For search/alignment coverage and complex chain pairing, read [public source metadata](../../../../citations/by-skill/query-anchored-conservation.md). For search/alignment retain database release, query identity, bidirectional coverage, domain architecture and row-selection/pairing rules.
+- For search/alignment coverage and complex chain pairing: For search/alignment retain database release, query identity, bidirectional coverage, domain architecture and row-selection/pairing rules.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical result and retained limits
 
-The historical CDK1/CDK2/CDK5 illustrative case uses global BLOSUM62 pairwise alignment to CDK2, gap open -10 and extension -0.5, with insertion slots padded without further local alignment. The 306-column result preserves 298 query positions; these are illustrative case settings, not a universal MSA recipe. Return alignment-to-query coordinates, recoverable input rows, insertion/gap policy, occupancy/frequencies/entropy and effective weights. Exact-duplicate inverse-multiplicity weighting does not correct phylogenetic imbalance or establish evolutionary rates.
+The historical CDK1/CDK2/CDK5 illustrative case uses global BLOSUM62 pairwise alignment to CDK2, gap open -10 and extension -0.5, with insertion slots padded without further local alignment. The 306-column result preserves 298 query positions; these are illustrative case settings, not a universal MSA recipe.
+
+Return alignment-to-query coordinates, recoverable input rows, insertion/gap policy, occupancy/frequencies/entropy and effective weights. Exact-duplicate inverse-multiplicity weighting does not correct phylogenetic imbalance or establish evolutionary rates.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/query-anchored-conservation.md)

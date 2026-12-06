@@ -26,6 +26,10 @@ Source-backed intake/request-illustrative case guidance; earlier peptide refinem
 
 ## Release-sensitive decision checks
 
-Pin the HADDOCK3 release and resolved workflow modules before reusing a restrained-docking setup. The 2026.11.0 release changes automatic topology generation defaults, stops on input residue insertion codes, and fixes mdref/mdscoring timestep use and multi-model reference handling. Preserve the biological author/label/insertion-code mapping while making any compatible derived numbering; do not silently discard residues or interpret automatic topology generation as chemistry validation. The 2026-09 replica-seed fix, 2026-10 contact-restraint correction and earlier ranking fixes also matter for older replica/score receipts. Retain previous outputs under their producing release; a migration requires a new bounded input/restraint/output check, not relabeling the old illustrative case.
+Pin the HADDOCK3 release and resolved workflow modules before reusing a restrained-docking setup. The 2026.11.0 release changes automatic topology generation defaults, stops on input residue insertion codes, and fixes mdref/mdscoring timestep use and multi-model reference handling.
+
+Preserve the biological author/label/insertion-code mapping while making any compatible derived numbering; do not silently discard residues or interpret automatic topology generation as chemistry validation. The 2026-09 replica-seed fix, 2026-10 contact-restraint correction and earlier ranking fixes also matter for older replica/score receipts.
+
+Retain previous outputs under their producing release; a migration requires a new bounded input/restraint/output check, not relabeling the old illustrative case.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-protein-docking-intake.md)

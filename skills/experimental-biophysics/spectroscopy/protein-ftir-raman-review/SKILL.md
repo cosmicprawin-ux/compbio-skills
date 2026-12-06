@@ -14,7 +14,7 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For spectroscopic forward interpretation, read [public source metadata](../../../../citations/by-skill/protein-ftir-raman-review.md). Preserve acquisition/correction conventions and forward-model assumptions for FRET, CD and vibrational spectra.
+- For spectroscopic forward interpretation: Preserve acquisition/correction conventions and forward-model assumptions for FRET, CD and vibrational spectra.
 
 These checks preserve the original native/evidence scope.
 

@@ -11,10 +11,10 @@ Record exact checkpoint/config/tokenizer hashes, release/repository revision, in
 
 For extraction, use the checkpoint's own tokenizer and a mask derived from actual residue positions, excluding every padding/special token. Verify unpadded residue count, finite output, single versus padded-batch agreement and saved-array readback. Do not assume a fixed BOS/EOS slice across families. Unknown amino acids and chunked long sequences require declared treatment.
 
-For similarity/retrieval, align representation provenance and normalization, exclude exact-sequence self matches and define query/gallery families and positives before selecting a layer or pooler. Mean pooling is a useful baseline, not evidence that cosine distance measures biological function. Read [public source metadata](../../../../citations/by-skill/plm-representation-contracts.md) for the original methods and the distinct 2026 ProtSent preprint scope.
+For similarity/retrieval, align representation provenance and normalization, exclude exact-sequence self matches and define query/gallery families and positives before selecting a layer or pooler. Mean pooling is a useful baseline, not evidence that cosine distance measures biological function.
 
-It validates export mechanics; two proteins do not establish biological neighborhood quality.
+For H[B,T,D] and biological-residue mask M[B,T], pooled Z[B,D] is sum_t(M_bt H_btd)/sum_t(M_bt); select eligible rows before reducing and reject empty masks. An attention mask can include BOS/EOS, so it is not itself the biological mask. Window embeddings do not equal full-context inference: preserve retained ranges, overlap reassembly and the output map.
 
-For H[B,T,D] and biological-residue mask M[B,T], pooled Z[B,D] is sum_t(M_bt H_btd)/sum_t(M_bt); select eligible rows before reducing and reject empty masks. An attention mask can include BOS/EOS, so it is not itself the biological mask. Window embeddings do not equal full-context inference: preserve retained ranges, overlap reassembly and the output map. Return the tensor/cache receipt and requested representation artifact; no retrieval benchmark is required merely to export or inspect a valid array.
+Return the tensor/cache receipt and requested representation artifact; no retrieval benchmark is required merely to export or inspect a valid array.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-representation-contracts.md)

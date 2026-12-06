@@ -3,29 +3,54 @@ name: rfdiffusion-backbone-design
 description: "Prepare RFdiffusion backbone design with validated contigs, motif/target maps and separate sequence-design and refolding handoffs."
 ---
 
-# RFdiffusion backbone and motif mapping
+# RFdiffusion Backbone Design and Motif Mapping
 
-Input backbone when conditioned, Hydra contig specification, checkpoint, length ranges, fixed motif/target residues, symmetry/hotspot settings and seeds.
+Configure RFdiffusion backbone generation with verified author-residue contig mappings, isolated outputs, and auditable `.trb` handoffs to sequence design and refolding.
 
-1. Choose unconditional generation, motif scaffolding, binder design or partial diffusion and the matching checkpoint/config.
-2. Resolve PDB chains/author residues before composing contigs. Fixed author-residue references and zero-based provide_seq positions use different coordinate systems.
-3. Check native contig maps, output offsets and fixed sequence/structure masks before inference; quote Hydra lists as a single shell argument.
-4. Generate into an isolated prefix; preserve resolved config, PDB and .trb mappings. Pass backbones to a separate sequence designer and then an appropriate refolding/geometry check.
+## Decision Procedure & Commands
 
-## Model and runtime details
+1. **Select task mode and pin checkpoint/release explicitly:** Choose unconditional generation, motif scaffolding, binder design, or partial diffusion with its matching checkpoint. Note: RFdiffusion3 (RosettaCommons Foundry) uses a distinct model registry, schema, and conditioning—never treat RFD3 as a drop-in swap for RFdiffusion 1/2 Hydra flags, and always pin exact checkpoint hashes rather than a moving `latest` alias.
+2. **Audit PDB author numbering before writing contigs:** RFdiffusion contigs reference PDB **chain + author residue numbers** (e.g., `A10-25`), whereas `provide_seq` uses **zero-based indices**—never mix coordinate systems. Always quote Hydra list arguments in shell commands.
+3. **Run backbone generation into an isolated prefix and read `.trb` mapping:**
 
-[public source metadata](../../../../citations/by-skill/rfdiffusion-backbone-design.md) for architecture, release differences, examples and the tested boundary.
+```bash
+# Quote Hydra contigmap list as a single shell argument; write to an isolated prefix:
+python scripts/run_inference.py \
+  inference.output_prefix=out_rfd/design \
+  inference.input_pdb=target_motif.pdb \
+  'contigmap.contigs=[10-20/A10-25/15-25]' \
+  inference.num_designs=10 \
+  inference.deterministic=True
+```
 
-A10–14 identities and output maps were verified and motif geometry preserved. Generated glycine residues require sequence design/refolding. PDB B factors are fixed/diffused flags, not pLDDT; read native per-step confidence from TRB. Specialized checkpoints, binder design, symmetry and partial diffusion remain untested.
+```python
+import pickle
+trb = pickle.load(open("out_rfd/design_0.trb", "rb"))
+# Verify exact input author-residue -> generated output-residue correspondence:
+print("con_ref_pdb_idx -> con_hal_pdb_idx:", list(zip(trb["con_ref_pdb_idx"], trb["con_hal_pdb_idx"]))[:5])
+print("inpaint_seq_mask sum (fixed):", int(trb["inpaint_seq"].sum()))
+```
 
-## Additional decision checks
+4. **Hand off cleanly to sequence design & independent refolding:** RFdiffusion outputs poly-glycine backbones at diffused positions. Preserve immutable design IDs through backbone -> sequence design (ProteinMPNN/LigandMPNN) -> refolding (AF2/ESMFold/AF3) and motif RMSD checks. Keep denoising and post-hoc report generation as separate steps so reporting failures can be fixed on CPU without repeating denoising.
 
-- For complete backbone-to-sequence-to-refold handoff, read [public source metadata](../../../../citations/by-skill/rfdiffusion-backbone-design.md). Bind generated backbone, fixed motif map, sequence proposals and refolding inputs with immutable design IDs.
+## Sanity Ranges & Worked Checks
 
-Return design PDB/TRB, resolved conditioning and fixed author-residue→output maps before sequence handoff. Preserve original successful generation and failed report serialization as separate events: the motif report was repaired by CPU readback without repeating denoising. PDB B factors remain fixed/diffused flags; native confidence is in TRB.
+| Artifact / Field | Expected Meaning / Target | Common Pitfall |
+| --- | --- | --- |
+| Output PDB B-factor column | Fixed (`1.0`) vs diffused (`0.0`) flag | **NOT pLDDT!** Read native denoising stats from `.trb` |
+| Contig coordinate system | PDB chain + author residue ID (`A10-25`) | `provide_seq` is 0-based; off-by-one shifts corrupt motifs |
+| Diffused residue identities | Glycine (`GLY`) placeholders in output PDB | Must run sequence design before structure/function claims |
+| Motif backbone RMSD (post-refold) | Typically `< 1.0–1.5 Å` (task-dependent) | Backbone generation alone does NOT prove designability |
+| Self-consistency `scRMSD` (post-refold) | Commonly `< 2.0 Å` over designed scaffold | Must verify with independent sequence design + structure predictor |
 
-## Release-sensitive decision checks
+## Stop / Reject Conditions
 
-RFdiffusion3 in RosettaCommons Foundry is an optional all-atom constrained-design route available before this review cutoff; it uses its own model registry, input schema, atom mappings and conditioning. Compare suitability for the requested motif/ligand task before selecting it. Preserve the earlier RFdiffusion 1/2 protocol and checkpoint for reproducibility and its established task; RFD3 is not a drop-in set of Hydra flags, nor evidence that an old valid design is obsolete. Bind the resolved checkpoint rather than a moving latest alias, and retain separate sequence-design/refolding/functional-evidence checks.
+- **Reject** interpreting output PDB B-factors as pLDDT confidence scores.
+- **Reject** passing backbones directly to functional claims without `.trb` motif-map verification, sequence design, and independent refolding checks.
+- **Stop** if `con_ref_pdb_idx` in `.trb` does not match the intended input author residues or if chain breaks (`0`) are misplaced in multi-chain binder contigs.
+
+## Acceptance Output
+
+Return pinned checkpoint/release, resolved Hydra config, isolated PDB + `.trb` digests, verified `con_ref_pdb_idx -> con_hal_pdb_idx` fixed-motif map, and explicit downstream sequence-design/refolding handoff contract.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/rfdiffusion-backbone-design.md)

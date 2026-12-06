@@ -14,13 +14,11 @@ Prepared pose, scorefunction/database revision, constraints/reference pose, mova
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/rosetta-relax-and-scoring.md) for architecture, release differences, examples and the tested boundary.
-
 Preserve coordinate_constraint and protocol totals separately from unconstrained rescoring. Backbone Cα displacement was 0.0925 Å; ref2015 scores were 32.678 before and −231.033 after in Rosetta units. This is local cleanup evidence, not convergence or experimental accuracy.
 
 ## Additional decision checks
 
-- For rosetta protocol and score interpretation, read [public source metadata](../../../../citations/by-skill/rosetta-relax-and-scoring.md). Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
+- For rosetta protocol and score interpretation: Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
 
 Keep protocol/constrained totals distinct from matched independent unconstrained rescoring: the documented context's constrained total was −224.606, while matched ref2015 scores were 32.678 before and −231.033 after. Return each decoy's coordinate/score/protocol identity and displacement/clash review. A favorable score change does not establish convergence, affinity or experimental accuracy.
 

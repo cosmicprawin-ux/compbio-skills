@@ -22,12 +22,10 @@ Produce a decision receipt containing input identities, settings/transformations
 - [https://pytorch.org/tutorials/beginner/saving_loading_models.html](https://pytorch.org/tutorials/beginner/saving_loading_models.html)
 - [https://github.com/evolutionaryscale/esm](https://github.com/evolutionaryscale/esm)
 
-Source instructions, data, model weights and scientific evidence retain their own rights and validation boundaries.
-
 ## Practical contract and result
 
-A continuation receipt should identify the checkpoint boundary and compare the same next update: weights plus optimizer, scheduler/scaler if used, RNG, progress and train-fitted preprocessing, with matched data order/features/labels. Report both output and parameter/optimizer-state agreement at a declared tolerance under deterministic settings. Keep the historical frozen-feature head test separate from backbone/adapter continuation. No additional benchmark is needed merely to inspect/export a checkpoint; state which continuation evidence is available.
+A continuation receipt should identify the checkpoint boundary and compare the same next update: weights plus optimizer, scheduler/scaler if used, RNG, progress and train-fitted preprocessing, with matched data order/features/labels. Report both output and parameter/optimizer-state agreement at a declared tolerance under deterministic settings.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/plm-task-head-checkpoint-resume.md) records changes and actual inspected sources; the public citation page supplies source context.
+Keep the historical frozen-feature head test separate from backbone/adapter continuation. No additional benchmark is needed merely to inspect/export a checkpoint; state which continuation evidence is available.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-task-head-checkpoint-resume.md)

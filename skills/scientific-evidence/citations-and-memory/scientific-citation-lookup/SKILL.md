@@ -15,10 +15,10 @@ Use the included source-lookup procedure with caller-supplied source metadata an
 
 ## Execution and evidence
 
-[public source metadata](../../../../citations/by-skill/scientific-citation-lookup.md) · [Preserved parent method](SKILL.md)
+the cited references
 
 ## Bounded task handling
 
-It checks text integrity below its local 2 MB reader limit; PDF extraction and rights adjudication are separate operations. Both metadata and passage modes return answer_support=UNASSESSED and action_authority=none. An absent edition or lexical miss is an archive coverage result, not evidence that the real-world claim is false.
+Bounded text-passage checks enforce file-size limits before reading; PDF extraction and rights adjudication are separate operations. Both metadata and passage modes return answer_support=UNASSESSED and action_authority=none. An absent edition or lexical miss is an archive coverage result, not evidence that the real-world claim is false.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/scientific-citation-lookup.md)

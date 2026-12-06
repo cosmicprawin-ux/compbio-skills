@@ -19,7 +19,7 @@ For assay links, carry the measured material, batch/form where available, assay 
 
 Return a mapping table with relation (exact/candidate/parent/connectivity/ontology-class/unresolved), evidence locator, normalization decisions and excluded cases. Stop exact mapping when stereo or reference structure is missing. Check current API documentation before queries; legacy ChEBI SOAP examples predate the verified ChEBI 2.0 REST transition. Do not download whole structure collections for a small crosswalk.
 
-Read [public source metadata](../../../../citations/by-skill/compound-identity-crosswalk.md) for saved-document identifiers, claims, locators and coverage gaps relevant to this workflow. Documents can be archived without being fully read; the citation map identifies the selected passages actually used. Resource rights and documented APIs are snapshots, not live service tests. Use only free public access permitted for the current task.
+Documents can be archived without being fully read; the citation map identifies the selected passages actually used. Resource rights and documented APIs are snapshots, not live service tests. Use only free public access permitted for the current task.
 
 ## Applying the evidence to the requested task
 
@@ -27,7 +27,9 @@ When exact identity cannot be established, return the candidate/connectivity/par
 
 ## Release-sensitive applicability review (2026-11-29)
 
-When reading PubChem properties, distinguish the current SMILES field, which includes supported stereochemical/isotopic information, from ConnectivitySMILES, which omits that information. The earlier IsomericSMILES and CanonicalSMILES labels occur in historical exports; retain the original fields and record any semantic mapping rather than treating the names as proof of exact molecular equivalence. Prefer the documented names in new requests and inspect the actual returned keys. This does not assert that every legacy API alias has stopped working. The RDF version-history example contains an inconsistent displayed link label; use the actual schema/predicate and glossary, not a copied arrow alone.
+When reading PubChem properties, distinguish the current SMILES field, which includes supported stereochemical/isotopic information, from ConnectivitySMILES, which omits that information. The earlier IsomericSMILES and CanonicalSMILES labels occur in historical exports; retain the original fields and record any semantic mapping rather than treating the names as proof of exact molecular equivalence.
+
+Prefer the documented names in new requests and inspect the actual returned keys. This does not assert that every legacy API alias has stopped working. The RDF version-history example contains an inconsistent displayed link label; use the actual schema/predicate and glossary, not a copied arrow alone.
 
 Sources: [official source 1](https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/glossary.md) · [official source 2](https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/pug-rest.md) · [official source 3](https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/rdf-version.md)
 

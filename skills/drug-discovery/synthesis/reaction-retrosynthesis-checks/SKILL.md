@@ -18,6 +18,8 @@ For a declared restricted amide transformation, use explicit mapped graphs, allo
 
 ## Applying the evidence to the requested task
 
-Report heuristic accessibility, route-search success and laboratory synthesis evidence separately. Preserve stock, timeout/search budget and property-versus-synthesis trade-offs when a planner is actually used. Return route-found, no-route-within-budget or untested; an ASKCOS route is neither necessary nor sufficient for experimental synthesizability. Formal mapped round trips remain valid graph checks without stock/yield evidence.
+Report heuristic accessibility, route-search success and laboratory synthesis evidence separately. Preserve stock, timeout/search budget and property-versus-synthesis trade-offs when a planner is actually used. Return route-found, no-route-within-budget or untested; an ASKCOS route is neither necessary nor sufficient for experimental synthesizability.
+
+Formal mapped round trips remain valid graph checks without stock/yield evidence.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/reaction-retrosynthesis-checks.md)

@@ -16,7 +16,7 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For nmr generality beyond one deposit, read [public source metadata](../../../../citations/by-skill/nmr-chemical-shift-mapping.md). For NMR map the source format, construct, conditions, restraint grouping/logic and averaging conventions before scoring.
+- For nmr generality beyond one deposit: For NMR map the source format, construct, conditions, restraint grouping/logic and averaging conventions before scoring.
 
 These checks preserve the original native/evidence scope.
 

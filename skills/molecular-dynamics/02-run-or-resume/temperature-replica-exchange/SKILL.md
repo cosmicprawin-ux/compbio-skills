@@ -28,7 +28,9 @@ For this same-Hamiltonian NVT case:
     beta=1/(R*T)
     delta=(beta_a-beta_b)*(U_b-U_a)
     acceptance=min(1,exp(-delta))
-R=0.008314462618 kJ/mol/K. This sign convention is equivalent to exp[(beta_a-beta_b)*(U_a-U_b)]. Use potential energies and beta in reciprocal matching molar energy units. Avoid post-swap-frame/pre-swap-energy mismatches. [Native REMD acceptance and velocity scaling](https://manual.gromacs.org/documentation/2025.1/reference-manual/algorithms/replica-exchange.html) defines this scientific contract. Preserve native velocity rescaling rather than applying manual swaps.
+R=0.008314462618 kJ/mol/K. This sign convention is equivalent to exp[(beta_a-beta_b)*(U_a-U_b)]. Use potential energies and beta in reciprocal matching molar energy units. Avoid post-swap-frame/pre-swap-energy mismatches. [Native REMD acceptance and velocity scaling](https://manual.gromacs.org/documentation/2025.1/reference-manual/algorithms/replica-exchange.html) defines this scientific contract.
+
+Preserve native velocity rescaling rather than applying manual swaps.
 
 Report all final clocks, neighbor attempts/acceptances and walker-map consistency. Accepted exchanges alone do not prove round trips, mixing, independent effective samples or convergence. Reject duplicated/nonpositive temperatures, wrong intervals, nonpermutations and noninverse maps. Production requires equilibrated energy-overlap, replica/walker diagnostics and observables with uncertainty.
 
@@ -40,6 +42,8 @@ Same-Hamiltonian four-temperature NVT 200→400-step native mechanics, maps and 
 
 ## Version and method applicability through 2026-11-29
 
-[OpenMM 8.6](https://github.com/openmm/openmm/releases/tag/8.6.0) adds upstream ReplicaExchangeSampler and ExpandedEnsembleSampler as optional implementations, distinct from openmmtools. They do not extend this illustrative case into Hamiltonian/pressure exchange or validate new checkpoint formats. If selecting openmmtools, pin its minimizer: [0.27.0](https://github.com/choderalab/openmmtools/releases/tag/0.27.0) replaces MultiStateSampler FIRE with LocalEnergyMinimizer, and 0.27.1 fixes context-cache use during replica minimization. Preserve original ladder/walker/restart evidence and separately verify acceptance, state identity, reporter and restart semantics for the selected implementation.
+[OpenMM 8.6](https://github.com/openmm/openmm/releases/tag/8.6.0) adds upstream ReplicaExchangeSampler and ExpandedEnsembleSampler as optional implementations, distinct from openmmtools. They do not extend this illustrative case into Hamiltonian/pressure exchange or validate new checkpoint formats.
+
+If selecting openmmtools, pin its minimizer: [0.27.0](https://github.com/choderalab/openmmtools/releases/tag/0.27.0) replaces MultiStateSampler FIRE with LocalEnergyMinimizer, and 0.27.1 fixes context-cache use during replica minimization. Preserve original ladder/walker/restart evidence and separately verify acceptance, state identity, reporter and restart semantics for the selected implementation.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/temperature-replica-exchange.md)

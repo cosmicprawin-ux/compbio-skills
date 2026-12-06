@@ -21,16 +21,18 @@ Official source, current paper and interface documentation were collected; nativ
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/poet2-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Bind PoET-2 decoder mode and family-context prompt ensemble to stable target/homolog IDs and optional WT/homolog structures. Record absent-structure policy and indel/substitution position/output order. Conditional embeddings, likelihood ratios, inverse-folding queries and controllable proposals are separate outputs; select the requested supported mode. Return raw log-likelihood versus WT-relative definition and all retrieval/structure conditioning. A customized FlashAttention source dependency is a runtime compatibility requirement, not evidence that the runtime has executed.
+Bind PoET-2 decoder mode and family-context prompt ensemble to stable target/homolog IDs and optional WT/homolog structures. Record absent-structure policy and indel/substitution position/output order. Conditional embeddings, likelihood ratios, inverse-folding queries and controllable proposals are separate outputs; select the requested supported mode.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/poet2-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return raw log-likelihood versus WT-relative definition and all retrieval/structure conditioning. A customized FlashAttention source dependency is a runtime compatibility requirement, not evidence that the runtime has executed.
 
-The documented PoET-2 score script can automatically fetch homolog structures from AlphaFold DB using MSA-header accessions. Treat those fetched structures as additional conditioned inputs: resolve and pin accession, sequence, structure revision/hash and missing-structure policy before comparison. For an offline or already fixed cohort, require its permitted local structure cache and explicit missing-input report; do not let a live lookup silently change the prompt ensemble or candidate information. [Official workflow](https://github.com/OpenProteinAI/PoET-2#structure-downloading-and-msa-header-format).
+The documented PoET-2 score script can automatically fetch homolog structures from AlphaFold DB using MSA-header accessions. Treat those fetched structures as additional conditioned inputs: resolve and pin accession, sequence, structure revision/hash and missing-structure policy before comparison.
+
+For an offline or already fixed cohort, require its permitted local structure cache and explicit missing-input report; do not let a live lookup silently change the prompt ensemble or candidate information. [Official workflow](https://github.com/OpenProteinAI/PoET-2#structure-downloading-and-msa-header-format).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/poet2-model-basics.md)

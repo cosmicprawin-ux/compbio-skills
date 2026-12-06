@@ -15,6 +15,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 Those are historical backend/input-specific results. Return original and normalized sequence maps, space-separated tokenizer input, attention/special-token masks, row positions, encoder/checkpoint/dtype and reopened residue/pooled artifacts. Verify any U/Z/O/B replacement against the named card and record affected residues.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/prott5-offline-embeddings.md) records changes and actual inspected sources; the public citation page supplies source context.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/prott5-offline-embeddings.md)

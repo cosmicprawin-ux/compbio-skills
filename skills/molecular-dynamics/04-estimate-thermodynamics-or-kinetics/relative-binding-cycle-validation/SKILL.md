@@ -1,19 +1,51 @@
 ---
 name: relative-binding-cycle-validation
-description: "Audit relative binding free-energy cycles using paired complex and solvent transformations, atom mapping, endpoint direction, overlap and network closure."
+description: "Validate RBFE perturbation networks using cycle-closure hysteresis, edge sign conventions, weighted MLE graph reconciliation and experiment-matched ranking/error metrics."
 ---
 
-# Validate a relative binding free-energy cycle
+# Relative Binding Free-Energy (RBFE) Cycle Validation
 
-1. Confirm that A→B uses the same chemistry, mapping, protonation and stereochemistry in both legs. Check one-to-one mapping, elements, bond orders, charge-changing cases and symmetric poses. Inspect mapped geometry in the coordinate frame used for the simulation. Include cofactors, modeled residues and pose provenance when needed to reproduce the calculation. For a hybrid topology, inspect retained dummy–core bonded terms and the endpoint factorization/cancellation assumptions in the selected protocol version. A valid atom map and closed network do not demonstrate that dummy-group free energies cancel between environments; the archived OpenFE protocol documentation explicitly flags this conditional source of systematic error.
-2. Require named complex and solvent legs, explicit endpoint direction, consistent units, the source repeat and uncertainty conventions, and finite estimates. Recompute ΔΔG(A→B) as ΔG_complex(A→B) minus ΔG_solvent(A→B). Verify reversal changes the sign. Missing legs, swapped legs and units need to fail explicitly. Preserve independent-leg statistics and any covariance if the design used paired estimates.
-3. Review estimator settings, overlaps, effective sample counts and replicates by leg before comparing with experiment. For a connected network compute signed cycle residuals from the original edge estimates. Record residuals alongside the actual uncertainty model. A network fit or geometric closure alone cannot validate an individual edge.
-4. Report the illustrative case revision, source protocol, units, mapping decisions, controls and any residuals. Distinguish archive readback from new simulation and independent calculation of estimator uncertainty.
+Audit RBFE perturbation networks (`OpenFE`, `Lomap`, `FEP+`, `pmx`) for edge directionality, cycle-closure hysteresis, weighted maximum-likelihood (MLE) global reconciliation (`cinnabar`), and honest experimental benchmarking.
 
-## Decisions carried into this core
+## Decision Procedure & Commands
 
-For a network, orient every edge explicitly and retain pose/symmetry and charge-changing treatment with the source leg estimates. Published 80-edge arithmetic replay and eight cycle checks are archival evidence, not newly sampled bound/solvent simulations. A requested sign/unit arithmetic audit can be reported with missing sampling evidence labeled; reserve a binding-convergence claim for supported leg-level overlap, effective samples and repeat consistency.
+1. **Freeze edge sign convention and physical legs before aggregating:** For every directed edge `A -> B`, verify `ΔΔG(A -> B) = ΔG_complex(A -> B) - ΔG_solvent(A -> B) = ΔG_bind(B) - ΔG_bind(A)` (negative = `B` binds tighter than `A`). Confirm consistent net charge (`ΔQ = 0` or validated charge correction) and identical protein/water/cofactor setup across all edges.
+2. **Audit closed-cycle hysteresis and solve weighted MLE node free energies:**
 
-Published-edge arithmetic or symmetry-map consistency is not newly sampled binding, uncertainty re-estimation or experimental validation. Keep each endpoint/map, edge direction, uncertainty source and network dependency explicit.
+```python
+import numpy as np
+
+# Check closed-cycle hysteresis for every elementary cycle (e.g., 3-cycle A->B, B->C, C->A):
+# Ideal sum = 0.0 kcal/mol; propagated uncertainty = sqrt(sum(se_e^2))
+def cycle_closure(edge_dgs, edge_ses):
+    hyst = float(np.sum(edge_dgs))
+    se = float(np.sqrt(np.sum(np.asarray(edge_ses) ** 2)))
+    return hyst, se, abs(hyst) / max(se, 1e-9)  # z-score > 2-3 flags broken edge/sampling!
+
+# Weighted least-squares (MLE) node estimation: minimize sum_e ((G_j - G_i - dG_e) / se_e)^2
+# with anchor gauge sum(G_i) = 0 (or pinned experimental mean offset reported separately!).
+```
+
+3. **Separate relative `ΔΔG` ranking from absolute-offset `ΔG` comparison:** Converting MLE relative node values `G_i` to absolute `ΔG_bind` requires anchoring by a mean experimental offset (disclose this single fitted shift explicitly!). Report both edge-level and node-level `RMSE`, `MUE`, Pearson `r`, Spearman `ρ`, and Kendall `τ` with bootstrap `95% CIs`.
+
+## Sanity Ranges & Worked Checks
+
+| Network Diagnostic | Typical Healthy Standard | Red Flag / Failure Mode |
+| --- | --- | --- |
+| Graph connectivity & redundancy | Every ligand has degree `>= 2` (lies in `>= 1` closed cycle) | Star/tree graph has zero cycle-closure diagnostics |
+| Cycle-closure hysteresis (`|Σ ΔΔG|`) | Commonly `< 1.0 kcal/mol` and `|hyst| / SE_cycle <= 2.0` | `> 1.5–2.0 kcal/mol` signals flipped binding mode, slow loop/water, or protonation error |
+| Edge symmetry (`A->B` vs `B->A`) | `|ΔΔG(A->B) + ΔΔG(B->A)| <= 2 * SE` | Strong forward/reverse asymmetry signals hysteresis |
+| Experimental `MUE` / `RMSE` | State-of-art congeneric RBFE: `~0.8–1.2 kcal/mol` MUE | `MUE > 2.0 kcal/mol` warrants checking protonation, pose, or assay mismatch |
+| Assay conversion (`IC50` -> `ΔG`) | `ΔG ≈ RT ln(Ki)` (`0.592 * ln(Ki_M)` at `298 K`); `IC50` only valid for matched competitive mechanism | Mixing `IC50` across different `[S]/Km` assays corrupts relative `ΔΔG` |
+
+## Stop / Reject Conditions
+
+- **Reject** hiding large cycle-closure errors (`> 2 kcal/mol`) behind MLE graph smoothing without identifying and diagnosing the offending edge(s) (`complex` vs `solvent` leg).
+- **Reject** claiming `ΔG_bind` absolute accuracy when an experimental mean shift was fitted post-hoc without disclosing that offset.
+- **Stop** before treating small cycle closure (`< 0.5 kcal/mol`) as proof of experimental accuracy (cycle closure checks internal sampling consistency, NOT systematic force-field error).
+
+## Acceptance Output
+
+Return network topology summary (`N_ligands`, `N_edges`, `N_cycles`), per-edge `(ΔG_com, ΔG_solv, ΔΔG ± SE)`, cycle-closure hysteresis table (`hyst`, `SE`, `z-score`), MLE node estimates (plus disclosed offset if mapped to `ΔG_bind`), and bootstrap-CI experimental metrics.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/relative-binding-cycle-validation.md)

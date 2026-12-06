@@ -15,12 +15,10 @@ Compare feasible random, greedy/scalarized and multiobjective strategies under e
 
 Report explicit tradeoffs, eligibility and unresolved measurements. Numerical Pareto/hypervolume or constraint checks do not validate a protein acquisition strategy, clinical/manufacturing threshold or an unsupported single best candidate.
 
-## References and qualification
-
-Read [public source metadata](../../../../citations/by-skill/constrained-protein-candidate-selection.md) for the captured versions, source-specific cautions and validation scope. Runtime reproduction belongs in the separate execution package.
-
 ## Practical result and retained limits
 
-Return objective-by-objective units/directions and observation status, hard-constraint sign/thresholds, feasible/unknown sets, reference point and candidate tradeoffs. Keep the BoTorch synthetic boundary-zero feasibility check separate from experimental threshold certainty. A supplied measured table may be audited or Pareto-filtered without running an optimizer; leave absent feasibility evidence unknown rather than refusing valid descriptive arithmetic. Published ALDE/UQ studies and standalone BoTorch 0.16 controls do not qualify qNEHVI/qParEGO protein optimization.
+Return objective-by-objective units/directions and observation status, hard-constraint sign/thresholds, feasible/unknown sets, reference point and candidate tradeoffs. Keep the BoTorch synthetic boundary-zero feasibility check separate from experimental threshold certainty.
+
+A supplied measured table may be audited or Pareto-filtered without running an optimizer; leave absent feasibility evidence unknown rather than refusing valid descriptive arithmetic. Published ALDE/UQ studies and standalone BoTorch 0.16 controls do not qualify qNEHVI/qParEGO protein optimization.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/constrained-protein-candidate-selection.md)

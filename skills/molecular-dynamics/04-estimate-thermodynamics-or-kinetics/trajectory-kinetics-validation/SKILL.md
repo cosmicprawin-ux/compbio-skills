@@ -16,10 +16,8 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For production quality and sampling uncertainty, read [public source metadata](../../../../citations/by-skill/trajectory-kinetics-validation.md). For each observable bind its selection, timebase, replica lineage, equilibration decision and analysis window.
+- For production quality and sampling uncertainty: For each observable bind its selection, timebase, replica lineage, equilibration decision and analysis window.
 
 These checks preserve the original native/evidence scope.
-
-Source materials and tools retain their own rights.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/trajectory-kinetics-validation.md)

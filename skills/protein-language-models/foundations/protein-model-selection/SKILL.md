@@ -14,6 +14,8 @@ description: "Select or interpret an existing protein language model for sequenc
 
 Paper-derived decision provenance: [PLMFit and METL-Global bounded decisions](../../../../references/guide-5b712be7b72df3e3.md). These remain their published task/version scope; no new model evaluation is performed here.
 
-Choose frozen features or adaptation using matched task-specific validation, sequence diversity, mutation-distance regime, label access, parameter fraction and resource budget. Keep simulation-pretrained signals and simulation distribution separate from experimental labels. Neither PLMFit model winners nor METL-Global results establish a universal optimum or validated evolutionary/biophysical fusion. Return the chosen output contract, checkpoint/tokenizer identity, comparison conditions and remaining evidence.
+Choose frozen features or adaptation using matched task-specific validation, sequence diversity, mutation-distance regime, label access, parameter fraction and resource budget. Keep simulation-pretrained signals and simulation distribution separate from experimental labels. Neither PLMFit model winners nor METL-Global results establish a universal optimum or validated evolutionary/biophysical fusion.
+
+Return the chosen output contract, checkpoint/tokenizer identity, comparison conditions and remaining evidence.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/protein-model-selection.md)

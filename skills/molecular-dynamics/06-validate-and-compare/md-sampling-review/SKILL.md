@@ -3,32 +3,51 @@ name: md-sampling-review
 description: "Review observable-specific MD support, learned-CV assumptions and independent IDP validation."
 ---
 
-# Review observable-specific MD support, learned-CV assumptions and independent IDP validation.
+# MD Sampling Convergence, Block-Error, and Observable Audit
 
-Retain trajectory/topology/timebase identities, nonfinite-time rejection, burn-in sensitivity, block/replica uncertainty and the limited inherited DCD-dialect contract. Specify equilibrium structure/populations versus physical kinetics.
+Evaluate burn-in sensitivity, autocorrelation/block-error plateaus, multi-replica variance, enhanced-sampling/CV assumptions, and observable-specific support without conflating RMSD plateaus with global equilibrium.
 
-Record bias/MC transformations and the estimator required for the observable. Translational water MC can support equilibrium sampling under its contract but not physical exchange rates (MC-A04).
+## Decision Procedure & Commands
 
-For human/learned CVs, examine hidden modes and training-trajectory information. Match the objective to state/transition/stationarity support; inspect relevant symmetry and continuity/differentiability for forces. A good projection is not demonstrated slow-process acceleration, and path initialization may bias results (MC-S01).
+1. **Bind trajectory/timebase identity and reject nonfinite records first:** Concatenate segments by validated physical step/time intervals (never filenames alone), rejecting `NaN`/nonpositive `dt`, nonfinite times, or invalid periodic cells before computing statistics (`NaN` silently bypasses `>` checks).
+2. **Audit burn-in sensitivity, autocorrelation (`g`), and block-error plateaus** across multiple block widths and independent replicas:
 
-For IDPs compare distributions/local descriptors alongside global means. Separate fitting inputs from independent prediction tests, test sensitivity to data removal and carry experimental/forward-model error. A small fitted residual does not select a unique accurate ensemble (MC-S02). The source proof has unavailable page-anchor integrity; use its section/passage fingerprint.
+```python
+import numpy as np
+from pymbar import timeseries
 
-Return observable-specific support while keeping model error, sampling and predictive validation distinct.
+# Observable array x(t) after checking np.all(np.isfinite(x)):
+t0, g, Neff = timeseries.detect_equilibration(x)  # candidate burn-in; test sensitivity to t0!
+x_eq = x[t0:]
+# Flyvbjerg-Petersen block-error curve across block counts B:
+for n_blocks in (4, 8, 16, 32):
+    L = len(x_eq) // n_blocks
+    if L < 5: continue
+    means = x_eq[: n_blocks * L].reshape(n_blocks, L).mean(axis=1)
+    se = float(means.std(ddof=1) / np.sqrt(n_blocks))
+    print(f"B={n_blocks:2d}, block_len={L:5d}, mean={means.mean():.4f}, block_SE={se:.4f}")
+```
 
-## Recover the trajectory and uncertainty contract
+3. **Distinguish equilibrium populations from physical kinetics and model error:** For biased/enhanced MD or translational water MC, record the exact reweighting estimator (MC moves can yield equilibrium distributions, NOT physical exchange kinetics). For learned CVs, audit hidden orthogonal slow modes and differentiability. For IDPs, compare full local/global distributions and retain forward-model uncertainty separately from force-field error.
 
-Bind the exact source structure, prepared topology/System, atom mapping, state, engine/integrator/force field, trajectory and scalar exports with their identities and units. Concatenate segments by validated step/time intervals, not filenames. A deliberate production-clock reset must be explicit. Reject nonfinite or nonpositive timestep/cadence metadata and nonfinite scalar times or unit-cell fields before tolerance comparisons; NaN can bypass an ordinary greater-than check.
+## Sanity Ranges & Worked Checks
 
-Check atom identity/order as well as counts and reopen coordinates independently. Define the observable's selected atoms, alignment/reference, image convention, distance definition and units. Oxygen-distance hydration counts and whole-water-residue proximity answer different questions. Independently compare the export when the task requires numerical verification.
+| Diagnostic | Healthy Convergence Signal | Failure / Pitfall |
+| --- | --- | --- |
+| Effective sample size `Neff = N / g` | `Neff >= 20–50` per observable; `g << N` | `g ≈ N` means trajectory is shorter than 1 correlation time |
+| Block-error curve (`SE` vs block size) | Rises then **plateaus** as block length exceeds `τ_corr` | Monotonically rising `SE` proves blocks remain correlated |
+| Independent replicas (`>= 3`) | Between-replica variance comparable to within-replica block SE | Disjoint replica means prove trapped local basins (even with flat RMSD!) |
+| Burn-in sensitivity (`t0`) | Mean stable across `t0 = 10%, 25%, 50%` discard windows | Mean shifts monotonically with `t0` -> non-stationary drift |
+| RMSD plateau check | Necessary for local relaxation only | A flat backbone RMSD NEVER proves global conformational equilibrium |
 
-Compare within-condition trajectory variation with the between-condition effect. Distinct random-velocity trials can share an unrelaxed starting basin. Inspect drift, repeated transitions, block/replica populations and sensitivity to defensible discard intervals; an automated burn-in boundary is a candidate choice, and a final-basin selection or RMSD plateau is not global-equilibrium proof. Keep physical-model/force-field error separate from sampling precision.
+## Stop / Reject Conditions
 
-For stationary observables, report autocorrelation truncation behavior or equal-physical-duration block means, vary block width, and retain the remaining block count and interval convention. Long-lag noise, unresolved block plateaus, constant observables and repeated segments do not establish independence. Return retained/discarded intervals, per-replica estimates, block/correlation sensitivity and a qualified observable-specific statement; a useful descriptive/export check can proceed while equilibrium remains unestablished.
+- **Reject** reporting naive `SD / sqrt(N_frames)` as the uncertainty of time-correlated MD frames.
+- **Reject** claiming global equilibration from a single short replica or flat RMSD trace without checking multi-replica agreement, repeated state transitions, and block-SE plateauing.
+- **Stop** before using a restricted orthorhombic DCD helper on triclinic cells, residence kinetics, or reweighting tasks (use full triclinic-aware readers).
 
-The immutable DCD helper accepts only its documented little-endian CHARMM/OpenMM CORD dialect: 84-byte header, periodic cell, complete coordinates, no fixed-atom compression and orthorhombic cells. It converts Å to nm and AKMA time to ps; rejects malformed counts, nonfinite data, unsupported cell angles and inconsistent boundaries. Its proper-rotation RMSD returns Å from equally ordered nm arrays. Its strict 0.35 nm water-oxygen count uses supplied indices and orthorhombic minimum image. Triclinic cells, residence kinetics and reweighting require appropriate tools; rejection by this restricted helper is not rejection of those valid tasks.
+## Acceptance Output
 
-For the versioned detailed native recipe and illustrative case controls, use [native procedure](../../../../references/guide-a0a165496fe404ec.md). Its runtime values retain their historical scope.
-
-Restricted native DCD/observable lineage and bounded paper decisions; IDP proof page-anchor integrity unavailable; no equilibrium classifier or reproduced biological benchmark.
+Return topology/trajectory digests, observable selection/units, nonfinite-value check, burn-in sensitivity `(t0, g, Neff)`, block-error curve across widths, per-replica means/SE, and separate sampling vs force-field conclusions. See [native procedure](../../../../references/guide-a0a165496fe404ec.md).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/md-sampling-review.md)

@@ -14,7 +14,7 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 ## Additional decision checks
 
-- For qm torsions beyond rigid low-level scan, read [public source metadata](../../../../citations/by-skill/ligand-qm-torsion-scan.md). Distinguish rigid single-point scans from constrained relaxed scans and force-field fitting.
+- For qm torsions beyond rigid low-level scan: Distinguish rigid single-point scans from constrained relaxed scans and force-field fitting.
 
 These checks preserve the original native/evidence scope.
 
@@ -22,12 +22,12 @@ These checks preserve the original native/evidence scope.
 
 A coarse rigid HF/STO-3G scan remains a mechanics check.
 
-Justify conformer coverage before high-level ranking and consider starting-conformer branches. Inexpensive generation energies are not reliable final populations by default. Assess single-reference DFT applicability; possible multireference character needs specialized assessment (MC-Q02).
+Justify conformer coverage before high-level ranking and consider starting-conformer branches. Inexpensive generation energies are not reliable final populations by default. Assess single-reference DFT applicability; possible multireference character needs specialized assessment.
 
-Declare E, H or G and align method/solvent/geometry/temperature/reference state. Electronic energies alone are not finite-temperature free energies. In a thermodynamic ledger retain every signed correction and species convention; no fixed per-reaction standard-state addition independent of stoichiometry (MC-Q03).
+Declare E, H or G and align method/solvent/geometry/temperature/reference state. Electronic energies alone are not finite-temperature free energies. In a thermodynamic ledger retain every signed correction and species convention; no fixed per-reaction standard-state addition independent of stoichiometry.
 
 Return scan validity separately from population, force-field-fitting and experimental claims. Basic molecular DFT guidance does not qualify protein QM/MM, arbitrary spin states or excited states.
 
-[Source-located decisions](../../../../references/guide-d38f5d0a06400095.md) · [public source metadata](../../../../citations/by-skill/ligand-qm-torsion-scan.md)
+[Source-located decisions](../../../../references/guide-d38f5d0a06400095.md)
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/ligand-qm-torsion-scan.md)

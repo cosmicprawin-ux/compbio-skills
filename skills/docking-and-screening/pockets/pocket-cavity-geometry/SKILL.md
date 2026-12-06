@@ -12,6 +12,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 3. Calculate excluded and accessible grid points with consistent length units. Inspect connected components and their response to grid refinement. Compare the main component and small isolated fragments separately when resolution changes connectivity.
 4. Verify an analytical geometry control, explicit distance checks and translation invariance. Report the chosen region, tested spacings, volume sensitivity and coordinate export with the value. Binding affinity or druggability requires additional evidence.
 
-## Execution and evidence
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/pocket-cavity-geometry.md)

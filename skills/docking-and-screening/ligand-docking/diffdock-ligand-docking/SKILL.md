@@ -14,13 +14,13 @@ Protein PDB or an explicitly selected sequence-folding route; a stereochemically
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/diffdock-ligand-docking.md) for architecture, release differences, examples and the tested boundary.
-
 Rank-one pose RMSD was 4.3654 Å with confidence −2.96: poor redocking, not an accuracy success. CPU-native embeddings/graphs were frozen and injected only at the dataset-loader boundary. Confidence is not affinity; results do not establish held-out performance.
 
 ## Applicable decision details
 
-Retain every generated pose and its native rank/confidence with receptor frame, atom map and chemical state. Compare to a reference using receptor alignment and symmetry-aware ligand correspondence without an independent ligand fit that would erase pose displacement. Report graph/state consistency, intramolecular geometry and receptor/cofactor clashes separately from reference-pose recovery. Preserve the poor 1a0q redocking verdict even though native model calls and SDF export succeeded; neither native confidence nor a plausible geometry is a binding-affinity measurement.
+Retain every generated pose and its native rank/confidence with receptor frame, atom map and chemical state. Compare to a reference using receptor alignment and symmetry-aware ligand correspondence without an independent ligand fit that would erase pose displacement. Report graph/state consistency, intramolecular geometry and receptor/cofactor clashes separately from reference-pose recovery.
+
+Preserve the poor 1a0q redocking verdict even though native model calls and SDF export succeeded; neither native confidence nor a plausible geometry is a binding-affinity measurement.
 
 Three public1a0q native score/confidence samples with frozen CPU dataset inputs; rank-one4.3654Å/confidence−2.96 is poor redocking. Not held-out accuracy or affinity.
 

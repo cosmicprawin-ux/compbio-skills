@@ -9,14 +9,17 @@ Use to organize evidence linking a human genetic association to a variant, molec
 
 ## Required inputs
 
-Require study/phenotype definition, ancestry, sample sizes and case fraction where needed, genome build, variant coordinates and alleles, effect/SE or a justified supported summary-statistic format, allele frequency and QC. For LD-aware analysis require compatible ancestry/reference/build and variant ordering. Require locus definition, conditional-signal handling, molecular-trait assay/tissue, sample overlap, source release and fine-mapping provenance. No bulk summary statistics or genotype data are collected here.
+Require study/phenotype definition, ancestry, sample sizes and case fraction where needed, genome build, variant coordinates and alleles, effect/SE or a justified supported summary-statistic format, allele frequency and QC. For LD-aware analysis require compatible ancestry/reference/build and variant ordering.
+
+Require locus definition, conditional-signal handling, molecular-trait assay/tissue, sample overlap, source release and fine-mapping provenance. No bulk summary statistics or genotype data are collected here.
 
 ## Workflow
 
 1. Define the question and evidence levels: trait association, credible-set membership, shared signal, gene prioritization, biological mechanism and drug directionality. Count independent loci/signals rather than many correlated SNPs or duplicate studies. Keep discovery/replication and shared cohorts separate.
 2. Harmonize build, alleles, strand, variant identifiers and reference panels. Resolve ambiguous/palindromic variants only with appropriate frequency/reference evidence, or flag/exclude. Missing/whitespace metadata cannot prove alignment. Reject boolean/nonfinite effects, impossible frequencies/posteriors and missing required uncertainty or sample-size fields.
 3. Inspect locus coverage, imputation, association strength, fine-mapping method and LD compatibility. Preserve multi-signal structure. A lead variant is not automatically the causal variant, and the nearest gene is not necessarily the effector gene.
-4. State the colocalisation model. The original single-causal-variant coloc framework compares H0/H1/H2/H3/H4: no association, association with either trait alone, both with distinct causal variants, and a shared variant. Report all posterior hypotheses, priors, variant overlap and sensitivity. A high H4/(H3+H4) is unpersuasive when H3+H4 is tiny; low power must remain distinct from evidence against a shared signal. Multi-signal analyses require a compatible method and conditional/fine-mapped inputs.
+4. State the colocalisation model. The original single-causal-variant coloc framework compares H0/H1/H2/H3/H4: no association, association with either trait alone, both with distinct causal variants, and a shared variant. Report all posterior hypotheses, priors, variant overlap and sensitivity. A high H4/(H3+H4) is unpersuasive when H3+H4 is tiny; low power must remain distinct from evidence against a shared signal.
+   Multi-signal analyses require a compatible method and conditional/fine-mapped inputs.
 5. Keep molecular-trait assay level explicit: an eQTL, sQTL, pQTL and chromatin association are different evidence. Tissue context, ancestry mismatch, LD mismatch, pleiotropy and sample overlap can change interpretation. Colocalisation does not itself establish mediation, intervention direction or a unique causal gene.
 6. For L2G record the model/release, feature lineage, training labels and availability of candidate genes. Keep model scores separate from gold-standard labels and independent validation. A 2021 L2G paper documents that method/data version; it does not certify current Gentropy outputs or universal calibration. Do not count L2G and its own colocalisation/distance inputs as independent confirmations.
 7. Produce a locus-level evidence matrix with contradictory/missing evidence, alternative genes, inference assumptions and next experimental checks. Therapeutic direction, dose and safety require additional relevant evidence; no recommendation follows from a score alone.
@@ -31,12 +34,7 @@ Do not present associations, shared signals or model-prioritized genes as proven
 
 ## Saved references
 
-- [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md).
-- [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md).
-- [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md).
-- [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md) — inspect receipt and read scope in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md).
-
-Source-derived claims and exact passage locators are in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md). Implementation interpretation is separated in [public source metadata](../../../../citations/by-skill/genetic-target-evidence.md). The [execution profile](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/cellular-system-controls/SKILL.md) documents the limited checks.
+Source-derived claims and exact passage locators are in Implementation interpretation is separated in The [execution profile](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/cellular-system-controls/SKILL.md) documents the limited checks.
 
 ## Assay-specific evidence interpretation
 

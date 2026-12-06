@@ -19,15 +19,13 @@ Apply the relative-potential comparison criteria above to each declared system/r
 
 Retain identical-input, finite-output, every-state/every-repeat, explicit-unit and unchanged-tolerance controls. Preserve the historical rejected qualification: native exit success cannot erase failed comparisons.
 
-Before explaining cross-engine differences, distinguish a common-snapshot energy/decomposition comparison from a trajectory/ensemble comparison. Pin rigid geometry, units, cutoff and long-range corrections; static agreement is evidence about that fixed evaluation, excluding integration and sampling (MC-B02).
+Before explaining cross-engine differences, distinguish a common-snapshot energy/decomposition comparison from a trajectory/ensemble comparison. Pin rigid geometry, units, cutoff and long-range corrections; static agreement is evidence about that fixed evaluation, excluding integration and sampling.
 
-For physical-sampling claims, request kinetic-energy distributions and relevant subset equipartition, stating which configurational ensemble condition is checked. Correct mean temperature or a compensating whole-system total can hide component errors (MC-B01). Missing physical diagnostics leave that gate unassessed even if static comparisons pass. Model accuracy and sampling adequacy remain separate.
+For physical-sampling claims, request kinetic-energy distributions and relevant subset equipartition, stating which configurational ensemble condition is checked. Correct mean temperature or a compensating whole-system total can hide component errors. Missing physical diagnostics leave that gate unassessed even if static comparisons pass. Model accuracy and sampling adequacy remain separate.
 
 Return input equivalence, static comparisons, physical diagnostics and scientific claim scope with separate pass/fail/unassessed states. No paper establishes a universal hardware tolerance.
 
-[Source-located decisions](../../../../references/guide-0895ce7c839e8cdb.md) · [public source metadata](../../../../citations/by-skill/md-backend-qualification-review.md)
-
-Source materials and tools retain their own rights.
+[Source-located decisions](../../../../references/guide-0895ce7c839e8cdb.md)
 
 For a numerical comparison, supply the complete expected system/repeat set, matching state identities, units and an explicit tolerance. Return each comparison and every missing or failed case. Resolve the actual callable or command from the separately selected implementation and record its version. Keep caller-supplied coverage and tolerance with the result.
 

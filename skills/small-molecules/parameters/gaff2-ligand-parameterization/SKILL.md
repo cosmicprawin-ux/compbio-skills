@@ -9,7 +9,9 @@ description: "Generate and validate AmberTools GAFF2/AM1-BCC ligand parameters w
 
 Require a trusted chemical graph with explicit formal charge, stereochemistry and intended protonation state. An isolated PDB coordinate file cannot supply all those facts. Preserve the input graph, atom map and geometry separately from generated parameters. GAFF2 and OpenFF/Sage are distinct parameter families.
 
-The historical tested profile uses AmberTools24 antechamber, SQM, parmchk2, LEaP and sander, with neutral ethanol (9 atoms). Keep that producing version and recipe explicit: Amber26 section16 recommends GAFF/BCC or GAFF2/ABCG2 for efficient charges and HF/6-31G* RESP with either family, and does not recommend GAFF2/BCC. Select a new model using its matching manual and validation rather than treating the historical mechanics profile as a current general recommendation. A public phosphorus-containing 1a0q ligand is a rejected profile: generated partial charges summed to −0.004000999 rather than zero. Its success in LEaP did not override the independent charge check. New chemistry needs its own validation.
+The historical tested profile uses AmberTools24 antechamber, SQM, parmchk2, LEaP and sander, with neutral ethanol (9 atoms). Keep that producing version and recipe explicit: Amber 26 section16 recommends GAFF/BCC or GAFF2/ABCG2 for efficient charges and HF/6-31G* RESP with either family, and does not recommend GAFF2/BCC.
+
+Select a new model using its matching manual and validation rather than treating the historical mechanics profile as a current general recommendation. A public phosphorus-containing 1a0q ligand is a rejected profile: generated partial charges summed to −0.004000999 rather than zero. Its success in LEaP did not override the independent charge check. New chemistry needs its own validation.
 
 ## Generate and export
 

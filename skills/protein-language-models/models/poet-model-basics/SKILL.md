@@ -7,7 +7,9 @@ description: "Use PoET with its documented architecture, training data, checkpoi
 
 General method guidance. Use the linked execution profile for tested scope, site paths, runtime settings and evidence.
 
-Hierarchical autoregressive sequence-of-sequences transformer with a sequence-order-independent positional encoding. The original paper forms per-query DIAMOND homology sets from UniRef50 and resamples their members through UniRef100; these sets can overlap and are not disjoint independence groups. Its causal model shows small nonzero ordering effects in AppendixB, so preserve prompt order and do not assume exact score permutation invariance. [Primary documentation](https://github.com/OpenProteinAI/PoET).
+Hierarchical autoregressive sequence-of-sequences transformer with a sequence-order-independent positional encoding. The original paper forms per-query DIAMOND homology sets from UniRef50 and resamples their members through UniRef100; these sets can overlap and are not disjoint independence groups.
+
+Its causal model shows small nonzero ordering effects in Appendix B, so preserve prompt order and do not assume exact score permutation invariance. [Primary documentation](https://github.com/OpenProteinAI/PoET).
 
 1. Record family retrieval, filtering, prompt sampling and context limits.
 2. Verify target and context identity handling and use the documented sequence-order convention.
@@ -21,14 +23,14 @@ Original inference documentation requires a GPU runtime. The source-code MIT lic
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/poet-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Original PoET accepts protein-family context and target sequences, with documented A3M-derived context workflows. Preserve retrieval/filter database, sampled prompt members and order convention, context budget and target/WT comparison. Return context and target identities, checkpoint, prompt ensemble and raw versus normalized/WT-relative score. Resolve original PoET separately from PoET-2. The archived inference instructions require GPU resources, while code MIT terms and weight terms remain separate; source inspection does not authorize either download or execution.
+Original PoET accepts protein-family context and target sequences, with documented A3M-derived context workflows. Preserve retrieval/filter database, sampled prompt members and order convention, context budget and target/WT comparison. Return context and target identities, checkpoint, prompt ensemble and raw versus normalized/WT-relative score. Resolve original PoET separately from PoET-2.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/poet-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+The archived inference instructions require GPU resources, while code MIT terms and weight terms remain separate; source inspection does not authorize either download or execution.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/poet-model-basics.md)

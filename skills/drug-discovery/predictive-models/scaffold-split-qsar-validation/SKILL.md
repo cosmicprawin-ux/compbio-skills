@@ -18,15 +18,17 @@ Validate descriptor provenance and fit preprocessing only on training records. I
 
 ## Additional decision checks
 
-- For qsar calibration and generalization across endpoints, read [public source metadata](../../../../citations/by-skill/scaffold-split-qsar-validation.md). Freeze chemical-state/group splits, preprocessing and fit/calibration/evaluation roles.
+- For qsar calibration and generalization across endpoints: Freeze chemical-state/group splits, preprocessing and fit/calibration/evaluation roles.
 
 These checks preserve the original native/evidence scope.
 
 ## Paper-grounded decision extension
 
-- **SC-Q1**: When trustworthy measurement/label-availability dates exist, compare a temporal holdout with the declared random/group split, using training-only preprocessing and a later untouched evaluation role. Make missing dates an explicit limit. Every component measurement in an aggregated training label must have been available before the cutoff; recompute aggregates without future measurements and leave missing availability dates unresolved. Temporal validation is an estimate of a chosen future task, not guaranteed external calibration or a mandate for one fraction/algorithm. The inspected SIMPD2023 primary methods support this project- and information-order-specific scope.
+- **SC-Q1**: When trustworthy measurement/label-availability dates exist, compare a temporal holdout with the declared random/group split, using training-only preprocessing and a later untouched evaluation role. Make missing dates an explicit limit.
+  Every component measurement in an aggregated training label must have been available before the cutoff; recompute aggregates without future measurements and leave missing availability dates unresolved. Temporal validation is an estimate of a chosen future task, not guaranteed external calibration or a mandate for one fraction/algorithm.
+  The inspected SIMPD2023 primary methods support this project- and information-order-specific scope.
 
-Read [source-located decisions](../../../../references/guide-10445a09c5c6e77d.md) when applying these branches. [public source metadata](../../../../citations/by-skill/scaffold-split-qsar-validation.md) preserves original a separately chosen implementation and negative scope. No scientific engine/model performance benchmark was run.
+Read [source-located decisions](../../../../references/guide-10445a09c5c6e77d.md) when applying these branches. No scientific engine/model performance benchmark was run.
 
 ## Retained interpretation checks
 

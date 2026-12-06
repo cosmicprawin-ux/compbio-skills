@@ -17,8 +17,4 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 [BioExcel Amber constant-pH example](https://mmb.irbbarcelona.org/biobb/workflows/tutorials/biobb_wf_amber_md_setup_ph), [Continuous method distinctions](https://pmc.ncbi.nlm.nih.gov/articles/PMC9910290/)
 
-## Execution and evidence
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/amber-constant-ph-validation.md)

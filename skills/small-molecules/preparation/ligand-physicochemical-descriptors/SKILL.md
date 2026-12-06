@@ -12,6 +12,4 @@ Use the scientific procedure below with an execution profile selected for the ac
 3. Calculate formula, formal charge, mass, topological polar surface area, hydrogen-bond donor and acceptor counts, rotatable bonds and any selected model descriptors. Check atom-order invariance and compare formula or exact mass against independent atom totals for a small representative control.
 4. Report model values with the chemical state that produced them. A property filter can flag a compound for a stated use, while measured solubility, permeability, aggregation and affinity require their own evidence.
 
-## Execution and evidence
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/ligand-physicochemical-descriptors.md)

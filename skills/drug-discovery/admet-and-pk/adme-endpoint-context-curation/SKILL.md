@@ -22,13 +22,15 @@ Produce a decision receipt containing input identities, settings/transformations
 - [https://doi.org/10.6019/chembl3301361](https://doi.org/10.6019/chembl3301361)
 - [https://github.com/deepchem/deepchem/blob/master/deepchem/molnet/load_function/lipo_datasets.py](https://github.com/deepchem/deepchem/blob/master/deepchem/molnet/load_function/lipo_datasets.py)
 
-Source instructions, data, model weights and scientific evidence retain their own rights and validation boundaries.
-
 ## Assay-specific evidence interpretation
 
-Keep individual biochemical/transport/ion-channel or cellular readouts distinct from integrative stability and whole-organ toxicity outcomes. Record assay/chemical context and relevant counter-assay controls before pooling heterogeneous labels or interpreting a model as a global ADMET score. Partition evidence by endpoint, assay and source condition; distinguish measured experimental labels from a planned open-data effort or computational proxy. [DA-A01](../../../../references/guide-3b5cd005b4b82dc0.md)
+Keep individual biochemical/transport/ion-channel or cellular readouts distinct from integrative stability and whole-organ toxicity outcomes. Record assay/chemical context and relevant counter-assay controls before pooling heterogeneous labels or interpreting a model as a global ADMET score.
 
-Compare tools endpoint by endpoint with exact label definitions, threshold, version/date, applicability coverage and missing/abstaining predictions. Retain training-overlap uncertainty and the balanced subset sampling scheme; do not derive population predictive values from balanced benchmark prevalence. Report sensitivity/specificity separately, confusion counts and coverage on the declared eligible denominator. Mark unseen-chemical-space independence unverified when training data or update history are opaque. [DA-A02](../../../../references/guide-3b5cd005b4b82dc0.md)
+Partition evidence by endpoint, assay and source condition; distinguish measured experimental labels from a planned open-data effort or computational proxy. [DA-A01](../../../../references/guide-3b5cd005b4b82dc0.md)
+
+Compare tools endpoint by endpoint with exact label definitions, threshold, version/date, applicability coverage and missing/abstaining predictions. Retain training-overlap uncertainty and the balanced subset sampling scheme; do not derive population predictive values from balanced benchmark prevalence. Report sensitivity/specificity separately, confusion counts and coverage on the declared eligible denominator.
+
+Mark unseen-chemical-space independence unverified when training data or update history are opaque. [DA-A02](../../../../references/guide-3b5cd005b4b82dc0.md)
 
 The source-derived additions retain their original limits in [paper decisions](../../../../references/guide-3b5cd005b4b82dc0.md). Existing controls do not reproduce paper experiments or establish biological accuracy.
 

@@ -3,21 +3,60 @@ name: amber-system-preparation
 description: "Build and verify an Amber topology and periodic coordinate pair with LEaP for a small explicit-solvent protein preparation check."
 ---
 
-# Amber system preparation
+# Prepare an Amber System with LEaP
 
-1. Record the solute identity, chosen residue templates, termini or caps, expected charge, protein force field, and water model. For the capped-alanine illustrative case use ACE–ALA–NME, ff14SB and TIP3P.
-2. In LEaP, source the chosen protein and water parameter files and load or construct the reviewed solute with its matching templates. Set explicit solvent geometry/clearance and an ion-placement policy compatible with retained waters and the intended concentration. Run check on the resulting UNIT and inspect missing parameters and close contacts; saveAmberParm writes the topology and coordinate pair. Preserve the full LEaP input/output and distinguish any dry intermediate from the periodic pair.
-3. Reopen the written topology and coordinate pair with a reader and confirm matching atom counts, solute and solvent composition, finite coordinates, total charge, and the periodic cell. Expected atom count is a useful control. For an arbitrary equal-count pair, use a shared creation receipt or inspect atom order to establish correspondence.
-4. Record preparation results before choosing any relaxation or production settings.
+Build and audit an Amber periodic topology (`.prmtop`) and coordinate (`.inpcrd`/`.rst7`) pair with `tleap`, matched force-field/water models, `check UNIT` verification, and independent ParmEd readback.
 
-## Decisions carried into this core
+## Decision Procedure & Commands
 
-Build a component inventory before choosing templates: exact protonation/tautomer and covalent states, ligands, cofactors, termini, ions and waters. Preserve the source-to-topology atom map and resolve missing template/parameter warnings. Reconcile removed HETATM components before calling the original complex prepared; a clean LEaP exit alone does not establish the intended composition, bonded coverage or chemistry.
+1. **Inventory solute components & pair matched Amber force-field/water models:** Official Amber guidance pairs **`ff19SB` + `OPC`** (recommended modern default) or **`ff14SB` + `TIP3P`** (legacy/historical replication)—never mix incompatible water/ion parameter files. Assign explicit histidine (`HID`/`HIE`/`HIP`), disulfide (`CYX` + `bond` commands), terminal caps (`ACE`/`NME`), and separate GAFF2/MCPB parameters for retained ligands/metals.
+2. **Run deterministic `tleap` script with `check` and verify `prmtop`/`inpcrd` readback via ParmEd:**
 
-A standard capped amino-acid/water preparation check cannot qualify arbitrary charged ligands, metal sites, covalent chemistry or complete complexes. Verify each component and parameter context separately.
+```bash
+# tleap.in — explicit ff19SB + OPC + 150 mM NaCl setup (record exact AmberTools version):
+cat << 'EOF' > tleap.in
+source leaprc.protein.ff19SB
+source leaprc.water.opc
+mol = loadpdb protein_clean.pdb
+solvateOct mol OPCBOX 12.0
+addIonsRand mol Na+ 0
+addIonsRand mol Cl- 0
+check mol
+saveamberparm mol system.prmtop system.inpcrd
+savepdb mol system_leap.pdb
+quit
+EOF
+tleap -f tleap.in > tleap.log 2>&1
+```
 
-## Version and method applicability through 2026-11-29
+```python
+import parmed as pmd, numpy as np
+s = pmd.load_file("system.prmtop", "system.inpcrd")
+net_q = sum(a.charge for a in s.atoms)
+print(f"atoms={len(s.atoms)}, net_charge={net_q:.5f} e, box={s.box}, finite={np.all(np.isfinite(s.coordinates))}")
+assert abs(net_q) < 1e-3 and s.box is not None and np.all(np.isfinite(s.coordinates))
+```
 
-Keep the capped ff14SB/TIP3P illustrative case as its original validated setup. The official Amber model guidance pairs ff19SB with OPC and ff14SB with TIP3P; changing either model changes the physical protocol rather than upgrading the same illustrative case. [AmberTools26](https://ambermd.org/AmberTools.php) was released April 30, 2026 and includes GAFF2/preparation changes. Record the actual LEaP scripts, parameter-file revisions and charge model before reusing a topology; release availability is not a new native or accuracy qualification.
+3. **Check AmberTools version caveats (through 2026-11-29):** Record exact AmberTools release ([AmberTools 26](https://ambermd.org/AmberTools.php) introduced GAFF2/preparation updates); keep `tleap.in`, `tleap.log`, and `PBRadii` (`set default PBRadii mbondi2` or `mbondi3` if running GB/MM-GBSA!) alongside `.prmtop`.
+
+## Sanity Ranges & Worked Checks
+
+| Parameter / Check | Expected Standard | Pitfall / Warning |
+| --- | --- | --- |
+| Force field + water | `ff19SB + OPC` (modern) or `ff14SB + TIP3P` (legacy) | Pairing `ff19SB` with `TIP3P` degrades backbone CMAP accuracy |
+| Solvent buffer (`solvateOct`/`Box`) | `>= 10.0–12.0 Å` (`solvateOct` reduces water count ~25–30%) | Buffer `< 8 Å` risks periodic image self-interaction |
+| `tleap` `check mol` | `0` fatal missing parameters (`Errors: 0`); inspect close-contact warnings | Proceeding after `FATAL: Atom ... does not have a type` breaks topology |
+| Net charge (PME) | `|net_q| < 1e-3 e` (`addIonsRand` avoids localized ion clustering) | Legacy `addIons` places counterions at grid extrema and can trap ions |
+| `PBRadii` setting | `mbondi2` (`igb=2,5`) or `mbondi3` (`igb=8`) if GB/MMPBSA planned | Default `mbondi` mismatches `igb=2/5/8` |
+
+## Stop / Reject Conditions
+
+- **Reject** a `tleap` build with `FATAL` missing atom-type/parameter errors, unbonded disulfide `CYX` pairs, or silently dropped `HETATM` ligands/metals.
+- **Reject** running Amber `tleap`/`MMPBSA.py` inside a polluted external Python environment—clear `PYTHONPATH`, `PYTHONHOME`, `VIRTUAL_ENV`, and set `PYTHONNOUSERSITE=1` before loading the Amber module!
+- **Stop** before claiming that a dry intermediate or capped-peptide smoke test qualifies a complete holo/metalloprotein complex.
+
+## Acceptance Output
+
+Return AmberTools version, `tleap.in` and `tleap.log` error/warning summary, force-field/water/`PBRadii` settings, ParmEd readback `(n_atoms, net_charge, box, finiteness)`, and `system.prmtop`/`system.inpcrd` digests.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/amber-system-preparation.md)

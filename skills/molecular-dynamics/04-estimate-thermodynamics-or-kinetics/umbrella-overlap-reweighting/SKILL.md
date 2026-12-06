@@ -1,26 +1,60 @@
 ---
 name: umbrella-overlap-reweighting
-description: "Check umbrella input provenance, window overlap and PMF diagnostics before reporting a reconstructed free-energy profile."
+description: "Audit umbrella-sampling window overlap, spring-constant unit conventions, WHAM/MBAR PMF reweighting and bootstrap uncertainty before interpreting barriers or binding profiles."
 ---
 
-# Audit umbrella overlap and profile reconstruction
+# Umbrella Sampling Overlap and WHAM/MBAR Reweighting
 
-1. Bind each window to its collective-variable definition, units, center, force constant, temperature, sampling range and source trajectory. Confirm the bias convention and equilibration or decorrelation treatment before constructing histograms.
-2. Use common bins and check the connectivity of neighboring windows and sampled regions before trusting a reconstructed PMF. Keep poor overlap, effective sample size and relative zero decisions visible alongside the profile.
-3. Confirm estimator behavior on a known profile and evaluate binning and per-window or per-replica uncertainty for actual MD. Report which coordinate interval the available samples support.
+Audit harmonic umbrella-sampling windows for force-constant factor-of-2 conventions, adjacent histogram overlap, decorrelation, and WHAM/MBAR PMF uncertainty before reporting barriers or binding free energies.
 
-The official pyrimidine tutorial supplied 24 completed 5 ns GROMACS pull-coordinate traces. The maximum difference on common supported bins was 0.293 kJ/mol after aligning the far-distance zero. The lowest adjacent histogram overlap was 2.28%. Preserve this coverage and time-window sensitivity alongside the profile.
+## Decision Procedure & Commands
 
-## Diagnose a weak adjacent pair
+1. **Verify the exact harmonic potential convention (`1/2 * k` vs `k`) and units FIRST:** This is the #1 source of silent WHAM/MBAR errors!
+   - **GROMACS / PLUMED:** `U(ξ) = 0.5 * k * (ξ - ξ0)^2` (k in `kJ/(mol·nm²)`).
+   - **Amber (`disang` `rk2`/`rk3`):** `U(ξ) = k * (ξ - ξ0)^2` (NO `1/2` factor; `k` in `kcal/(mol·Å²)` -> multiply by `2` when passing to tools expecting `0.5 * k`!).
+   - **Grossfield WHAM (`wham`):** Uses `0.5 * k * (ξ - ξ0)^2` by default; check exact flag documentation!
+2. **Audit adjacent histogram overlap and compute MBAR PMF + decorrelated uncertainty:**
 
-Start with the same physical coordinate range and a fixed set of shared bin edges. Compare the sum of the smaller normalized bin mass across disjoint time blocks, and repeat at plausible bin resolutions. Record the pair's centers, widths, sample counts and overlap with the binning and time range. A coarse grid can merge distinct tails. If the weakest bridge persists, localize the unsupported interval and use that diagnosis to assess where an intermediate center or additional sampling would help. Finite overlap and similar blocks do not establish independent sampling or PMF convergence.
+```python
+import numpy as np
+from pymbar import MBAR, timeseries
 
-For the archived pyrimidine run, windows 06 and 07 were centered at 0.638 and 0.736 nm, with coordinate SDs near 0.022 nm. They shared 2.25–2.37% across both disjoint blocks at 120 or 240 bins. At 60 bins shared mass appeared higher at 6.54–6.66%. Use the documented resolution when quoting overlap.
+# Given K umbrella windows: centers x0 (K,), spring constants k_half (K,) for U = 0.5 * k * (x - x0)^2, samples x_list:
+kBT = 1.987204e-3 * 300.0  # kcal/mol (use 8.314463e-3 * T for kJ/mol!)
+sub_x, N_k = [], []
+for x in x_list:
+    t0, g, _ = timeseries.detect_equilibration(x)
+    idx = timeseries.subsample_correlated_data(x[t0:], g=g)
+    sub_x.append(x[t0:][idx]); N_k.append(len(idx))
+x_all = np.concatenate(sub_x)
+# Reduced bias potential matrix u_kn[k, n] = 0.5 * k_half[k] * (x_all[n] - x0[k])^2 / kBT
+u_kn = 0.5 * k_half[:, None] * (x_all[None, :] - x0[:, None]) ** 2 / kBT
+mbar = MBAR(u_kn, np.array(N_k))
+ov = mbar.compute_overlap()["matrix"]
+print("min neighbor overlap:", float(np.min(np.diag(ov, k=1))))
+# Also check PMF time-drift (first half vs second half of each window) and per-window bootstrap SE!
+```
 
-24 archived pyrimidine5ns windows, regenerated analysis TPR/native WHAM and block/bin sensitivity; not new sampling or proven global PMF convergence.
+3. **Separate histogram overlap from orthogonal convergence:** Overlapping 1D histograms certify reweighting connectivity along `ξ` ONLY—they do NOT guarantee that slow orthogonal degrees of freedom (protein loops, ligand orientation, buried waters) equilibrated inside every window. Compare PMFs from early vs late halves of every window and from forward vs backward pulling initializations.
 
-## Version and method applicability through 2026-11-29
+## Sanity Ranges & Worked Checks
 
-If choosing a PyMBAR route, [v4 separates](https://pymbar.readthedocs.io/en/4.0.0/moving_from_pymbar3.html) MBAR sample weights from FES estimation. Record the histogram/kernel/spline representation and coordinate measure, bins/support and zero convention as well as the estimator version. Finite MBAR weights are not an independently converged continuous PMF. Keep the archived native WHAM profile, its time-discard and bin-sensitivity results, as the originally qualified method.
+| Check / Parameter | Expected Healthy Range | Failure / Pitfall |
+| --- | --- | --- |
+| Spring convention (`1/2 k` vs `k`) | Explicitly verified against engine (`Amber` = `k`, `GROMACS`/`PLUMED` = `0.5 k`) | Factor-of-2 mismatch silently rescales entire PMF barrier! |
+| Window spacing vs width (`σ = sqrt(kBT / k)`) | Adjacent centers spaced `~1.0–1.5 × σ` (sufficient histogram overlap) | Zero-count gaps disconnect WHAM/MBAR and create spurious cliffs |
+| MBAR neighbor overlap `O[k, k+1]` | Typically `>= 0.03–0.05` across every adjacent window pair | `O[k, k+1] < 0.01` requires inserting intermediate umbrella windows |
+| Window stationarity (1st vs 2nd half) | `|PMF_half2 - PMF_half1|` within `~0.5–1.0 kcal/mol` (or bootstrap SE) | Systematic shift indicates incomplete window relaxation |
+| Radial/3D Jacobian correction (`r`) | Subtract `+2 * kBT * ln(r)` when converting 3D COM distance PMF to radial `W(r)` | Omitting `2 kBT ln(r)` biases unbinding `ΔG` by several `kcal/mol` |
+
+## Stop / Reject Conditions
+
+- **Reject** a WHAM/MBAR PMF if the `0.5 * k` vs `k` engine convention and energy/length units (`kJ/(mol·nm²)` vs `kcal/(mol·Å²)`) were not explicitly verified.
+- **Reject** interpreting a PMF with disconnected histogram gaps (`O[k, k+1] ≈ 0`) or severe first-half vs second-half drift without adding windows and extending equilibration.
+- **Stop** before reporting a 1D COM-distance PMF depth directly as `ΔG°_bind` without applying the `2 kBT ln(r)` Jacobian and standard-state volume correction (`1660 Å³`).
+
+## Acceptance Output
+
+Return engine & spring-constant convention (`0.5 k` vs `k`), units, temperature, `K` window centers/counts/decorrelation `(t0, g, Neff)`, minimum neighbor overlap, first- vs second-half PMF drift, Jacobian/standard-state status, and `PMF(ξ) ± SE`.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/umbrella-overlap-reweighting.md)

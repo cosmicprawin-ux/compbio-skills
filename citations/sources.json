@@ -75,6 +75,14 @@
       "source_role": "preprint"
     },
     {
+      "id": "ref-01cdafccc794deed0d48",
+      "url": "https://github.com/google-deepmind/alphagenome",
+      "title": "Google DeepMind AlphaGenome Python client and API documentation",
+      "title_status": "verified_publication_metadata",
+      "source_role": "software-repository",
+      "year": 2025
+    },
+    {
       "id": "ref-0230952d9bdb04e7829c",
       "url": "https://files.pythonhosted.org/packages/d8/47/3a24756b5019078151c878e0af48c347522cb22ff76a5fa030763170b2ac/ViennaRNA-2.7.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
       "title": "files.pythonhosted.org — packages/d8/47/3a24756b5019078151c878e0af48c347522cb22ff76a5fa030763170b2ac/ViennaRNA-2.7.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
@@ -477,6 +485,14 @@
         "Alessandro Sette",
         "Bjoern Peters"
       ]
+    },
+    {
+      "id": "ref-0b4d2d42f1d5540ce58c",
+      "url": "https://api.crossref.org/swagger-ui/index.html",
+      "title": "Crossref REST API Documentation",
+      "title_status": "verified_publication_metadata",
+      "source_role": "software-documentation",
+      "year": 2024
     },
     {
       "id": "ref-0b64ad7ecb1923dd2154",
@@ -1626,6 +1642,24 @@
       "source_role": "public-reference"
     },
     {
+      "id": "ref-33ca91c91965951306ab",
+      "url": "https://doi.org/10.1093/bioinformatics/bty348",
+      "title": "Quantification of biases in predictions of protein stability changes upon mutations",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1093/bioinformatics/bty348",
+      "year": 2018
+    },
+    {
+      "id": "ref-33ce3249940d2762e799",
+      "url": "https://doi.org/10.1038/s41587-023-01773-0",
+      "title": "Fast and accurate protein structure search with Foldseek",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/s41587-023-01773-0",
+      "year": 2024
+    },
+    {
       "id": "ref-34474cf965e14f052e84",
       "url": "https://doi.org/10.1038/s41467-025-67127-3",
       "title": "Benchmarking all-atom biomolecular structure prediction with FoldBench.",
@@ -1782,6 +1816,15 @@
       "title_status": "public_resource_label",
       "source_role": "scholarly-reference",
       "doi": "10.48550/arxiv.2609.00065"
+    },
+    {
+      "id": "ref-37d07689c3232db567f1",
+      "url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+      "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+      "year": 1995
     },
     {
       "id": "ref-3806c332a9f55cec5b86",
@@ -2566,6 +2609,15 @@
       "source_role": "model-card"
     },
     {
+      "id": "ref-501176f3ad8b19a79393",
+      "url": "https://doi.org/10.1093/nar/gkac1052",
+      "title": "UniProt: the Universal Protein Knowledgebase in 2023",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1093/nar/gkac1052",
+      "year": 2023
+    },
+    {
       "id": "ref-5026c51319870dbbb973",
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8689886/fullTextXML",
       "title": "www.ebi.ac.uk — europepmc/webservices/rest/PMC8689886/fullTextXML",
@@ -3309,6 +3361,15 @@
       "source_role": "public-reference"
     },
     {
+      "id": "ref-63f157b638ccd2e55f70",
+      "url": "https://doi.org/10.1016/j.cpc.2013.09.018",
+      "title": "PLUMED 2: New feathers for an old bird",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1016/j.cpc.2013.09.018",
+      "year": 2014
+    },
+    {
       "id": "ref-6469d76e37dbf1221288",
       "url": "https://wires.onlinelibrary.wiley.com/doi/pdf/10.1002/wcms.1711",
       "title": "wires.onlinelibrary.wiley.com — doi/pdf/10.1002/wcms.1711",
@@ -3776,6 +3837,14 @@
       "source_role": "software-repository"
     },
     {
+      "id": "ref-7433ab6233e8c674f0e0",
+      "url": "https://docs.openmm.org/latest/userguide/",
+      "title": "OpenMM User Guide",
+      "title_status": "verified_publication_metadata",
+      "source_role": "software-documentation",
+      "year": 2024
+    },
+    {
       "id": "ref-74cbb172413854d6ebbd",
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4815335/fullTextXML",
       "title": "www.ebi.ac.uk — europepmc/webservices/rest/PMC4815335/fullTextXML",
@@ -3911,12 +3980,30 @@
       "year": 2018
     },
     {
+      "id": "ref-77afe90240c976a703c5",
+      "url": "https://doi.org/10.1371/journal.pcbi.1003285",
+      "title": "Ten Simple Rules for Reproducible Computational Research",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1371/journal.pcbi.1003285",
+      "year": 2013
+    },
+    {
       "id": "ref-785afc71234948e51428",
       "url": "https://doi.org/10.1107/s2059798317011597",
       "title": "Scholarly reference: 10.1107/s2059798317011597",
       "title_status": "public_resource_label",
       "source_role": "scholarly-reference",
       "doi": "10.1107/s2059798317011597"
+    },
+    {
+      "id": "ref-78775031dd73582a17ea",
+      "url": "https://doi.org/10.1002/pro.3280",
+      "title": "Improvements to the APBS biomolecular solvation software suite",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1002/pro.3280",
+      "year": 2018
     },
     {
       "id": "ref-78be75f63ae9637e587d",
@@ -4171,6 +4258,15 @@
       "doi": "10.1021/acs.jctc.8b01284"
     },
     {
+      "id": "ref-81dc3ce45750e29c5e23",
+      "url": "https://doi.org/10.1371/journal.pcbi.1008984",
+      "title": "Gene name errors: Lessons not learned",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1371/journal.pcbi.1008984",
+      "year": 2021
+    },
+    {
       "id": "ref-81e42a372ce80867960b",
       "url": "https://github.com/westlake-repl/SaProt/blob/e91e4858b55944523f1f8d385f7b96a0d3d34c1d/utils/foldseek_util.py",
       "title": "github.com — westlake-repl/SaProt/blob/e91e4858b55944523f1f8d385f7b96a0d3d34c1d/utils/foldseek_util.py",
@@ -4245,6 +4341,15 @@
       "title": "bmrb.io — ",
       "title_status": "public_resource_label",
       "source_role": "public-reference"
+    },
+    {
+      "id": "ref-8399f48dee99aa05d5d5",
+      "url": "https://doi.org/10.1038/s41592-019-0506-8",
+      "title": "Promoting transparency and reproducibility in enhanced molecular simulations",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/s41592-019-0506-8",
+      "year": 2019
     },
     {
       "id": "ref-839e5546e04889f17da2",
@@ -4690,6 +4795,15 @@
       "source_role": "public-reference"
     },
     {
+      "id": "ref-8e33bfd0604b7a14176f",
+      "url": "https://doi.org/10.1093/nar/gkaa981",
+      "title": "FireProtDB: database of manually curated protein stability data",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1093/nar/gkaa981",
+      "year": 2021
+    },
+    {
       "id": "ref-8e45bad3587d89e679e9",
       "url": "https://github.com/scverse/anndata/blob/0.13.4/docs/release-notes/0.13.0.md",
       "title": "github.com — scverse/anndata/blob/0.13.4/docs/release-notes/0.13.0.md",
@@ -4782,6 +4896,15 @@
       "title": "github.com — ViennaRNA/ViennaRNA/blob/v2.7.0/src/ViennaRNA/io/file_formats.h",
       "title_status": "public_resource_label",
       "source_role": "software-repository"
+    },
+    {
+      "id": "ref-9177eca180e0e403c9e2",
+      "url": "https://doi.org/10.1093/nar/gkaa1038",
+      "title": "RCSB Protein Data Bank: powerful new tools for exploring 3D structures of biological macromolecules",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1093/nar/gkaa1038",
+      "year": 2021
     },
     {
       "id": "ref-91985e2a9aba8c7da55c",
@@ -6532,6 +6655,15 @@
       "source_role": "software-repository"
     },
     {
+      "id": "ref-c377f2a21fc103ad7bcd",
+      "url": "https://doi.org/10.1038/s41592-022-01488-1",
+      "title": "ColabFold: making protein folding accessible to all",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/s41592-022-01488-1",
+      "year": 2022
+    },
+    {
       "id": "ref-c41078137b6da1294590",
       "url": "https://github.com/molecularsets/moses/blob/dd7ed6ab38e23afd3ef5371d67939a1760bd8599/LICENSE",
       "title": "github.com — molecularsets/moses/blob/dd7ed6ab38e23afd3ef5371d67939a1760bd8599/LICENSE",
@@ -6821,6 +6953,15 @@
       "source_role": "software-release-notes"
     },
     {
+      "id": "ref-cb987100420ac0dcf527",
+      "url": "https://doi.org/10.1038/sdata.2016.18",
+      "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/sdata.2016.18",
+      "year": 2016
+    },
+    {
       "id": "ref-cbe5c7a941e834c05228",
       "url": "https://web.iitm.ac.in/bioinfo2/prothermdb/index.html",
       "title": "web.iitm.ac.in — bioinfo2/prothermdb/index.html",
@@ -6859,6 +7000,15 @@
         "Feng Zhu",
         "Yuzong Chen"
       ]
+    },
+    {
+      "id": "ref-cc3bec30333775dea550",
+      "url": "https://doi.org/10.1002/prot.24935",
+      "title": "DelPhiPKa web server: predicting pKa of proteins, RNAs and DNAs",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1002/prot.24935",
+      "year": 2016
     },
     {
       "id": "ref-ccacb48759472646a3f3",
@@ -6924,6 +7074,14 @@
       "source_role": "public-reference"
     },
     {
+      "id": "ref-ce12d6ce94ea0b1fcd82",
+      "url": "https://huggingface.co/google/cellgemma-e4b",
+      "title": "Google DeepMind CellGemma E4B Model Card",
+      "title_status": "verified_publication_metadata",
+      "source_role": "model-card",
+      "year": 2026
+    },
+    {
       "id": "ref-ce1505a1024cb1f76433",
       "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0202764&type=printable",
       "title": "journals.plos.org — plosone/article/file",
@@ -6975,6 +7133,15 @@
       "version": "1.6.2"
     },
     {
+      "id": "ref-cf0d4ebd72eaffc34e7f",
+      "url": "https://doi.org/10.1038/s41592-022-01585-1",
+      "title": "US-align: universal structure alignments of proteins, nucleic acids, and macromolecular complexes",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/s41592-022-01585-1",
+      "year": 2022
+    },
+    {
       "id": "ref-cf2b6be34e19371d1633",
       "url": "https://www.rdkit.org/docs/RDKit_Book.html",
       "title": "www.rdkit.org — docs/RDKit_Book.html",
@@ -7001,6 +7168,15 @@
       "title": "www.ks.uiuc.edu — Research/namd/3.0.2/ug",
       "title_status": "public_resource_label",
       "source_role": "public-reference"
+    },
+    {
+      "id": "ref-cfc6874f399e1634bb2b",
+      "url": "https://doi.org/10.1038/s41592-021-01205-4",
+      "title": "DOME: recommendations for supervised machine learning validation in biology",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1038/s41592-021-01205-4",
+      "year": 2021
     },
     {
       "id": "ref-cfcde1708f406a914d27",
@@ -7051,6 +7227,14 @@
         "Yi-Qiang Cheng",
         "Keith V. Wood"
       ]
+    },
+    {
+      "id": "ref-d0f5de2a1647debee000",
+      "url": "https://docs.openalex.org/",
+      "title": "OpenAlex API Documentation",
+      "title_status": "verified_publication_metadata",
+      "source_role": "software-documentation",
+      "year": 2024
     },
     {
       "id": "ref-d10a8ed797f2ba20173a",
@@ -7358,6 +7542,15 @@
       "doi": "10.1093/nar/gkae1010"
     },
     {
+      "id": "ref-d9370520f68f569e6a5d",
+      "url": "https://doi.org/10.1093/nar/gkad1011",
+      "title": "AlphaFold Protein Structure Database in 2024: providing structure coverage for over 214 million protein sequences",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1093/nar/gkad1011",
+      "year": 2024
+    },
+    {
       "id": "ref-da2257bb8b4b3cc6a98f",
       "url": "https://academic.oup.com/gpb/article/24/2/qzag014/8487189",
       "title": "academic.oup.com — gpb/article/24/2/qzag014/8487189",
@@ -7446,6 +7639,14 @@
         "Serghei Glinca",
         "Paul Czodrowski"
       ]
+    },
+    {
+      "id": "ref-ddff06918d44bcbd0283",
+      "url": "https://arxiv.org/abs/2504.06196",
+      "title": "TxGemma: Efficient and Agentic LLMs for Therapeutics",
+      "title_status": "verified_publication_metadata",
+      "source_role": "preprint",
+      "year": 2025
     },
     {
       "id": "ref-de1bf8b61539741fab1e",
@@ -8000,6 +8201,15 @@
       "source_role": "public-reference"
     },
     {
+      "id": "ref-ed95b224afc40db33c45",
+      "url": "https://doi.org/10.1021/acs.jpcb.3c06662",
+      "title": "OpenMM 8: Molecular Dynamics Simulation with Machine Learning Potentials",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1021/acs.jpcb.3c06662",
+      "year": 2024
+    },
+    {
       "id": "ref-edaec0e9b0601e4e7130",
       "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
       "title": "docs.pytorch.org — tutorials/beginner/saving_loading_models.html",
@@ -8263,6 +8473,15 @@
       "source_role": "software-repository"
     },
     {
+      "id": "ref-f5afba64f741fef6eed5",
+      "url": "https://doi.org/10.1186/s13321-021-00522-2",
+      "title": "GNINA 1.0: molecular docking with deep learning",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1186/s13321-021-00522-2",
+      "year": 2021
+    },
+    {
       "id": "ref-f5ddfc260377a4e6919f",
       "url": "https://doi.org/10.1107/s0907444909042073",
       "title": "MolProbity: all-atom structure validation for macromolecular crystallography.",
@@ -8384,6 +8603,14 @@
       "source_role": "software-release-notes"
     },
     {
+      "id": "ref-fa0c3738986fd2a45040",
+      "url": "https://github.com/openmm/pdbfixer",
+      "title": "OpenMM PDBFixer documentation and source repository",
+      "title_status": "verified_publication_metadata",
+      "source_role": "software-repository",
+      "year": 2024
+    },
+    {
       "id": "ref-fa66ffff83133c799b6c",
       "url": "https://wires.onlinelibrary.wiley.com/doi/10.1002/wcms.1711",
       "title": "wires.onlinelibrary.wiley.com — doi/10.1002/wcms.1711",
@@ -8445,10 +8672,11 @@
     {
       "id": "ref-fc3dd8bd5873caeebe7f",
       "url": "https://doi.org/10.1021/ct100578z",
-      "title": "Scholarly reference: 10.1021/ct100578z",
-      "title_status": "public_resource_label",
+      "title": "PROPKA3: Consistent Treatment of Internal and Surface Residues in Empirical pKa Predictions",
+      "title_status": "verified_publication_metadata",
       "source_role": "scholarly-reference",
-      "doi": "10.1021/ct100578z"
+      "doi": "10.1021/ct100578z",
+      "year": 2011
     },
     {
       "id": "ref-fc67245166f4df672a72",
@@ -8463,6 +8691,15 @@
       "title": "www.ebi.ac.uk — europepmc/webservices/rest/search",
       "title_status": "public_resource_label",
       "source_role": "public-reference"
+    },
+    {
+      "id": "ref-fd84b0ed0075a6c5aa2a",
+      "url": "https://doi.org/10.1002/pro.3330",
+      "title": "MolProbity: More and better reference data for improved all-atom structure validation",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1002/pro.3330",
+      "year": 2018
     },
     {
       "id": "ref-fdbd9ae600c292818cf6",
@@ -8484,6 +8721,15 @@
       "title": "www.ks.uiuc.edu — Research/namd/3.0b5/ug/node63.html",
       "title_status": "public_resource_label",
       "source_role": "public-reference"
+    },
+    {
+      "id": "ref-fde6a159f83b8fd8cebe",
+      "url": "https://doi.org/10.1126/science.adg7492",
+      "title": "Accurate proteome-wide missense variant effect prediction with AlphaMissense",
+      "title_status": "verified_publication_metadata",
+      "source_role": "scholarly-reference",
+      "doi": "10.1126/science.adg7492",
+      "year": 2023
     },
     {
       "id": "ref-fde99e61387e9bebc1b8",

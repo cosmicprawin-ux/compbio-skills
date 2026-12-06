@@ -3,21 +3,49 @@ name: gromacs-production
 description: "Prepare and review a GROMACS production TPR, launch profile, and trajectory, energy and checkpoint outputs from a compatible equilibrated state."
 ---
 
-# Prepare and review GROMACS production dynamics
+# Prepare and Review GROMACS Production Dynamics
 
-1. Confirm the prior equilibration handoff and match its coordinates, topology, local .itp files and checkpoint. Freeze production MDP, effective ensemble, timestep, duration, logging, trajectory, energy and checkpoint policy. Distinguish a new replica from a continued segment. Check that the thermostat/barostat produces the requested ensemble. GROMACS 2025.1 discourages Berendsen temperature coupling for new production and states that the Berendsen barostat does not generate the correct thermodynamic ensemble. Preserve such settings for deliberate historical replication with their statistical limits. Use a compatible canonical thermostat and, for NPT, a pressure coupling method with the required fluctuations.
-2. Build and inspect the exact grompp deck or reuse a checked TPR from the producing job. Record executable/version and feature compatibility; use a unique output prefix. Resolve runtime resources and actual-work monitoring through the execution layer.
-3. Verify the final step and time from the log and checkpoint. Inspect the trajectory, energy file and replica metadata, including selection, output stride, box and discontinuities. Retain input hashes, command, actual runtime and any warnings.
-4. Record the tested scope. Use the continuation procedure for a stopped run, and evaluate sampling independently from launch success.
+Build and audit a production `.tpr` from a verified equilibrated state with an ensemble-correct thermostat/barostat, explicit output cadence, and verified trajectory/energy integrity.
 
-## Decisions carried into this core
+## Decision Procedure & Commands
 
-Retain a stage receipt with exact topology/include, parent coordinates/checkpoint, restraint, velocity and clock identities. Report physical elapsed time separately from any local step reset. The earlier 40-step accelerator run is a launch/output check; the later short NVT/NPT readback is a state-handoff check. Neither fixes a production duration or establishes sampling adequacy.
+1. **Bind parent handoff:** Match equilibrated coordinates (`.gro`), checkpoint (`.cpt`), topology (`.top`), and all local `.itp` includes. Freeze the production `.mdp`, target ensemble, timestep, duration, and output stride; distinguish a new independent replica (`gen-vel = yes`, unique seed) from a continued trajectory (`-t npt.cpt`, `gen-vel = no`).
+2. **Verify ensemble-valid coupling:** In GROMACS 2025/2026, avoid Berendsen temperature or pressure coupling for production (Berendsen does not sample the canonical/NPT ensemble). Use `v-rescale` for temperature and `C-rescale` or `Parrinello-Rahman` for NPT pressure.
+3. **Assemble `.tpr` and inspect effective settings:**
 
-40-step A100 launch/output smoke and short-stage mechanics; not production sampling, duration or universal hardware qualification.
+```bash
+gmx grompp -f prod.mdp -c npt.gro -t npt.cpt -p topol.top -o prod.tpr -po mdout_prod.mdp
+gmx check -s1 npt.tpr -s2 prod.tpr       # confirm only intended MDP changes (e.g., restraints off)
+gmx mdrun -deffnm prod -cpi prod.cpt -noappend -v
+gmx energy -f prod.edr -o prod_energy.xvg << 'EOF'
+Potential
+Temperature
+Pressure
+Density
+EOF
+```
 
-## Version and method applicability through 2026-11-29
+4. **Check version-sensitive GPU/PME caveats (through 2026-11-29):** Record exact `gmx --version` and CPU/GPU/PME offload flags. [GROMACS 2026.4 release notes](https://manual.gromacs.org/documentation/2026.4/release-notes/2026/2026.4.html) fix experimental GPU nonbonded free-energy forces (`sc-power=2`), stale shift vectors under GPU domain decomposition with changing cells, and missing PME contributions in selected force outputs—check applicability before reusing affected builds.
 
-Record the exact patch and CPU/GPU/PME path. The [2026.4 fixes](https://manual.gromacs.org/documentation/2026.4/release-notes/2026/2026.4.html) include incorrect forces in experimental GPU nonbonded free energy with sc-power=2, stale shift vectors with GPU domain decomposition/changing cells, and missing PME contributions in some written force outputs. Check actual applicability before reusing affected results. The 2026 and 2025 series are supported at this cutoff; preserved older illustrative case retain their historical scope. Neither a supported version nor experimental acceleration certifies the requested Hamiltonian or sampling.
+## Sanity Ranges & Worked Checks
+
+| Parameter / Observable | Typical All-Atom Range | Interpretation / Caution |
+| --- | --- | --- |
+| Timestep `dt` | `0.002 ps` (`2 fs`, `constraints = h-bonds`) | `0.004 ps` requires HMR (`mass-repartition-factor`); never without validation |
+| Thermostat | `v-rescale`, `tau-t = 0.1–1.0 ps` | Avoid `berendsen` for production statistics |
+| Barostat (NPT) | `C-rescale` (`tau-p = 2–5 ps`) or `Parrinello-Rahman` (`tau-p = 2–5 ps`) | Avoid `berendsen` barostat (wrong volume fluctuations) |
+| Potential energy (`Potential`) | Finite, no sudden spikes or monotonic drift | `NaN`/infinite or blow-up indicates bad contacts or unstable `dt` |
+| Temperature / Density | Within ~`±2–5 K` of `ref-t`; water density `~995–1020 kg/m³` | Systematic drift signals coupling or barostat failure |
+| Elapsed physical time | `nsteps * dt` (report physical time separate from local step resets) | Short launch smoke (e.g., <1 ns) never proves sampling convergence |
+
+## Stop / Reject Conditions
+
+- **Reject** if `prod.mdp` retains equilibration position restraints (`define = -DPOSRES`) unintentionally, or uses Berendsen barostat for NPT ensemble statistics without historical-replication justification.
+- **Reject** if `md.log` contains unresolved LINCS warnings, domain-decomposition crashes, or nonfinite energies.
+- **Stop** before claiming equilibrated sampling from a short run or single replica; evaluate stationarity and replica uncertainty separately.
+
+## Acceptance Output
+
+Return parent checkpoint/topology digests, `mdout_prod.mdp`, exact `gmx` version/offload mode, final `(step, time_ps)`, finite energy summary (`Potential`, `Temperature`, `Pressure`, `Density`), warning audit, and trajectory frame count/stride.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/gromacs-production.md)

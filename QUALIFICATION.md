@@ -11,7 +11,7 @@ Use the skill instructions and their cited sources to judge whether a method fit
 | Native execution | The actual software, versions, inputs, and outputs were observed for the specific operation. |
 | Scientific interpretation | The result satisfies the acceptance criteria and assumptions for the question and data. |
 
-A new use should check the relevant layers separately. See [validation](VALIDATION.md) for the release checks available from this checkout.
+A new use should check the relevant layers separately. See [validation](docs/VALIDATION.md) for the release checks available from this checkout.
 
 <a id="scientific"></a>
 

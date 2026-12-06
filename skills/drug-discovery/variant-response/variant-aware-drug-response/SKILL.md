@@ -17,7 +17,9 @@ Specify comparator: mutant versus the same background without the tested change,
 
 Label mapping, predicted sequence/structural effect, direct biochemical result, cellular engagement, drug-response phenotype, and curated interpretation separately. A PLM likelihood score, pathogenicity label or folding-stability prediction is not a drug-specific resistance measurement. Preserve actual conditioning and any sum-of-single-score approximation; do not infer multi-mutant epistasis from it.
 
-For observed comparisons pin endpoint and definition, units/censoring, concentration range, exposure, assay matrix, target abundance and replicate structure. Compare compatible endpoints within matched conditions. Enzyme IC50, binding Kd, growth/viability IC50, antibiotic selection fitness and clinical response are different quantities. Never convert all of them into one universal resistance label or average them as affinity.
+For observed comparisons pin endpoint and definition, units/censoring, concentration range, exposure, assay matrix, target abundance and replicate structure. Compare compatible endpoints within matched conditions. Enzyme IC50, binding Kd, growth/viability IC50, antibiotic selection fitness and clinical response are different quantities.
+
+Never convert all of them into one universal resistance label or average them as affinity.
 
 Keep exact values, lower/upper bounds and missingness. A fold change can be reported with its comparator and uncertainty without imposing a universal clinical resistance cutoff. A case lacking evidence of sensitivity need not establish acquired resistance: preserve the source's direction and classification.
 
@@ -25,7 +27,11 @@ Keep exact values, lower/upper bounds and missingness. A fold change can be repo
 
 Consider direct binding/covalent-contact changes, altered conformational populations or access pathways, catalytic function, abundance/stability, and cellular uptake/efflux/metabolism or bypass pathways when supported. Distinguish on-target molecular hypotheses from off-target/context explanations.
 
-A static mutant structure, good global RMSD or no local clash cannot rule out an altered binding-competent ensemble. Conversely, a changed pocket or allosteric network is a hypothesis until linked to appropriate response evidence. The KRAS paper's TypeI/II terms are study-specific; do not confuse them with kinase inhibitor classes. Keep conformational sampling, model uncertainty, chemical state and assay limitations visible. A reported covalent efficiency k_inact/K_I does not separately identify the reversible-affinity and chemical-reaction contributions. Treat the cited ABL1 simulation preprint as a conceptual example; its written setup has inconsistent units and restraint terminology that require original code or author clarification before reproducing it.
+A static mutant structure, good global RMSD or no local clash cannot rule out an altered binding-competent ensemble. Conversely, a changed pocket or allosteric network is a hypothesis until linked to appropriate response evidence. The KRAS paper's TypeI/II terms are study-specific; do not confuse them with kinase inhibitor classes.
+
+Keep conformational sampling, model uncertainty, chemical state and assay limitations visible. A reported covalent efficiency k_inact/K_I does not separately identify the reversible-affinity and chemical-reaction contributions.
+
+Treat the cited ABL1 simulation preprint as a conceptual example; its written setup has inconsistent units and restraint terminology that require original code or author clarification before reproducing it.
 
 Use orthogonal biochemical, engagement and cellular evidence to decide what is supported or contradicted. A rescue/perturbation can strengthen an argument but may change expression or cell state. Keep discrepancies rather than silently selecting the most favorable model. Do not extrapolate an inhibitor-specific result to all compounds against that target.
 
@@ -35,6 +41,6 @@ Provide: complete variant/background mapping; compound and comparator; evidence 
 
 Use local statuses such as mapping-unresolved, response-evidence-only, mechanism-hypothesis, or convergent-evidence. These are research review dispositions, not clinical or regulatory classifications. Transfer claims only at the supported species/construct/drug/context scope.
 
-[Decision examples and evidence roles](../../../../references/guide-11d5c0bac02c8fd3.md) · [Portable intake](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/chemical-analysis/variant-drug-evidence-intake/SKILL.md) · [public source metadata](../../../../citations/by-skill/variant-aware-drug-response.md) · [public source metadata](../../../../citations/by-skill/variant-aware-drug-response.md).
+[Decision examples and evidence roles](../../../../references/guide-11d5c0bac02c8fd3.md) · [Portable intake](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/chemical-analysis/variant-drug-evidence-intake/SKILL.md).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/variant-aware-drug-response.md)

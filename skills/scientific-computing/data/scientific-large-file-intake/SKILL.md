@@ -21,8 +21,6 @@ Produce a decision receipt containing input identities, settings/transformations
 
 - [https://docs.scipy.org/doc/scipy/reference/generated/scipy.io.netcdf_file.html](https://docs.scipy.org/doc/scipy/reference/generated/scipy.io.netcdf_file.html)
 
-Source instructions, data, model weights and scientific evidence retain their own rights and validation boundaries.
-
 Return inspected metadata and selected ranges/records with reader, topology/schema, units/precision and subset identity. The 18.7 GB archive's four selected-frame readback is bounded evidence; it does not certify every frame or make the subset digest a full-file checksum.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/scientific-large-file-intake.md)

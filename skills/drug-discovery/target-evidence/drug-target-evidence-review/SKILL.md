@@ -21,13 +21,17 @@ Inspect actual Open Targets/UniProt/ChEMBL fields and preserve resource-qualifie
 
 ## Applying the evidence to the requested task
 
-For chemical-probe interpretation, compare the used concentration with primary and off-target potency, cellular target engagement, inactive related and active unrelated controls, and material source/purity. Missing controls are evidence gaps rather than automatic probe rejection. For resistance/sensitivity mutations, establish mutant abundance/function and the affected process before interpreting rescue; distinguish catalytic inhibition from disruption of an interaction. The LSD1 example is a mechanistic alternative, not a universal resistance rule.
+For chemical-probe interpretation, compare the used concentration with primary and off-target potency, cellular target engagement, inactive related and active unrelated controls, and material source/purity. Missing controls are evidence gaps rather than automatic probe rejection.
+
+For resistance/sensitivity mutations, establish mutant abundance/function and the affected process before interpreting rescue; distinguish catalytic inhibition from disruption of an interaction. The LSD1 example is a mechanistic alternative, not a universal resistance rule.
 
 An identity crosswalk or bounded provider readback is a valid requested result. Reserve causal, directional and therapeutic conclusions for the matching source studies and controls.
 
 ## Release-sensitive applicability review (2026-11-29)
 
-When using Open Targets26.09-era clinical evidence, retain the source clinical report, drug-disease indication, stage vocabulary, source/mapping date and extraction pipeline. Mira aggregates reports across sources, and its newer processing includes LLM-assisted extraction from free text; those aggregated or extracted records are not independent confirmations of the same event. A maximum stage for a drug is not approval for every disease, population or jurisdiction. Trace a claimed approval or trial outcome to its primary record/label and matching indication. Keep an earlier frozen release reproducible rather than silently refreshing its labels.
+When using Open Targets26.09-era clinical evidence, retain the source clinical report, drug-disease indication, stage vocabulary, source/mapping date and extraction pipeline. Mira aggregates reports across sources, and its newer processing includes LLM-assisted extraction from free text; those aggregated or extracted records are not independent confirmations of the same event.
+
+A maximum stage for a drug is not approval for every disease, population or jurisdiction. Trace a claimed approval or trial outcome to its primary record/label and matching indication. Keep an earlier frozen release reproducible rather than silently refreshing its labels.
 
 Sources: [official source 1](https://blog.opentargets.org/open-targets-platform-26-09-has-been-released/) · [official source 2](https://blog.opentargets.org/introducing-open-targets-mira/)
 

@@ -19,11 +19,15 @@ Freeze proper-fit/calibration/evaluation roles and group/array lengths. Define r
 
 ## Applying the evidence to the requested task
 
-When comparing uncertainty methods, assess error ranking, calibration and dispersion/interval width together under the declared random, scaffold, temporal or chemistry holdout. A constant uncertainty can look calibrated on average while failing to rank errors; point RMSE alone cannot select an uncertainty method. Report calibration curves with bin support, error-ranking behavior, interval width/dispersion, and in-domain versus target-shift outcomes.
+When comparing uncertainty methods, assess error ranking, calibration and dispersion/interval width together under the declared random, scaffold, temporal or chemistry holdout. A constant uncertainty can look calibrated on average while failing to rank errors; point RMSE alone cannot select an uncertainty method.
+
+Report calibration curves with bin support, error-ranking behavior, interval width/dispersion, and in-domain versus target-shift outcomes.
 
 For conformal classification, retain empty, singleton and multi-label sets in coverage denominators and report set size. Both-label binary sets cover but are nonspecific; empty sets never cover. Classwise conformal p-values need not sum to one and are not class posterior probabilities. State the eligible population and exchangeability assumptions.
 
-For shift-aware weighting, state stable P(Y|X), support, source/destination feature pools, estimator/bandwidth, calibration labels and weight concentration. Allow test-feature transduction only when declared; never fit on test labels. Record whether weights are exact or estimated and whether destination mass has calibration support; report empirical classwise coverage and set size on protected assessment. Estimated KDE weighting and the classification-only CoDrug study do not give unconditional finite-sample guarantees or automatically validate regression.
+For shift-aware weighting, state stable P(Y|X), support, source/destination feature pools, estimator/bandwidth, calibration labels and weight concentration. Allow test-feature transduction only when declared; never fit on test labels. Record whether weights are exact or estimated and whether destination mass has calibration support; report empirical classwise coverage and set size on protected assessment.
+
+Estimated KDE weighting and the classification-only CoDrug study do not give unconditional finite-sample guarantees or automatically validate regression.
 
 A frozen-prediction audit can calculate coverage, widths and fit-only similarities without refitting. Scope the receipt to the inspected arrays; a new model benchmark is a separate task.
 

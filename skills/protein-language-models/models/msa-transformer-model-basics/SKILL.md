@@ -21,18 +21,20 @@ Primary Meta repository and original MSA Transformer paper were archived; native
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/msa-transformer-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Use a shared alignment-column coordinate system and preserve the query-row gap-to-residue map. The standard ESM-MSA-1b checkpoint is distinct from ESM-2; aligned depth, row sampling/order and redundancy are part of input identity. Return the query/alignment digest, A3M insertion transformation, retained rows and column map, checkpoint and extraction/scoring definition. Alignment-conditioned features do not inherit single-sequence validation merely through a common API.
+Use a shared alignment-column coordinate system and preserve the query-row gap-to-residue map. The standard ESM-MSA-1b checkpoint is distinct from ESM-2; aligned depth, row sampling/order and redundancy are part of input identity. Return the query/alignment digest, A3M insertion transformation, retained rows and column map, checkpoint and extraction/scoring definition.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/msa-transformer-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Alignment-conditioned features do not inherit single-sequence validation merely through a common API.
 
 ## Version and backend boundary
 
-The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs. [Official legacy repository](https://github.com/facebookresearch/esm).
+The original fair-esm repository is archived and now resolves to Biohub/esm-archive. Retain this checkpoint family and its historical results, but pin that legacy backend explicitly: the newer Biohub esm SDK shares an import name and is not a drop-in loader for every legacy model. Bind package/module, alphabet and trusted checkpoint format before reusing outputs.
+
+[Official legacy repository](https://github.com/facebookresearch/esm).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/msa-transformer-model-basics.md)

@@ -15,16 +15,14 @@ For periodic mechanics, declare compatible solvent/ions, cell geometry and cutof
 
 A builder can leave an empty partial file after a fatal error; file existence is not success. Return accepted and rejected artifacts, native runtime, exact stage and remaining scientific limits.
 
-Read [public source metadata](../../../../citations/by-skill/complex-preparation-native-handoff.md) for source-specific contracts and tested limitations. Use the separate execution profile for runtime and commands.
-
 ## Retained waters across construction stages
 
 Validate declared retained-water identities again after ion placement and solvation, using the actual periodic initial coordinates and residue roles. A water-to-ion replacement can preserve similar counts while deleting an intended water. Derive the periodic atom map explicitly; dry-topology indices cannot be assumed valid after ions or solvent are reordered.
 
-In the tested correction, installed Amber 24 help distinguishes random solvent replacement from addIons2, which treats solvent and solute alike. The accepted construction uses addIons2 on the dry assembly containing retained waters, then solvates. This is an explicit construction constraint, not evidence that the water sites remain occupied at equilibrium. Verify retention rather than assuming the command guarantees it.
+In the tested correction, installed Amber 24 help distinguishes random solvent replacement from addIons2, which treats solvent and solute alike. The accepted construction uses addIons2 on the dry assembly containing retained waters, then solvates. This is an explicit construction constraint, not evidence that the water sites remain occupied at equilibrium.
+
+Verify retention rather than assuming the command guarantees it.
 
 Bind every declared retained water/component to the periodic initial topology and carry that verified map into later coordinates. Reject missing/reassigned components for a full-retention claim; preserve failed attempts and explicit protocol changes separately.
-
-Source materials and tools retain their own rights.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/complex-preparation-native-handoff.md)

@@ -3,18 +3,51 @@ name: pdb-mmcif-curation
 description: "Inspect and selectively export local PDB or mmCIF coordinates when chain namespaces, residue identifiers, alternate locations, or retained ligands and cofactors matter."
 ---
 
-# Curate PDB and mmCIF coordinates
+# Curate PDB and mmCIF Coordinates
 
-1. Preserve the source file and its digest. Inspect the actual format, deposited model numbers, chain/entity namespaces, residue numbering/insertion codes, alternate sites and intended chemical components before selecting a subset. A count of observed coordinates is not the number of deposited or expected positions; missing annotations remain unknown.
-2. Resolve a requested chain against author and label identifiers separately in mmCIF. In legacy PDB, inspect segment identity when a chain label is reused. If model, chain, segment or component identity is ambiguous, return the candidate identities and ask for the relevant choice; do not create an output by silently choosing one.
-3. Select intended ligand, ion and cofactor instances explicitly within the chosen model, regardless of their chain IDs. A component code alone is sufficient only when its instance is unique. Bind an instance selection to a stable inspection identity plus the unchanged source digest. A polymeric peptide partner is a polymer chain, not a non-polymer component.
-4. Inspection/export may retain unresolved alternate sites and occupancies. If downstream chemistry requires one conformer, select mutually compatible alternatives jointly; never merge exclusive alternates to invent a complete site. Preserve author/label/residue mappings and flag any unsupported conformer decision.
-5. Export only when requested, to a new caller-selected file in an explicitly representable format. Reopen and compare selected coordinate records/cells, intended component identities, atom counts and source/output digests. Report export success only when identity/content and unchanged-input checks actually pass. A subset does not retain all assembly, connectivity or deposition metadata; keep the original deposition for those operations. This is a procedure contract, not a bundled coordinate-export CLI.
+Inspect deposited models, chain/entity namespaces, alternate locations, and ligands/cofactors before exporting a verified coordinate subset without silent identifier loss.
 
-## Release-sensitive applicability review (2026-11-29)
+## Decision Procedure & Commands
 
-Keep structure accessions and chemical-component IDs in separate namespaces. Accept the full extended PDB accession (pdb_ plus eight alphanumeric characters) and preserve its mapping to a historical four-character accession where one exists; do not trim prefixes or leading zeros. CCD identifiers can have five characters, so a three-character residue-name field or regex is not a general chemical-identity contract. Choose mmCIF for records whose identifiers or contents cannot be represented in legacy PDB; if a downstream tool needs PDB, make the lossy mapping explicit and reversible. Legacy PDB remains usable for representable historical records. Announced archive-transition dates are future plans, not evidence that a transition has already happened. This review adds no new parser/export qualification.
+1. **Preserve source digest & inspect full structure hierarchy before filtering:** Never assume observed coordinate count equals deposited sequence length (missing loops/residues remain unknown). In mmCIF, distinguish **`auth_asym_id`** (author chain) from **`label_asym_id`** (mmCIF entity chain); in legacy PDB, check `segid` if chain letters repeat.
+2. **Handle extended PDB/CCD identifiers cleanly (through 2026-11-29):** Accept extended PDB IDs (`pdb_` + 8 alphanumeric chars) without trimming prefixes/leading zeros, and accept **5-character CCD ligand codes** (3-character legacy PDB residue fields truncate new CCD codes—prefer mmCIF whenever identifiers or >99,999 atoms exceed PDB format limits).
+3. **Inspect namespaces, alternate locations, and non-polymers cleanly with Gemmi (or Biopython):**
 
-Sources: [official source 1](https://www.rcsb.org/news/feature/67edb35096cbbd16fc52edaf) · [official source 2](https://www.wwpdb.org/news/news?year=2024) · [official source 3](https://mmcif.rcsb.org/docs/faqs/pdbx-mmcif-faq-general.html) · [official source 4](https://www.rcsb.org/docs/general-help/identifiers-in-pdb)
+```python
+import gemmi
+
+st = gemmi.read_structure("entry.cif")
+print("models:", len(st), "chains:", [(c.name, len(c)) for c in st[0]])
+for ch in st[0]:
+    alts = {a.altloc for r in ch for a in r if a.altloc != "\x00"}
+    ligs = [(r.name, str(r.seqid), r.subchain) for r in ch.get_ligands()]
+    if alts or ligs:
+        print(f"chain {ch.name}: altlocs={sorted(alts)}, ligands={ligs}")
+# Export only mutually compatible conformers (never merge exclusive altLoc A + B into one site):
+st.remove_alternative_conformations()  # retains highest-occupancy / primary conformer explicitly
+st.make_mmcif_document().write_file("curated_subset.cif")
+```
+
+4. **Verify exported readback:** Reopen the newly written file and confirm atom counts, retained polymer/ligand/ion instances, insertion codes, unit cell, and unchanged source SHA-256 digest.
+
+## Sanity Ranges & Worked Checks
+
+| Check / Constraint | Expected Contract | Failure / Lossy Trap |
+| --- | --- | --- |
+| PDB format limits | `<= 99,999` atoms, `1`-char chain ID, `3`-char residue/CCD name | Extended 5-char CCD IDs or large complexes require **mmCIF** |
+| Chain namespace (`mmCIF`) | Explicitly state `auth_asym_id` vs `label_asym_id` | Ligands often share `auth_asym_id` with protein but get distinct `label_asym_id` |
+| Alternate locations (`altLoc`) | Select ONE mutually compatible conformer (sum occupancy `<= 1.0`) | Merging `altLoc A` and `B` creates impossible `~0.5 Å` steric clashes |
+| Polymeric peptides | Polymer chain (`_entity.type = polymer`), NOT non-polymer ligand | Filtering by `HETATM` misses peptide ligands |
+| Subset export scope | Retains selected coordinates only | Drops biological assembly/deposition metadata; keep original file |
+
+## Stop / Reject Conditions
+
+- **Reject** silently picking one chain, model, or ligand instance when multiple copies match an ambiguous query (return candidate `(model, auth_chain, label_chain, seqid, comp_id)` tuples and ask).
+- **Reject** exporting 5-character CCD IDs or >99,999-atom assemblies to legacy PDB without an explicit, reversible lossy-mapping table.
+- **Stop** if a curated coordinate subset is claimed to represent the complete biological assembly without verifying `_pdbx_struct_assembly_gen` symmetry operators.
+
+## Acceptance Output
+
+Return unchanged source digest, format (`mmCIF` vs `PDB`), resolved `(model, auth_asym_id, label_asym_id)` and residue/insertion-code map, altLoc policy, explicit retained/removed ligand/ion/water inventory, and readback verification of the new output file. See [wwPDB mmCIF FAQ](https://mmcif.rcsb.org/docs/faqs/pdbx-mmcif-faq-general.html) and [RCSB identifiers](https://www.rcsb.org/docs/general-help/identifiers-in-pdb).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/pdb-mmcif-curation.md)

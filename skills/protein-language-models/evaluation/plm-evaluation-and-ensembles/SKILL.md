@@ -19,8 +19,10 @@ Read the [model guide](../../../../references/guide-57e12f75ff7309b6.md) to choo
 
 ## Additional decision checks
 
-- For evaluation leakage and score calibration, read [public source metadata](../../../../citations/by-skill/plm-evaluation-and-ensembles.md). Separate exact duplicates, homology/family groups, assay dependencies, retrieval prompts and possible pretraining exposure.
+- For evaluation leakage and score calibration: Separate exact duplicates, homology/family groups, assay dependencies, retrieval prompts and possible pretraining exposure.
 
-Average aligned member predictions before computing aggregate error when that is the declared ensemble; mean member RMSE is a different quantity. Report global versus per-protein correlations separately, handle constant groups explicitly and preserve exclusions. Resample independent proteins/groups when relevant; seed spread alone is not calibrated predictive or assay uncertainty. Return keyed predictions, weighting/missingness rules, metric definitions and the unresolved test_rmse provenance.
+Average aligned member predictions before computing aggregate error when that is the declared ensemble; mean member RMSE is a different quantity. Report global versus per-protein correlations separately, handle constant groups explicitly and preserve exclusions. Resample independent proteins/groups when relevant; seed spread alone is not calibrated predictive or assay uncertainty.
+
+Return keyed predictions, weighting/missingness rules, metric definitions and the unresolved test_rmse provenance.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/plm-evaluation-and-ensembles.md)

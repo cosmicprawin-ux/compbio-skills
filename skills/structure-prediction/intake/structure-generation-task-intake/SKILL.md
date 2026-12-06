@@ -17,8 +17,10 @@ Use the task contract to route:
 
 Stages can be combined when supported by the actual release. Record which identities each stage changes; do not infer support from a shared model family or the word diffusion. Keep model/version, requested artifact and available runtime evidence explicit. An intake can finish as a reviewed specification when execution is unavailable.
 
-Choose checks that match the artifact. Confidence, geometry, reference accuracy, designability, affinity and experimental function answer different questions. For matched comparisons, retain native selection rules and coordinate/condition mapping; see [public source metadata](../../../../citations/by-skill/structure-generation-task-intake.md). Read [molecular-generation decisions](../../../../references/guide-5e805259c40eae27.md) only when the task actually generates/evaluates small molecules; known-active recovery and chirality checks are not prerequisites for ordinary protein prediction.
+Choose checks that match the artifact. Confidence, geometry, reference accuracy, designability, affinity and experimental function answer different questions. For matched comparisons, retain native selection rules and coordinate/condition mapping; see
 
-Return the selected stage(s), bound inputs/conditions, output and completion checks, and any unsupported interface or evidence gap. [public source metadata](../../../../citations/by-skill/structure-generation-task-intake.md) retains archived details. [public source metadata](../../../../citations/by-skill/structure-generation-task-intake.md) is separate; this revision adds no runtime or accuracy qualification.
+Read [molecular-generation decisions](../../../../references/guide-5e805259c40eae27.md) only when the task actually generates/evaluates small molecules; known-active recovery and chirality checks are not prerequisites for ordinary protein prediction.
+
+Return the selected stage(s), bound inputs/conditions, output and completion checks, and any unsupported interface or evidence gap. The cited references is separate; this revision adds no runtime or accuracy qualification.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/structure-generation-task-intake.md)

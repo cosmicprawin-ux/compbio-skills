@@ -12,7 +12,7 @@ description: "Verify chain identities, expected components, and sample-matched c
 
 ## Additional decision checks
 
-- For broader input chemistry/stoichiometry and output pairing, read [public source metadata](../../../../citations/by-skill/prediction-output-review.md). Bind input constructs, copies, ligand states and ions to actual output components using tool-specific chain/token/atom mappings.
+- For broader input chemistry/stoichiometry and output pairing: Bind input constructs, copies, ligand states and ions to actual output components using tool-specific chain/token/atom mappings.
 
 Normalize element-symbol case when counting components (for example Na versus NA) without relabeling underlying chemistry. If only a repackaged public PDB is available, report its B-factor numeric field and absent native sidecars; do not invent native confidence provenance. Return exact mismatched/missing artifacts while preserving any valid partial coordinate inventory.
 

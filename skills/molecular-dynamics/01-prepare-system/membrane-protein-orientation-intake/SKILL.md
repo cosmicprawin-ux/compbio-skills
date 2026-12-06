@@ -15,8 +15,4 @@ Use a supported experimental/curated orientation when available, or document a m
 
 The local positive illustrative case is an official synthetic KALP23 tutorial helix. Its core was deliberately aligned to Z before construction; this validates a coordinate transformation, not biological orientation prediction. Keep original residue numbering and explicit secondary-structure/capping assumptions.
 
-Read [public source metadata](../../../../citations/by-skill/membrane-protein-orientation-intake.md) for version-specific interpretation and evidence limits.
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/membrane-protein-orientation-intake.md)

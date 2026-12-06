@@ -17,8 +17,8 @@ Validate mask shape and boolean dtype before indexing coordinates or converting 
 
 ## Practical contract and result
 
-A general state can carry ids[N], sequence[N], xyz[N,A,3], observed_atom_mask[N,A], polymer links and optional rotations. The retained helper instead accepts only xyz[N,3], integer endpoint tokens 0..19 in a declared alphabet, boolean fixed[N], Angstrom coordinates and optional same-frame references. A categorical intermediate mask token is not a canonical designed residue. Preserve the repaired structured-invalid behavior and fixed_count=null for invalid masks; do not fall back to the older helper that could index with invalid masks.
+A general state can carry ids[N], sequence[N], xyz[N,A,3], observed_atom_mask[N,A], polymer links and optional rotations. The retained helper instead accepts only xyz[N,3], integer endpoint tokens 0..19 in a declared alphabet, boolean fixed[N], Angstrom coordinates and optional same-frame references. A categorical intermediate mask token is not a canonical designed residue.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/joint-sequence-structure-contracts.md) records changes and actual inspected sources; the public citation page supplies source context.
+Preserve the repaired structured-invalid behavior and fixed_count=null for invalid masks; do not fall back to the older helper that could index with invalid masks.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/joint-sequence-structure-contracts.md)

@@ -10,7 +10,7 @@ The library began with procedures drawn from primary papers, books, software man
 4. **Check application.** Use focused examples to review interpretation, missing inputs, reproducibility, and handoffs. Distinguish source review, numerical controls, native execution, and agent behavior.
 5. **Prepare the library.** Link public sources and the material review ledger. Validate skill packages, the catalog, workflow routing, and file hashes. Preserve original sources and raw execution records in their respective archives.
 
-The [workflow verification guide](docs/WORKFLOW_EVIDENCE.md) explains the practical checks used across the library. The [public source index](citations/refinement-review.json) links the instructions to public references and locators. [Validation](VALIDATION.md) describes the available release checks.
+The [workflow verification guide](WORKFLOW_EVIDENCE.md) explains the practical checks used across the library. The [public source index](../citations/refinement-review.json) links the instructions to public references and locators. [Validation](VALIDATION.md) describes the available release checks.
 
 ## Authoring and review tools
 
@@ -24,4 +24,4 @@ The [workflow verification guide](docs/WORKFLOW_EVIDENCE.md) explains the practi
 | [Skill Seekers 3.11.0](https://github.com/yusufkaraaslan/Skill_Seekers/tree/4aed91194d309e0323d5a5904f09a3ef0a3bf07e) | Extracted selected official Slurm and GROMACS documentation locally. A small adaptation preserved ordinary HTML prose for comparison against the manuals. |
 | [book-to-skill 2.0.1](https://github.com/virgiliojr94/book-to-skill/tree/79b3fa66d249635453f8e9bc517fe033ac9d5a91) | Extracted versioned PyMBAR documentation and a Bayesian ensemble refinement chapter. Reviewers checked the technical extraction against original source locators before folding applicable guidance into existing skills. |
 
-Contributors can reproduce the package checks with `python3 scripts/validate_library.py`. Reviewers can follow the [per-skill citations](citations/README.md) to inspect the original works. Individual sources and authoring tools remain under their respective terms.
+Contributors can reproduce the package checks with `python3 scripts/validate_library.py`. Reviewers can follow the [per-skill citations](../citations/README.md) to inspect the original works. Individual sources and authoring tools remain under their respective terms.

@@ -3,18 +3,47 @@ name: vina-receptor-intake
 description: "Review an archived receptor and reference ligand, with chain, alternate-location, water, ion and cofactor decisions recorded for Vina preparation."
 ---
 
-# Review a Vina receptor input
+# Review and Prepare an AutoDock Vina Receptor
 
-1. Bind the target structure, source model or assembly and author/label chain. Record alternate locations, missing atoms and unresolved residues relevant to the requested site. Identify the reference ligand independently.
-2. Create an explicit keep-or-remove decision for waters, ions, cofactors and bound components. Keep experimentally relevant coordination context attached to the reference receipt even when a copy is prepared for a different purpose.
-3. Specify the desired receptor export and template compatibility before choosing a preparation tool. Preserve source and prepared artifact identities and validate the coordinates and formats if an export is produced.
+Audit receptor chains, alternate locations, protonation, waters, metals, and cofactors before exporting a `.pdbqt` receptor and defining the Vina docking grid box.
 
-## Applicable decision details
+## Decision Procedure & Commands
 
-Freeze target, receptor state/site and ligand preparation in each comparison arm. Redocking into holo and cross-docking into apo/another conformation are different tasks. Verify which water/metal/cofactor/covalent components the preparation/scoring model represents; preserving one metal coordinate does not preserve its full donor/coordination environment or validate energetics/affinity.
+1. **Bind receptor and reference ligand separately:** Record source PDB/mmCIF digest, model/assembly, author/label chain IDs, alternate locations (`altLoc`), missing side-chain/loop atoms near the pocket, and the reference ligand coordinates (keep holo redocking separate from apo/cross-docking).
+2. **Record explicit keep/remove decisions for non-polymer components:** Document every water, metal ion, and cofactor. Retain the original experimental coordination context in the provenance receipt even when stripping waters for standard docking; preserving a single metal coordinate does NOT validate metal coordination energetics in Vina.
+3. **Prepare receptor `.pdbqt` with pinned Meeko (`>=0.8.0`) and define grid box explicitly:**
 
-## Release-sensitive decision checks
+```bash
+# Meeko >=0.8.0 receptor preparation (pin Meeko version, templates, and explicit pocket box):
+mk_prepare_receptor.py -i receptor_H.pdb -o receptor_prep -p -v \
+  --box_center 12.5 -4.2 18.0 --box_size 22.0 22.0 22.0
+# AutoDock Vina docking with explicit box, exhaustiveness, and deterministic seed:
+vina --receptor receptor_prep.pdbqt --ligand ligand.pdbqt \
+  --center_x 12.5 --center_y -4.2 --center_z 18.0 \
+  --size_x 22.0 --size_y 22.0 --size_z 22.0 \
+  --exhaustiveness 16 --num_modes 9 --seed 42 --out docked.pdbqt
+```
 
-When changing Meeko versions, pin receptor templates and charge/preparation configuration together with the receptor component decisions. Meeko 0.8.0 release notes include JSON receptor input, residue/template and charge handling changes; these are not evidence that previously unsupported metal/cofactor scoring is now validated. Preserve the full original coordination context, old derived input and source-to-prepared atom map before testing a new export.
+4. **Check Meeko 0.8.0+ migration caveats:** Meeko 0.8.0 introduced JSON receptor input, template, and charge-handling updates; pin templates/charge configuration and verify source-to-prepared atom maps before comparing against earlier exports.
+
+## Sanity Ranges & Worked Checks
+
+| Parameter / Check | Typical Range / Contract | Pitfall / Warning |
+| --- | --- | --- |
+| Grid box (`size_x/y/z`) | Typically `18–30 Å` (covers pocket + `>= 4–6 Å` margin; Vina warns `> 30 Å`) | Oversized boxes dilute sampling; undersized boxes clip ligand |
+| `--exhaustiveness` | `8` (quick), `16–32` (production/flexible ligands) | Low exhaustiveness misses global minimum |
+| Hydrogens / protonation | Explicit polar H on receptor (`HIS` HID/HIE/HIP assigned intentionally) | Missing polar H breaks H-bond scoring in Vina |
+| Holo redocking control | Heavy-atom symmetry-corrected RMSD `< 2.0 Å` to crystal pose | High redocking RMSD flags bad box, protonation, or missing cofactor |
+| Vina score (`kcal/mol`) | Relative pose/virtual-screening score (commonly `-12` to `-5 kcal/mol`) | NOT an experimental `ΔG` or calibrated `Kd` |
+
+## Stop / Reject Conditions
+
+- **Reject** docking into a receptor with unresolved missing pocket side chains, colliding alternate locations (`altLoc A/B` merged), or unassigned histidine/catalytic protonation states.
+- **Reject** claiming validated metal/covalent binding energetics from standard Vina scoring (requires dedicated metal-coordination or covalent docking protocols).
+- **Stop** if redocking into the holo crystal structure fails to recover the native binding mode without diagnosing protonation, bridging waters, or box bounds first.
+
+## Acceptance Output
+
+Return source PDB/mmCIF digest, chain/altLoc/water/ion/cofactor disposition table, Meeko & Vina versions, receptor `.pdbqt` + box config (`center`, `size`), exhaustiveness/seed, and redocking control status.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/vina-receptor-intake.md)

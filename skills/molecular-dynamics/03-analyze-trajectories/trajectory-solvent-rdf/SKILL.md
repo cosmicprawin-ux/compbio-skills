@@ -16,10 +16,8 @@ General method guidance. Use the linked execution profile for tested scope, site
 
 ## Additional decision checks
 
-- For hydration dynamics and residence definitions, read [public source metadata](../../../../citations/by-skill/trajectory-solvent-rdf.md). Define oxygen-distance occupancy, whole-water residue proximity, identity-resolved residence and grid thermodynamics separately.
+- For hydration dynamics and residence definitions: Define oxygen-distance occupancy, whole-water residue proximity, identity-resolved residence and grid thermodynamics separately.
 
 These checks preserve the original native/evidence scope.
-
-Source materials and tools retain their own rights.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/trajectory-solvent-rdf.md)

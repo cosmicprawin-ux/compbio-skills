@@ -14,13 +14,11 @@ Chosen biological assembly/chains, alternate-conformer policy, missing residues/
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/rosetta-pose-preparation.md) for architecture, release differences, examples and the tested boundary.
-
 Verify the actual imported chemical/sequence state and finite coordinates after any relaxation/export. A standard-amino-acid import cannot establish arbitrary ligand parameterization, missing-residue modeling or PyRosetta capability.
 
 ## Additional decision checks
 
-- For rosetta protocol and score interpretation, read [public source metadata](../../../../citations/by-skill/rosetta-pose-preparation.md). Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
+- For rosetta protocol and score interpretation: Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
 
 Return the prepared pose with author-chain/number/insertion→pose-index map, retained component decisions and required residue parameters. Native standard-amino-acid ubiquitin import does not qualify arbitrary ligand/noncanonical chemistry or modeled missing residues.
 

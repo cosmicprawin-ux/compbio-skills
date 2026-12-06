@@ -12,8 +12,4 @@ General method guidance. Use the linked execution profile for tested scope, site
 3. Save the engine's per-residue, per-frame assignments along with the state legend and residue ordering. Derive occupancy by state and keep the frame denominator. Preserve tool-specific treatment of coils, unassigned residues and boundary cases.
 4. Repeat a small analysis after supported reimaging or rigid translation and compare residue assignments. Limit interpretation according to trajectory length, correlations and independent replicas.
 
-## Execution and evidence
-
-Source materials and tools retain their own rights.
-
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/trajectory-secondary-structure.md)

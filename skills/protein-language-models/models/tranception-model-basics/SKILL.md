@@ -21,14 +21,14 @@ Official code and original paper were collected; retrieval scoring is pending.
 
 ## Additional decision checks
 
-- For model-family native coverage, read [public source metadata](../../../../citations/by-skill/tranception-model-basics.md). For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
+- For model-family native coverage: For each model family distinguish source-backed architecture/data descriptions, tokenizer-only checks and native tested modes.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Keep the query/variant sequence and optional retrieved homolog MSA as separate identities, with query-column mapping, weights, realignment, scoring windows and retrieval-enabled state. Small/medium/large checkpoint contexts and compute needs are distinct. Return checkpoint and retrieval/database/prompt identity plus substitutions/indels and the exact likelihood-ratio/normalization definition. Source-described UniRef100 pretraining does not include a claim that current retrieved alignments are unchanged or were absent from benchmark exposure.
+Keep the query/variant sequence and optional retrieved homolog MSA as separate identities, with query-column mapping, weights, realignment, scoring windows and retrieval-enabled state. Small/medium/large checkpoint contexts and compute needs are distinct. Return checkpoint and retrieval/database/prompt identity plus substitutions/indels and the exact likelihood-ratio/normalization definition.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/tranception-model-basics.md) records changes and actual inspected sources; the public citation page supplies source context.
+Source-described UniRef100 pretraining does not include a claim that current retrieved alignments are unchanged or were absent from benchmark exposure.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/tranception-model-basics.md)

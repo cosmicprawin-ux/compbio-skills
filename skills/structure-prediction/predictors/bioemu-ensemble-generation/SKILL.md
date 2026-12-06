@@ -16,22 +16,20 @@ Protein sequence, single-sequence FASTA or documented query-first A3M, checkpoin
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/bioemu-ensemble-generation.md) for architecture, release differences, examples and the tested boundary.
-
 The retained package version was BioEmu 1.4.1; the reviewed ten-sample chignolin artifacts used the bioemu-v1.1 checkpoint. Keep package and checkpoint identifiers separate. Their archived topology/trajectory review checked RMSD against an independent numerical calculation and did not establish equilibrium calibration.
 
 Unranked samples should not acquire fabricated confidence ranks. Do not estimate kinetics from file order. Physicality filtering/steering changes the retained distribution; neither a small sample nor a passing readback validates equilibrium calibration.
 
 ## Additional decision checks
 
-- For ensemble qc, clustering and sample semantics, read [public source metadata](../../../../citations/by-skill/bioemu-ensemble-generation.md). Bind ensemble members to model/mode, conditioning, cache and sample identities.
+- For ensemble qc, clustering and sample semantics: Bind ensemble members to model/mode, conditioning, cache and sample identities.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Read sequence.fasta, topology.pdb and samples.xtc together; preserve batch NPZ and filtering/steering records when present. The source-backed example targets an output directory for a fixed sequence/checkpoint/protocol, not a new confidence rank. Return requested/generated/filtered/retained counts, topology/sequence mapping, sample IDs, units and descriptive ensemble measures. The retained BioEmu 1.4.1 native record and ten-sample chignolin RMSD readback qualify those artifacts only; sample order supplies no kinetics.
+Read sequence.fasta, topology.pdb and samples.xtc together; preserve batch NPZ and filtering/steering records when present. The source-backed example targets an output directory for a fixed sequence/checkpoint/protocol, not a new confidence rank. Return requested/generated/filtered/retained counts, topology/sequence mapping, sample IDs, units and descriptive ensemble measures.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/bioemu-ensemble-generation.md) records changes and actual inspected sources; the public citation page supplies source context.
+The retained BioEmu 1.4.1 native record and ten-sample chignolin RMSD readback qualify those artifacts only; sample order supplies no kinetics.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/bioemu-ensemble-generation.md)

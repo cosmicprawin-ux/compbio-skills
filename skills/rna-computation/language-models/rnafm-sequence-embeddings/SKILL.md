@@ -15,11 +15,11 @@ Inspect the actual alphabet. Save an explicit1-based nucleotide↔0-based token-
 
 Exclude BOS, EOS and PAD from pooling; the qualified mean uses float64 accumulation over native float32 residue vectors. Reload with allow_pickle=False and require exact array/identity preservation. Independently compare solo versus padded-batch valid residues under declared numerical tolerances.
 
-The worked batch has one public canonical76nt RNA, a controlled9nt sequence and a controlled76nt substitution:161base rows, not three independent biological samples. There are99,521,546 model parameters and640-dimensional representations; raw shape is3×78×640 including specials/padding.
+The worked batch has one public canonical 76 nt RNA, a controlled9nt sequence and a controlled76nt substitution:161base rows, not three independent biological samples. There are99,521,546 model parameters and640-dimensional representations; raw shape is3×78×640 including specials/padding.
 
 Any later predictive study needs appropriate labels, family/study leakage controls, simple baselines and independent validation.
 
-Consult [public source metadata](../../../../citations/by-skill/rnafm-sequence-embeddings.md), [portable execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/rna-computation/execute-rnafm-sequence-embeddings/SKILL.md) and the track results before reusing the method.
+Consult com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/rna-computation/execute-rnafm-sequence-embeddings/SKILL.md) before reusing the method.
 
 The retained 640-dimensional exports qualify masked-encoder mechanics only; model token support, generic attention and embedding distance do not validate modified chemistry, contacts or functional prediction.
 

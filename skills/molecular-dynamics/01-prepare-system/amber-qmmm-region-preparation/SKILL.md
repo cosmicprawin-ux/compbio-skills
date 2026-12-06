@@ -27,15 +27,19 @@ The existing helper is qualified only for its declared C–C hydrogen-cap prepar
 
 Return a chemistry/partition/embedding ledger and preparation audit with unresolved accuracy questions. The prior methyl-region and all-QM one-cycle AM1 examples establish atom/cap/readback arithmetic only; they do not demonstrate geometry convergence, reaction barriers, metal chemistry, free energies or arbitrary-region validity.
 
-Exact historical runtime parameters, cap distance, helper invocation and illustrative case paths belong in the separate execution/profile records linked by [public source metadata](../../../../citations/by-skill/amber-qmmm-region-preparation.md).
+Exact historical runtime parameters, cap distance, helper invocation and illustrative case paths belong in the separate execution/profile records linked by
 
 ## Portable execution
 
-Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence. These execution skills do not establish the scientific assumptions above.
+Use the separately staged [observable-fit-review-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/scientific-workflows/scientific-analysis/observable-fit-review-execution/SKILL.md) for supplied fit artifacts or [peptide-method-execution](https://github.com/cosmicprawin-ux/compbio-agent/blob/main/skills/execution/general-execution/scientific-analysis/peptide-method-execution/SKILL.md) for QM/learned-potential evidence.
+
+These execution skills do not establish the scientific assumptions above.
 
 ## Decisions carried into this core
 
-For the retained Amber helper, indices are 1-based Amber atom IDs. Its native carbon-boundary illustrative case uses a hydrogen cap at 1.09 Å along the QM-carbon to MM-carbon direction, adjust_q=2 and a one-cycle AM1 preparation check. These are versioned profile choices, not universal boundary parameters. Preserve the explicit native cap/charge receipt and unsupported-boundary rejection rather than silently transferring this profile to metal, aromatic or heteroatom boundaries.
+For the retained Amber helper, indices are 1-based Amber atom IDs. Its native carbon-boundary illustrative case uses a hydrogen cap at 1.09 Å along the QM-carbon to MM-carbon direction, adjust_q=2 and a one-cycle AM1 preparation check. These are versioned profile choices, not universal boundary parameters.
+
+Preserve the explicit native cap/charge receipt and unsupported-boundary rejection rather than silently transferring this profile to metal, aromatic or heteroatom boundaries.
 
 22-atom capped-alanine AM1 methyl C–C hydrogen-cap/all-QM preparation checks; not arbitrary chemistry, geometry convergence or catalytic accuracy.
 

@@ -15,14 +15,8 @@ Map putative interface residues back to exact input positions and preserve antig
 
 The public illustrative case 1FVC contains two Fv copies with light/heavy variable domains and no antigen participant. Its VH/VL C-alpha contacts provide a negative control against falsely reporting an antigen interface.
 
-## Sources and qualified scope
-
-Read [public source metadata](../../../../citations/by-skill/antibody-antigen-interface-audit.md) when choosing an engine, interpreting a metric or reporting evidence. Local controls are explicitly distinguished from native model execution.
-
 ## Practical contract and result
 
 For the retained 1FVC control, 457 protein C-alpha sites were mapped; light chain C lacks terminal label_seq_id 109. Keep that missing-position receipt and the two crystal copies separate from sequence independence. Return the chain-role/assembly map, contact definition, residue-level contact table and the evidence class for each interpretation. No native antigen-bound docking or affinity benchmark is supplied.
-
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/antibody-antigen-interface-audit.md) records changes and actual inspected sources; the public citation page supplies source context.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/antibody-antigen-interface-audit.md)

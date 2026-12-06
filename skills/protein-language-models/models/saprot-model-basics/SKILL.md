@@ -17,6 +17,8 @@ Read [the checkpoint reference](../../../../references/guide-8e25272d4f43e3d7.md
 
 Unknown-structure markers are not measured structure. Distinguish pretraining/task checkpoints, actual 3Di extraction, requested encoder outputs and any claimed structural benefit. Batch/single consistency is a separate check, not biological validation.
 
-A native AA# export verifies unknown-structure mode mechanics; it does not demonstrate useful structure conditioning. The inspected guidance distinguishes 35M/650M frozen-embedding SA-input requirements from later 1.3B AA-only behavior. Check the exact checkpoint manual before treating unknown-structure features as appropriate for a downstream biological claim. Return AA/3Di pairing/missingness and any amino-acid marginalization convention with outputs.
+A native AA# export verifies unknown-structure mode mechanics; it does not demonstrate useful structure conditioning. The inspected guidance distinguishes 35M/650M frozen-embedding SA-input requirements from later 1.3B AA-only behavior. Check the exact checkpoint manual before treating unknown-structure features as appropriate for a downstream biological claim.
+
+Return AA/3Di pairing/missingness and any amino-acid marginalization convention with outputs.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/saprot-model-basics.md)

@@ -3,22 +3,49 @@ name: single-cell-normalization-clustering
 description: "Build auditable single-cell normalized representations and clusters while preserving counts, feature scope and stochastic settings."
 ---
 
-# Single cell normalization clustering
+# Single-Cell Normalization, PCA, and Clustering
 
-Begin from a verified count object and existing QC decisions. Save the original sparse counts and feature identities before normalization, logarithms, residual transforms or filtering. Record which cells/features each resulting layer contains; a counts layer follows its object's feature slicing and is not automatically a full-original-feature archive.
+Build reproducible single-cell representations in Scanpy/AnnData while preserving raw sparse counts, matching HVG/transform expectations, and distinguishing algorithmic clusters from validated cell types.
 
-Choose the transformation and highly-variable-feature method together: some methods expect raw counts while others expect normalized/log values. Pin the flavor, feature-selection scope, target library size and gene/mitochondrial filters. Keep visualization representations distinct from count-model inputs. Avoid whole-object copies or full dense conversion when a sparse or subset operation suffices.
+## Decision Procedure & Commands
 
-Compute PCA and a neighbor graph with recorded features, components, distance, seed and graph settings; then record the clustering method, resolution and randomness. Inspect stability and marker/context support. Clusters are algorithmic partitions, not automatically cell types. A tidy UMAP or a larger cluster count is not biological validation.
+1. **Preserve full-feature raw counts before any transform or subsetting:** Store integer counts in `adata.layers["counts"]` (and archive the full unsliced object separately—slicing `adata[:, hvgs]` also slices `adata.layers["counts"]`). Keep sparse matrices (`scipy.sparse.csr_matrix`); avoid `.toarray()` on full matrices.
+2. **Match HVG flavor to matrix scale and pin `target_sum` explicitly:** `flavor="seurat_v3"` requires **raw counts** (`layer="counts"`), whereas `flavor="seurat"` expects **log-normalized** expression. Pin `target_sum` explicitly (e.g., `1e4`); note [Scanpy 1.12.4](https://scanpy.scverse.org/en/1.12.x/release-notes/) fixed sparse-vs-dense inconsistencies when `target_sum=None` with zero-count cells.
+3. **Run pinned Scanpy normalization, HVG, PCA, neighbor graph, and Leiden clustering:**
 
-Return count/normalized-layer provenance, retained-feature/cell masks, HVG/PCA/graph/cluster settings and versioned exports. Test value/identity conservation and reproducibility at the relevant boundary. Use the reference-annotation skill for labels and the integration skill before correcting batches.
+```python
+import scanpy as sc
 
-Read [public source metadata](../../../../citations/by-skill/single-cell-normalization-clustering.md) before interpreting the worked example. Use the task-specific scientific checks; obtain runtime/site details from the separate execution profile.
+adata.layers["counts"] = adata.X.copy()                      # preserve raw sparse counts first
+sc.pp.normalize_total(adata, target_sum=1e4)                 # explicit target_sum; avoid backend-dependent None
+sc.pp.log1p(adata)
+sc.pp.highly_variable_genes(adata, n_top_genes=2000, flavor="seurat_v3", layer="counts")
+sc.tl.pca(adata, n_comps=50, mask_var="highly_variable", random_state=42)
+sc.pp.neighbors(adata, n_neighbors=15, n_pcs=30, metric="euclidean", random_state=42)
+sc.tl.leiden(adata, resolution=0.5, random_state=42, flavor="igraph", n_iterations=2)
+sc.tl.umap(adata, random_state=42)
+```
 
-Return per-layer feature/cell universes and all stochastic transformation/graph/cluster settings. Counts in a sliced object conserve the retained-feature universe; preserve the original full-feature archive separately. Native clustering mechanics do not turn six Leiden partitions into verified cell types.
+4. **Separate exploratory clustering from differential testing and annotation:** Keep count-model inputs (`layers["counts"]`) separate from scaled/PCA/UMAP visualization spaces. Use dedicated reference-annotation and donor-aware pseudobulk/integration skills before claiming cell types or cross-condition differential expression.
 
-## Normalization version boundary
+## Sanity Ranges & Worked Checks
 
-Record a deliberate target_sum and zero-library policy with sparse/dense representation. Scanpy1.12.4 (2026-08-27) fixes inconsistent sparse/dense normalization for target_sum=None when zero-count cells are present. Do not treat a backend-dependent default total as biology; compare per-cell totals and preserved raw counts when migrating that path. Existing transformations and clustering qualification remain bound to their original inputs/version. [Official release notes](https://scanpy.scverse.org/en/1.12.x/release-notes/).
+| Step / Setting | Typical Defaults / Checks | Common Pitfall |
+| --- | --- | --- |
+| Raw count conservation | `adata.layers["counts"]` non-negative integers, sparse | Calling `normalize_total` twice or losing raw counts breaks pseudobulk/scVI |
+| `highly_variable_genes` | `n_top_genes = 2000–3000`; `seurat_v3` -> raw counts; `seurat` -> `log1p` | Passing `log1p` data to `seurat_v3` silently corrupts variance ranking |
+| `n_pcs` / `n_neighbors` | `n_pcs = 20–50` (inspect elbow/variance ratio); `n_neighbors = 10–30` | Unpinned `random_state` changes UMAP/Leiden across runs |
+| Leiden `resolution` | Typically `0.2–1.2`; check stability across resolutions | More Leiden clusters != more biological cell types |
+| UMAP geometry | Local neighborhood visualization only | UMAP inter-cluster distances and cluster sizes are NOT quantitative |
+
+## Stop / Reject Conditions
+
+- **Reject** running count-based downstream tools (pseudobulk `DESeq2`/`edgeR`, `seurat_v3` HVG, `scVI`) on `log1p`-normalized or z-scored (`sc.pp.scale`) matrices.
+- **Reject** presenting unsupervised Leiden clusters as confirmed biological cell types without canonical marker/reference evidence and donor/batch inspection.
+- **Stop** before using `target_sum=None` across mixed sparse/dense backends or before claiming batch removal without running an explicit batch-integration audit.
+
+## Acceptance Output
+
+Return Scanpy/AnnData versions, cell/gene universe counts before and after filtering, layer provenance map (`X`, `layers["counts"]`, full-feature archive path), exact `target_sum`/HVG/PCA/neighbors/Leiden/UMAP parameters and seeds, and explicit marker/annotation status.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/single-cell-normalization-clustering.md)

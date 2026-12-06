@@ -7,11 +7,15 @@ description: "Run a reproducible docking enrichment benchmark with explicit acti
 
 Freeze target, receptor state, site/box, ligand chemical forms, label eligibility, preparation, cohort IDs/order and any control split before scoring. Keep measured inactives distinct from designed decoys. Count exact/chemical-state duplicates, contradictory labels and scaffold/protein relatedness; preserve exclusions and assay provenance.
 
-Use one declared preparation/search protocol per comparison arm, retaining source graphs/atom maps, score direction, engine/checkpoint version, search budget and seed. Native redocking and cross-docking or apo/holo receptor arms answer different questions. Keep all attempts, preparation/docking failures and zero-feature cases with label-specific counts. Preserve the original cohort denominator and state the policy for unscored compounds and ties.
+Use one declared preparation/search protocol per comparison arm, retaining source graphs/atom maps, score direction, engine/checkpoint version, search budget and seed. Native redocking and cross-docking or apo/holo receptor arms answer different questions. Keep all attempts, preparation/docking failures and zero-feature cases with label-specific counts.
 
-Compare methods on matching eligible compounds and declared metrics. Report prevalence, ROC AUC and average precision for their global-ranking question. Predeclare the experimentally useful top-ranked count/budget and report early enrichment or a justified weighted early metric with its parameters, prevalence, tie policy and uncertainty (SD-26). ROC AUC alone does not establish better early retrieval, and differently configured BEDROC values are not automatically comparable. No paper-derived universal alpha or minimum cohort size is imposed.
+Preserve the original cohort denominator and state the policy for unscored compounds and ties.
 
-Trace active/inactive labels to dose-response assays and filtering metadata. Document frequent-hitter/artifact handling and train/test similarity bias, including ligand-only or nearest-neighbor baselines where relevant (SD-27). Dataset branding does not prove a future split unbiased. Preserve the exact HAL LIT-PCBA v1 manuscript scope; acceptance equivalence and wording from another version remain unconfirmed.
+Compare methods on matching eligible compounds and declared metrics. Report prevalence, ROC AUC and average precision for their global-ranking question. Predeclare the experimentally useful top-ranked count/budget and report early enrichment or a justified weighted early metric with its parameters, prevalence, tie policy and uncertainty.
+
+ROC AUC alone does not establish better early retrieval, and differently configured BEDROC values are not automatically comparable. No paper-derived universal alpha or minimum cohort size is imposed.
+
+Trace active/inactive labels to dose-response assays and filtering metadata. Document frequent-hitter/artifact handling and train/test similarity bias, including ligand-only or nearest-neighbor baselines where relevant. Dataset branding does not prove a future split unbiased. Preserve the exact HAL LIT-PCBA v1 manuscript scope; acceptance equivalence and wording from another version remain unconfirmed.
 
 For a broader claim, use suitable held-out chemical series/targets and an uncertainty design with a justified sampling unit. A descriptive replay or partial score-table audit may report its available subset and missing fields without claiming a completed prospective benchmark.
 

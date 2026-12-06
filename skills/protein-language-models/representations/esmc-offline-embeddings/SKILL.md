@@ -13,12 +13,14 @@ Use the scientific procedure below with an execution profile selected for the ac
 
 ## Practical contract and result
 
-Check checkpoint/SDK/tokenizer, device/precision and CPU instruction compatibility independently. Validate masked batch-versus-single consistency and numeric export readback for the actual requested inputs; output dimensions alone do not establish checkpoint identity. Return residue and pooled arrays with exact sequence/checkpoint/layer, masks and source/serialization hashes. No cached output or native embedding result is distributed.
+Check checkpoint/SDK/tokenizer, device/precision and CPU instruction compatibility independently. Validate masked batch-versus-single consistency and numeric export readback for the actual requested inputs; output dimensions alone do not establish checkpoint identity. Return residue and pooled arrays with exact sequence/checkpoint/layer, masks and source/serialization hashes.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/esmc-offline-embeddings.md) records changes and actual inspected sources; the public citation page supplies source context.
+No cached output or native embedding result is distributed.
 
 ## SDK and checkpoint version boundary
 
-Keep SDK release, named model/checkpoint and training cutoff separate. Biohub esm3.4.3 (2026-11-09) raises its Transformers requirement to>=5.16; this is a requirement of that newly selected SDK stack, not a retrospective change to the retained historical backend. Pin a compatible SDK/Transformers/model-card combination and recheck only the requested mode before migration. ESMFold2 releases or fast/big modes do not constitute a new ESM3/ESMC checkpoint. [Official releases](https://github.com/evolutionaryscale/esm/releases).
+Keep SDK release, named model/checkpoint and training cutoff separate. Biohub esm3.4.3 (2026-11-09) raises its Transformers requirement to>=5.16; this is a requirement of that newly selected SDK stack, not a retrospective change to the retained historical backend. Pin a compatible SDK/Transformers/model-card combination and recheck only the requested mode before migration.
+
+ESMFold2 releases or fast/big modes do not constitute a new ESM3/ESMC checkpoint. [Official releases](https://github.com/evolutionaryscale/esm/releases).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/esmc-offline-embeddings.md)

@@ -21,8 +21,8 @@ Validate supplied candidate identities and the declared confidence/centrality/or
 
 ## Practical contract and result
 
-a separately chosen implementation validates source identity/hash and declared group coverage; it does not compute confidence, pairwise distances, atom maps or experimental accuracy. For the retained audit, 72 primaries comprise 63 native-confidence and 9 centrality selections with 144 matched source/representative hashes. The nine centrality choices replay stored eligible costs rather than recomputing distances. Return the frozen candidate universe, selection mode/cost/eligibility, primary and secondary identities, and sensitivity/fit definitions before interpreting experimental comparisons.
+a separately chosen implementation validates source identity/hash and declared group coverage; it does not compute confidence, pairwise distances, atom maps or experimental accuracy. For the retained audit, 72 primaries comprise 63 native-confidence and 9 centrality selections with 144 matched source/representative hashes. The nine centrality choices replay stored eligible costs rather than recomputing distances.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/structure-selection-provenance-audit.md) records changes and actual inspected sources; the public citation page supplies source context.
+Return the frozen candidate universe, selection mode/cost/eligibility, primary and secondary identities, and sensitivity/fit definitions before interpreting experimental comparisons.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/structure-selection-provenance-audit.md)

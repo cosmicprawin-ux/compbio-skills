@@ -1,18 +1,56 @@
 ---
 name: small-molecule-pose-qa
-description: "Verify atom identity, receptor-frame alignment, and heavy-atom RMSD for an existing small-molecule pose against an experimental reference."
+description: "Validate small-molecule docking poses for chemical-graph identity, stereochemistry, symmetry-corrected RMSD, receptor clashes and internal ligand strain before ranking or MD."
 ---
 
-# Small-molecule pose QA
+# Small-Molecule Docking Pose Quality Assurance
 
-1. Record the structure entry, model, receptor chain, and ligand component, chain, residue number, and conformer. Resolve label and author chain IDs explicitly. Record nearby metals and occupancies if relevant.
-2. Confirm the two ligands have the same chemical identity and a defensible one-to-one heavy-atom mapping. For identically named archive atoms, join by unique name and verify element identity. If names differ or symmetry makes the mapping ambiguous, establish an explicit chemistry-based correspondence before reporting an RMSD.
-3. Confirm a common receptor frame. If the receptors must be aligned, record the receptor atom selection and apply the same transform to the associated ligand. Compute heavy-atom RMSD in that frame and report the number of mapped atoms and units. Treat the result as a measure of pose geometry.
+Verify docked ligand poses for preserved chemical identity and chirality, symmetry-corrected heavy-atom RMSD (`spyrmsd`), steric clashes against the receptor, and internal strain before accepting top-ranked hits or starting MD.
 
-## Applicable decision details
+## Decision Procedure & Commands
 
-Apply a receptor-derived transform to the associated ligand, then compare the mapped ligand coordinates in that receptor frame; an independent ligand best fit answers a different geometry question. Keep exact isotope/charge/protonation/stereo preservation separate from normalized chemical QA and report intramolecular plausibility and receptor/cofactor clashes separately from RMSD. A low receptor-frame RMSD alone establishes neither a correct microstate nor experimental binding. Preserve all evaluated poses/ranks when reviewing a generated set, rather than selecting only a successful-looking pose.
+1. **Confirm receptor coordinate frame and chemical identity first:** Docked poses must be compared in the **exact same receptor frame** (never compare ligand RMSD across unaligned apo/holo receptor frames). Verify every pose retains the input connectivity, formal charge, and stereochemistry (`AssignStereochemistryFrom3D`).
+2. **Compute symmetry-corrected heavy-atom RMSD (`spyrmsd`) and steric-clash checks:** Naive atom-index RMSD overestimates error on symmetric rings (phenyl, tert-butyl, carboxylate) by `1–3 Å`—always use graph-isomorphism symmetry-corrected RMSD!
 
-Use a declared receptor frame and approved chemical atom map, including explicit symmetry alternatives. Name/element/order agreement and rigid-transform controls do not establish pose accuracy or justify an assumed map.
+```python
+import numpy as np
+from rdkit import Chem
+from spyrmsd import molecule, rmsd
+
+ref = Chem.SDMolSupplier("crystal_ligand.sdf", removeHs=True)[0]
+pose = Chem.SDMolSupplier("docked_pose1.sdf", removeHs=True)[0]
+# Verify preserved stereochemistry & connectivity from 3D pose coordinates:
+Chem.AssignStereochemistryFrom3D(pose)
+assert Chem.MolToSmiles(pose, isomericSmiles=True) == Chem.MolToSmiles(ref, isomericSmiles=True)
+
+# Symmetry-corrected heavy-atom RMSD (in-place, no Kabsch alignment, in receptor frame!):
+m_ref, m_pose = molecule.Molecule.from_rdkit(ref), molecule.Molecule.from_rdkit(pose)
+sym_rmsd = float(rmsd.symmrmsd(m_ref.coordinates, m_pose.coordinates,
+                               m_ref.atomicnums, m_pose.atomicnums,
+                               m_ref.adjacency_matrix, m_pose.adjacency_matrix))
+print(f"symmetry_corrected_RMSD={sym_rmsd:.3f} Å")
+```
+
+3. **Check receptor–ligand steric clashes and internal bond/ring geometry:** Run `PoseBusters` (or compute heavy-atom distances against receptor atoms + RDKit bond-length/ring-planarity checks) to catch interpenetrating rings, severe clashes (`d < 0.75 * sum(vdW_radii)`), or high-energy torsional strain.
+
+## Sanity Ranges & Worked Checks
+
+| QA Diagnostic | Acceptable Standard | Failure / Red Flag |
+| --- | --- | --- |
+| Symmetry-corrected redocking RMSD | **`<= 2.0 Å`** (native pose recovery; `< 1.0 Å` high accuracy) | Naive index RMSD falsely inflates symmetric phenyl/carboxylate errors |
+| Chirality & double-bond stereo | `100%` identical to input isomeric SMILES | Flipped `(R)/(S)` or `E/Z` invalidates the docked pose |
+| Minimum heavy-atom clash distance | No receptor–ligand heavy-atom overlap `< 0.75 × (r_vdW_i + r_vdW_j)` (approx `< 2.2 Å` non-H-bond) | Severe clashes (`< 1.8 Å`) blow up MD minimization |
+| Internal strain / bond lengths | All covalent bonds within `±0.1 Å` of ideal; aromatic rings planar | Distorted ML-docked poses (`DiffDock`/`Boltz`/refined) fail `PoseBusters` |
+| Comparison frame | Identical receptor frame (superposed on binding-pocket backbone for cross-docking) | Computing RMSD on unaligned receptors measures translation, not pose error |
+
+## Stop / Reject Conditions
+
+- **Reject** any pose whose 3D-assigned stereochemistry, bond connectivity, or protonation state disagrees with the intended input ligand.
+- **Reject** using naive atom-order RMSD on symmetric ligands or claiming redocking success solely from a favorable docking score without visual/geometric clash checks.
+- **Stop** before launching FEP or production MD from a pose failing steric-clash or ring-planarity checks (minimize or redock first).
+
+## Acceptance Output
+
+Return receptor/reference frame identity, symmetry-corrected RMSD (`Å`), stereo/connectivity check pass/fail, minimum receptor–ligand heavy-atom contact distance (`Å`), internal geometry/PoseBusters flags, and pass/reject verdict per pose.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/small-molecule-pose-qa.md)

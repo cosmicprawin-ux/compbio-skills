@@ -11,7 +11,9 @@ Recompute deposited connection distances; review atom types, alternate occupanci
 
 Compare full source and derived exports atom by atom. Report omitted donors/waters/metal sites, altered coordinates/numbering and deposited versus recomputed geometry. Choose chemically justified search/alternate/symmetry policies; a partial export cannot inherit complete-site coordination or scoring validity.
 
-When a parameter/simulation handoff is requested, record the proposed representation, fitted target properties, water model, electrostatic/cutoff convention and chemical context (MC-Q01). Keep geometry/donor preservation separate from oxidation/spin assignment and potential adequacy. A model fit to an ion distance or hydration free energy does not automatically fit both, reproduce exchange kinetics or transfer to another environment. Where properties compete, expose the limitation and seek property-specific evidence instead of selecting a universal metal potential.
+When a parameter/simulation handoff is requested, record the proposed representation, fitted target properties, water model, electrostatic/cutoff convention and chemical context. Keep geometry/donor preservation separate from oxidation/spin assignment and potential adequacy.
+
+A model fit to an ion distance or hydration free energy does not automatically fit both, reproduce exchange kinetics or transfer to another environment. Where properties compete, expose the limitation and seek property-specific evidence instead of selecting a universal metal potential.
 
 Carry the source connectivity/atom map into the actual templates, patches or coordination model. Structural annotation alone supplies neither the required force-field parameters nor a solution-state assignment. A bounded donor/geometry audit can be completed while model suitability remains unresolved.
 

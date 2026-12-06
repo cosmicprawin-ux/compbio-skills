@@ -14,7 +14,7 @@ description: "Map UniProt annotations onto an experimental PDB chain with residu
 
 ## Additional decision checks
 
-- For construct/isoform/tag-aware mapping, read [public source metadata](../../../../citations/by-skill/sifts-uniprot-feature-projection.md). Build an explicit construct-to-canonical-to-coordinate map for each isoform, tag, fusion and mutation.
+- For construct/isoform/tag-aware mapping: Build an explicit construct-to-canonical-to-coordinate map for each isoform, tag, fusion and mutation.
 
 Preserve the worked 1HCK distinction: 298 mapped sequence positions, 294 observed residues and positions 37–40 mapped without coordinates. The Thr160 phosphorylation annotation maps to deposited THR; report the reference feature and observed component separately rather than labeling the coordinate phosphorylated.
 

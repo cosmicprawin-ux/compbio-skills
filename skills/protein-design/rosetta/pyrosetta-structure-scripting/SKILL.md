@@ -16,22 +16,18 @@ Existing licensed PyRosetta build, initialization options, input pose, scorefunc
 
 ## Model and runtime details
 
-[public source metadata](../../../../citations/by-skill/pyrosetta-structure-scripting.md) for architecture, release differences, examples and the tested boundary.
-
-No separate runtime or forward pass established in this wave.
-
 The public notebooks are reference material, not an installed PyRosetta environment. No PyRosetta native import or mover execution was performed.
 
 ## Additional decision checks
 
-- For rosetta protocol and score interpretation, read [public source metadata](../../../../citations/by-skill/pyrosetta-structure-scripting.md). Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
+- For rosetta protocol and score interpretation: Record scorefunction/database, residue parameters, constraints, movable regions, seed and decoy identities.
 
 These checks preserve the original native/evidence scope.
 
 ## Practical contract and result
 
-Compare score changes only within the same declared scorefunction, database, residue parameters, constraints and sampling protocol. A relaxed pose score is not calibrated binding affinity. Return the executable script and initialization options, input/output hashes, PDBInfo residue map, movable/packable regions, seed, scorefunction and exported score/coordinate records. Public notebooks and native Rosetta results do not establish that PyRosetta imported or ran.
+Compare score changes only within the same declared scorefunction, database, residue parameters, constraints and sampling protocol. A relaxed pose score is not calibrated binding affinity. Return the executable script and initialization options, input/output hashes, PDBInfo residue map, movable/packable regions, seed, scorefunction and exported score/coordinate records.
 
-Locally consolidated instructions retain upstream paper, software, data and weight authorship/rights. [public source metadata](../../../../citations/by-skill/pyrosetta-structure-scripting.md) records changes and actual inspected sources; the public citation page supplies source context.
+Public notebooks and native Rosetta results do not establish that PyRosetta imported or ran.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/pyrosetta-structure-scripting.md)

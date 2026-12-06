@@ -15,6 +15,6 @@ TTD states that clinical profiles use sources including Drugs@FDA, ClinicalTrial
 
 Retain source measurement or analysis lineage: an imported ClinVar/GEO/TCGA/clinical annotation can occur in multiple resources. Resource agreement may reflect the same original evidence. Target/compound counts in the update paper are release-specific coverage, not independent labels.
 
-Read [public source metadata](../../../../citations/by-skill/target-development-evidence.md) cell-08,cell-09,cell-13. Current TTD app/API availability and database-wide rights were not validated. The illustrative helper reviews declared metadata only; it makes no approval/efficacy classification.
+Current TTD app/API availability and database-wide rights were not validated. The illustrative helper reviews declared metadata only; it makes no approval/efficacy classification.
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/target-development-evidence.md)

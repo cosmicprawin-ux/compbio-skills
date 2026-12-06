@@ -3,18 +3,55 @@ name: single-cell-differential-state
 description: "Analyze within-cell-type condition effects using biological replication, explicit paired designs, tested-feature universes and FDR interpretation."
 ---
 
-# Single cell differential state
+# Single-Cell Differential State Analysis (Donor-Aware Pseudobulk)
 
-Read the [public source metadata](../../../../citations/by-skill/single-cell-differential-state.md) before applying these additions. Preserve its prior input contracts, numerical checks, rejected cases and qualified scope.
+Test within-cell-type condition effects by aggregating raw counts per genuine biological replicate (donor/sample), enforcing design rank and minimum cell support, and declaring local vs global FDR multiplicity explicitly.
 
-Aggregate within genuine biological replicate and cell type, retaining donor-condition keys and pairing. Random cell partitions or shuffled donor assignments do not create biological replicates. Compare condition effects using a replicate-aware model matched to the real design. Audit cell-to-donor lineage and aggregation conservation, unique sample metadata and design rank; explicitly record excluded donor-celltype combinations. [DA-R02](../../../../references/guide-20314eb7c5f9bd1f.md)
+## Decision Procedure & Commands
 
-Consult [paper decisions and limits](../../../../references/guide-20314eb7c5f9bd1f.md) before interpreting a source result as portable guidance. The new checks are source/controlled-artifact qualification, not a model, simulation, biological or clinical performance benchmark.
+1. **Preserve biological replicate unit (never test individual cells as independent replicates):** Aggregate raw integer counts (`adata.layers["counts"]`) by `(donor_id, condition, cell_type)`. Random cell splits or shuffled donor IDs do NOT create biological replicates (`pseudoreplication` severely inflates false positives).
+2. **Distinguish eligible groups, low-cell-count exclusions, and absent cell types:** Never zero-fill a missing `(donor, cell_type)` pseudobulk profile (absent cell type = missing sample, not zero expression). Individual zero gene counts inside an observed eligible pseudobulk remain valid counts.
+3. **Construct keyed pseudobulk matrices and run replicate-aware count testing (`edgeR` / `DESeq2`):**
 
-## Bounded revision
+```python
+import numpy as np, pandas as pd
 
-Before constructing each cell-type count matrix, separate observed eligible donor-condition groups, observed groups excluded for cell support, and groups with no retained cells. Keep these states and n_cells in the sample receipt. An absent cell-type sample is unavailable expression evidence; filling its whole profile with zero invents a measurement. Individual zero counts inside an eligible observed pseudobulk remain valid counts.
+# Aggregate raw sparse counts per (donor_id, condition) for one cell_type with explicit min_cells gate:
+min_cells = 20  # operational threshold; report sensitivity and exact n_cells per donor!
+sub = adata[adata.obs["cell_type"] == target_ct]
+counts_raw = sub.layers["counts"]
+pb_cols, pb_meta = {}, []
+for (donor, cond), idx in sub.obs.groupby(["donor_id", "condition"], observed=True).indices.items():
+    n_cells = len(idx)
+    if n_cells < min_cells:
+        continue  # log excluded (donor, cond, n_cells) explicitly in receipt!
+    key = f"{donor}__{cond}"
+    pb_cols[key] = np.asarray(counts_raw[idx].sum(axis=0)).ravel()
+    pb_meta.append({"sample_id": key, "donor_id": donor, "condition": cond, "n_cells": n_cells})
+pb_counts = pd.DataFrame(pb_cols, index=sub.var_names)  # verify pb_counts.sum() == retained raw sum
+pb_meta_df = pd.DataFrame(pb_meta).set_index("sample_id").loc[pb_counts.columns]
+```
 
-Align the actual retained columns and metadata by exact keys, then recount donors, conditions and paired support for that cell type and check the proposed contrast/design. The archived20-cell cutoff is an operational illustrative case rule, not a universal support threshold. Declare the multiplicity family: adjustment over genes within each cell type differs from adjustment across all tested gene–cell-type pairs. Preserve both the filtered/tested universe and the chosen local/global adjustment; a within-type adjusted P value does not by itself establish pooled global FDR control. A complete-pair analysis uses complete pairs; other legitimate replicate-aware designs need their own estimability and missingness assessment rather than a blanket complete-pair prohibition. Exclusions can change the population/estimand and may be condition-related.
+4. **Check design rank, pairing, and multiplicity family:** Align columns to `pb_meta_df` by exact key, recount retained donors per condition (and complete pairs for `~ donor_id + condition`), and explicitly state whether BH FDR is adjusted **within each cell type** (local) or **across all tested gene × cell-type pairs** (global).
+
+## Sanity Ranges & Worked Checks
+
+| Check / Concept | Expected Contract | Failure / Confounder |
+| --- | --- | --- |
+| Independent unit | Biological replicate (`donor_id` / animal / batch), typically `>= 3` per arm | Cell-level Wilcoxon / t-test yields massive FDR inflation (`pseudoreplication`) |
+| Count conservation | `pb_counts.values.sum() == raw_retained_counts.sum()` | Floating-point or normalized inputs break NB count models |
+| Minimum cell support | Commonly `>= 10–20` cells/donor/type (record exact threshold & exclusions) | Zero-filling missing donors invents fake zero expression |
+| Design matrix rank | Full column rank after excluding low-support donors | Condition-biased cell loss can break pairing or alias covariates |
+| Multiplicity family | Explicitly declare within-cell-type vs global gene×cell-type BH FDR | Local FDR `< 0.05` across 20 cell types does NOT control global FDR at `0.05` |
+
+## Stop / Reject Conditions
+
+- **Reject** cell-level differential expression tests (`sc.tl.rank_genes_groups` across pooled donor cells) for cross-condition biological inference when biological replicates exist.
+- **Reject** zero-filling an entire donor–cell-type pseudobulk column when that donor had `0` cells of that type.
+- **Stop** if exclusions reduce one condition arm to `< 2` biological replicates or make the paired design rank-deficient.
+
+## Acceptance Output
+
+Return donor–condition–cell-type `n_cells` table (eligible, excluded, absent), count-conservation check, exact count model (`edgeR`/`DESeq2`) and design formula/rank, tested-gene denominator, declared local vs global FDR family, and complete result table preserving `NA`s. See [paper decisions and limits](../../../../references/guide-20314eb7c5f9bd1f.md).
 
 [Usage and qualification](../../../../USAGE.md) · [Sources and attribution](../../../../citations/by-skill/single-cell-differential-state.md)
