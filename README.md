@@ -22,7 +22,7 @@ Software manuals explain flags and syntax, but rarely consolidate scientific jud
 
 - **Actionable playbooks, not textbook prose:** **65 core playbooks** pair minimal runnable CLI/Python/R snippets with explicit sanity-range tables (units, thresholds, sign conventions) and **Stop / Reject** failure checks.
 - **Compact & agent-ready:** Every guide follows the open `SKILL.md` layout with curated domain keywords and clean aliases, fitting comfortably inside local 16K–65K model context windows.
-- **Verifiable sources & integrity:** Schema-1 [catalog.json](catalog.json) pins all **372 skill IDs** to relative paths and SHA-256 digests, linked to [1,008 primary bibliographic records](citations/BIBLIOGRAPHY.md) and checked offline with zero third-party dependencies.
+- **Cited & integrity-checked:** [catalog.json](catalog.json) indexes all **372 skills** with SHA-256 checksums, linked to [1,008 primary bibliographic records](citations/BIBLIOGRAPHY.md) and validated offline with zero external dependencies.
 
 ## CompBio Skills vs. CompBio Agent
 
@@ -54,9 +54,9 @@ python3 -B scripts/validate_library.py
 
 ## Scientific Coverage
 
-Select any branch to browse its stable skill IDs in [TREE.md](TREE.md).
+Select any domain to browse its stable skill IDs in [TREE.md](TREE.md).
 
-| Branch | Skills | Representative Topics |
+| Domain | Skills | Representative Topics |
 | --- | ---: | --- |
 | **[Molecular Dynamics](TREE.md#molecular-dynamics-78)** | 78 | OpenMM/GROMACS/Amber/NAMD prep & restarts, membranes, PCA/contacts, ABFE/RBFE/MBAR/TI/WHAM/PLUMED, kinetics |
 | **[Protein Language Models](TREE.md#protein-language-models-48)** | 48 | ESM-2/3/C, ProtT5, embeddings & pooling, zero-shot variant scoring, mutation ΔΔG antisymmetry, homology splits |
@@ -100,11 +100,11 @@ The **[GROMACS continuation skill](skills/molecular-dynamics/02-run-or-resume/gr
 ## Repository Layout
 
 ```text
-skills/       372 scientific skills grouped across 16 subject branches
+skills/       372 scientific skills grouped across 16 subject domains
 navigation/   Machine-readable skill, workflow (35), reference, and qualification indexes
 citations/    1,008 bibliographic records, BIBLIOGRAPHY.md, and per-skill source pages
 references/   117 shared scientific decision notes
-docs/         Authoring, validation, consumption contract, learning paths, and library map
+docs/         Authoring, validation, integration guide, learning paths, and library map
 scripts/      Zero-dependency integrity, link, privacy, and hygiene validator
 catalog.json  Stable skill IDs, curated keywords, relative paths, and SHA-256 digests
 ```
