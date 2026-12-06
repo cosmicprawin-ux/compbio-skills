@@ -14,6 +14,8 @@ CompBio Skills is an open library of structured scientific decision guides cover
 
 ---
 
+![CompBio Skills overview](docs/assets/overview.svg)
+
 ## Why CompBio Skills?
 
 Software manuals explain flags and syntax, but rarely consolidate scientific judgment, subtle failure modes, and acceptance checks in one place:
