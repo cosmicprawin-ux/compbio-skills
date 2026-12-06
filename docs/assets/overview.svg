@@ -34,28 +34,28 @@
   <!-- Cluster 1: Simulation & Physics -->
   <rect x="38" y="56" width="246" height="96" rx="8" ry="8" class="card-cyan"/>
   <text x="51" y="75" class="tag-c">SIMULATION &amp; PHYSICS</text>
-  <text x="51" y="96" class="sans-b">111 Skills</text>
+  <text x="51" y="96" class="sans-b">MD &amp; Biophysics</text>
   <text x="51" y="116" class="sans-sm">Molecular Dynamics (78)</text>
   <text x="51" y="134" class="sans-sm">Exp. Biophysics (20) · Sci. Comp. (13)</text>
 
   <!-- Cluster 2: Structure & Design -->
   <rect x="300" y="56" width="246" height="96" rx="8" ry="8" class="card-green"/>
   <text x="313" y="75" class="tag-g">STRUCTURE &amp; DESIGN</text>
-  <text x="313" y="96" class="sans-b">69 Skills</text>
+  <text x="313" y="96" class="sans-b">Prediction &amp; Engineering</text>
   <text x="313" y="116" class="sans-sm">Structure Pred. (26) · Struct. Bio (21)</text>
   <text x="313" y="134" class="sans-sm">Protein Design (16) · Visualization (6)</text>
 
   <!-- Cluster 3: Molecules & Discovery -->
   <rect x="38" y="166" width="246" height="96" rx="8" ry="8" class="card-amber"/>
   <text x="51" y="185" class="tag-a">MOLECULES &amp; DISCOVERY</text>
-  <text x="51" y="206" class="sans-b">54 Skills</text>
+  <text x="51" y="206" class="sans-b">Ligands &amp; Screening</text>
   <text x="51" y="226" class="sans-sm">Drug Discovery (27)</text>
   <text x="51" y="244" class="sans-sm">Small Molecules (15) · Docking (12)</text>
 
   <!-- Cluster 4: Sequence, ML & Evidence -->
   <rect x="300" y="166" width="246" height="96" rx="8" ry="8" class="card-blue"/>
   <text x="313" y="185" class="tag-b">SEQUENCE, ML &amp; EVIDENCE</text>
-  <text x="313" y="206" class="sans-b">138 Skills</text>
+  <text x="313" y="206" class="sans-b">PLMs, Omics &amp; Provenance</text>
   <text x="313" y="226" class="sans-sm">Protein LMs (48) · Evidence (40)</text>
   <text x="313" y="244" class="sans-sm">Transcriptomics (28) · Seq/RNA/Sys (22)</text>
 
